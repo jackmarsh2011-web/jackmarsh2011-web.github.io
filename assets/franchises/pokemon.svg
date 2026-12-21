@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Pokémon collector archive banner">
+  <defs>
+    <linearGradient id="bg-pokemon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="55%" stop-color="#0d0f13"/>
+      <stop offset="100%" stop-color="#141822"/>
+    </linearGradient>
+    <pattern id="grid-pokemon" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-pk" cx="76%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#f5b700" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#d0001b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pk-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ef1c36"/>
+      <stop offset="100%" stop-color="#a80015"/>
+    </linearGradient>
+    <linearGradient id="pk-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd54f"/>
+      <stop offset="100%" stop-color="#c07e26"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Archival dark canvas -->
+  <rect width="640" height="360" fill="url(#bg-pokemon)"/>
+  <rect width="640" height="360" fill="url(#grid-pokemon)"/>
+
+  <!-- Subtle Time Capsule tri-stripe top bar -->
+  <rect x="0" y="0" width="214" height="4" fill="#c07e26"/>
+  <rect x="214" y="0" width="213" height="4" fill="#0099cb"/>
+  <rect x="427" y="0" width="213" height="4" fill="#d0001b"/>
+
+  <!-- Ambient radial glow & background accents -->
+  <rect width="640" height="360" fill="url(#glow-pk)"/>
+  <!-- Holo-star prism scatter -->
+  <g fill="#f5b700" fill-opacity="0.45">
+    <polygon points="382,64 385,72 393,75 385,78 382,86 379,78 371,75 379,72"/>
+    <polygon points="592,94 594,99 599,101 594,103 592,108 590,103 585,101 590,99"/>
+    <polygon points="402,286 404,291 409,293 404,295 402,300 400,295 395,293 400,291"/>
+    <polygon points="576,274 579,282 587,285 579,288 576,296 573,288 565,285 573,282"/>
+  </g>
+
+  <!-- Left column: Time Capsule archive typography -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Era pill -->
+    <rect x="36" y="42" width="112" height="26" rx="13" fill="#151820" stroke="#f5b700" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="92" y="59" text-anchor="middle" fill="#f5b700" font-size="11.5" font-weight="700" letter-spacing="1.4">1996-2002</text>
+
+    <!-- Archive micro-label -->
+    <text x="36" y="108" fill="#9aa2b1" font-size="11" font-weight="700" letter-spacing="2.2">TIME CAPSULE · ARCHIVE HUB</text>
+
+    <!-- Franchise Title -->
+    <text x="36" y="168" fill="#ffffff" font-size="44" font-weight="800" letter-spacing="-0.8">Pokémon</text>
+
+    <!-- Accent rule -->
+    <rect x="36" y="186" width="56" height="3" rx="1.5" fill="#f5b700"/>
+
+    <!-- Archival subtitle -->
+    <text x="36" y="216" fill="#d7dce6" font-size="12.5" font-weight="600" letter-spacing="1.5">CARDDASS · BASE SET · TOPSUN</text>
+
+    <!-- Bottom archival coordinates -->
+    <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
+  </g>
+
+  <!-- Right column: Custom geometric collector emblem -->
+  <!-- Graded card-slab architectural frame -->
+  <g transform="translate(490, 186)">
+    <rect x="-86" y="-116" width="172" height="232" rx="14" fill="#0d0f13" fill-opacity="0.88" stroke="#c07e26" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="-76" y="-106" width="152" height="28" rx="6" fill="#151820" stroke="#242833" stroke-width="1"/>
+    <rect x="-66" y="-96" width="76" height="8" rx="3" fill="#c07e26" fill-opacity="0.8"/>
+    <rect x="40" y="-96" width="26" height="8" rx="3" fill="#d0001b" fill-opacity="0.85"/>
+    <rect x="-76" y="-68" width="152" height="174" rx="8" fill="#090b0f" stroke="#242833" stroke-width="1.2"/>
+    <!-- Subtle holo diagonal sheen -->
+    <path d="M -72 64 L 22 -64 L 46 -64 L -48 64 Z" fill="#f5b700" fill-opacity="0.06"/>
+    <path d="M -18 100 L 72 -24 L 72 4 L 4 100 Z" fill="#0099cb" fill-opacity="0.06"/>
+    <!-- Split-sphere energy orb -->
+    <g transform="translate(0, 18)">
+      <circle r="54" fill="#151820" stroke="#242833" stroke-width="2"/>
+      <!-- Top red hemisphere -->
+      <path d="M -52 0 A 52 52 0 0 1 52 0 Z" fill="url(#pk-red)"/>
+      <!-- Bottom crisp archival hemisphere -->
+      <path d="M -52 0 A 52 52 0 0 0 52 0 Z" fill="#e4e7ee"/>
+      <!-- Specular highlight -->
+      <path d="M -34 -26 A 38 38 0 0 1 12 -42" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round"/>
+      <!-- Dark center band -->
+      <rect x="-54" y="-6" width="108" height="12" fill="#0d0f13"/>
+      <!-- Golden energy core -->
+      <circle r="18" fill="#0d0f13" stroke="url(#pk-gold)" stroke-width="3.5"/>
+      <circle r="9" fill="url(#pk-gold)"/>
+    </g>
+  </g>
+
+  <!-- Clean inner archival border -->
+  <rect x="0.5" y="0.5" width="639" height="359" fill="none" stroke="#242833" stroke-width="1"/>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Dragon Ball collector archive banner">
+  <defs>
+    <linearGradient id="bg-dragon-ball" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="55%" stop-color="#0d0f13"/>
+      <stop offset="100%" stop-color="#141822"/>
+    </linearGradient>
+    <pattern id="grid-dragon-ball" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-db" cx="77%" cy="51%" r="44%">
+      <stop offset="0%" stop-color="#e8941c" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#d0001b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="db-orb" cx="36%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffe082"/>
+      <stop offset="38%" stop-color="#f5a623"/>
+      <stop offset="80%" stop-color="#c06c14"/>
+      <stop offset="100%" stop-color="#7c3806"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Archival dark canvas -->
+  <rect width="640" height="360" fill="url(#bg-dragon-ball)"/>
+  <rect width="640" height="360" fill="url(#grid-dragon-ball)"/>
+
+  <!-- Subtle Time Capsule tri-stripe top bar -->
+  <rect x="0" y="0" width="214" height="4" fill="#c07e26"/>
+  <rect x="214" y="0" width="213" height="4" fill="#0099cb"/>
+  <rect x="427" y="0" width="213" height="4" fill="#d0001b"/>
+
+  <!-- Ambient radial glow & background accents -->
+  <rect width="640" height="360" fill="url(#glow-db)"/>
+  <!-- Prism-foil diamond scatter -->
+  <g fill="#f5b700" fill-opacity="0.22" stroke="#ffd54f" stroke-opacity="0.35" stroke-width="0.8">
+    <polygon points="380,92 390,82 400,92 390,102"/>
+    <polygon points="586,78 594,70 602,78 594,86"/>
+    <polygon points="372,262 380,254 388,262 380,270"/>
+    <polygon points="578,278 588,268 598,278 588,288"/>
+  </g>
+
+  <!-- Left column: Time Capsule archive typography -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Era pill -->
+    <rect x="36" y="42" width="112" height="26" rx="13" fill="#151820" stroke="#e8941c" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="92" y="59" text-anchor="middle" fill="#e8941c" font-size="11.5" font-weight="700" letter-spacing="1.4">1986-1997</text>
+
+    <!-- Archive micro-label -->
+    <text x="36" y="108" fill="#9aa2b1" font-size="11" font-weight="700" letter-spacing="2.2">TIME CAPSULE · ARCHIVE HUB</text>
+
+    <!-- Franchise Title -->
+    <text x="36" y="168" fill="#ffffff" font-size="44" font-weight="800" letter-spacing="-0.8">Dragon Ball</text>
+
+    <!-- Accent rule -->
+    <rect x="36" y="186" width="56" height="3" rx="1.5" fill="#e8941c"/>
+
+    <!-- Archival subtitle -->
+    <text x="36" y="216" fill="#d7dce6" font-size="12.5" font-weight="600" letter-spacing="1.5">NAGASAKIYA · CARDDASS · PRISMS</text>
+
+    <!-- Bottom archival coordinates -->
+    <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
+  </g>
+
+  <!-- Right column: Custom geometric collector emblem -->
+  <!-- Radiant 4-star orb & aura rings -->
+  <g>
+    <circle cx="496" cy="182" r="112" fill="none" stroke="#c07e26" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="496" cy="182" r="94" fill="none" stroke="#e8941c" stroke-opacity="0.45" stroke-width="2"/>
+    <circle cx="496" cy="182" r="78" fill="url(#db-orb)" stroke="#ffd54f" stroke-opacity="0.7" stroke-width="2.5"/>
+    <!-- Glossy sphere highlight -->
+    <ellipse cx="468" cy="144" rx="22" ry="12" transform="rotate(-30 468 144)" fill="#ffffff" fill-opacity="0.38"/>
+    <!-- Classic 4-star constellation -->
+    <g fill="#b80016" stroke="#ff6b6b" stroke-opacity="0.35" stroke-width="0.8">
+      <polygon points="474.0,153.0 477.2,161.6 486.4,162.0 479.1,167.7 481.6,176.5 474.0,171.4 466.4,176.5 468.9,167.7 461.6,162.0 470.8,161.6"/>
+      <polygon points="510.0,147.0 513.2,155.6 522.4,156.0 515.1,161.7 517.6,170.5 510.0,165.4 502.4,170.5 504.9,161.7 497.6,156.0 506.8,155.6"/>
+      <polygon points="482.0,189.0 485.2,197.6 494.4,198.0 487.1,203.7 489.6,212.5 482.0,207.4 474.4,212.5 476.9,203.7 469.6,198.0 478.8,197.6"/>
+      <polygon points="518.0,185.0 521.2,193.6 530.4,194.0 523.1,199.7 525.6,208.5 518.0,203.4 510.4,208.5 512.9,199.7 505.6,194.0 514.8,193.6"/>
+    </g>
+  </g>
+
+  <!-- Clean inner archival border -->
+  <rect x="0.5" y="0.5" width="639" height="359" fill="none" stroke="#242833" stroke-width="1"/>
+</svg>
