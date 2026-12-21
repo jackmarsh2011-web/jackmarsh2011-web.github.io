@@ -24,21 +24,25 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/style.css?v=f7b8f852">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Time Capsule", "url": "https://cardtimecapsule.com/", "description": "Vintage Japanese trading cards, telecards, and retro gaming history, archived for collectors."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Time Capsule", "url": "https://cardtimecapsule.com/", "email": "hello@cardtimecapsule.com", "sameAs": ["https://x.com/cardtimecapsule", "https://www.youtube.com/@cardtimecapsuletv"]}</script>
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand-link" href="/"><img class="brand-logo" src="/assets/logo.png" alt="Time Capsule logo" width="34" height="34"><span>Time Capsule</span></a>
+      <div class="header-top">
+        <a class="brand-link" href="/"><img class="brand-logo" src="/assets/logo.png" alt="Time Capsule logo" width="32" height="32"><span>Time Capsule</span></a>
+        <div class="header-socials" aria-label="Social links">
+          <a href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.youtube.com/@cardtimecapsuletv" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </div>
+      </div>
       <nav class="site-nav" aria-label="Primary">
         <a href="/franchises/">Franchises</a>
         <a href="/guides/">Guides</a>
         <a href="/fake-spotting/">Fake Spotting</a>
         <a href="/watch/">Grail Auctions</a>
-        <a href="https://x.com/cardtimecapsule" rel="noopener noreferrer">X</a>
-        <a href="https://www.youtube.com/@cardtimecapsuletv" rel="noopener noreferrer">YouTube</a>
       </nav>
     </div>
     <div class="tri-stripe" aria-hidden="true"></div>
@@ -47,8 +51,7 @@
     <div class="container">
       <div class="tri-stripe-sm" aria-hidden="true"></div>
       <h1 class="sr-only">Time Capsule - Forgotten Gems &amp; Collector News</h1>
-      <img class="hero-banner" src="/assets/banner.png" alt="Time Capsule - Forgotten Gems and Collector News" width="560" height="145">
-      <p class="lede">Vintage Japanese trading cards, telecards, and retro gaming history, archived for collectors.</p>
+      <img class="hero-banner" src="/assets/banner.png" alt="Time Capsule - Forgotten Gems and Collector News" width="540" height="140">
     </div>
   </section>
   <main class="container">
@@ -61,9 +64,9 @@
           <p>Every guide on this site is researched from primary release timelines, Japanese collector catalogs, and verified public auction records so collectors anywhere can identify first prints, spot fakes, and explore classic eras in plain English.</p>
         </div>
         <ul class="about-meta-list" aria-label="Archive highlights">
-          <li><strong>UK &amp; Asia Perspective</strong>Bridging classic Japanese releases with English-language collector notes.</li>
-          <li><strong>Primary-Source Checks</strong>Exact print dates, card-back codes, seal types, and visual diagrams.</li>
-          <li><strong>Built for Nostalgia</strong>Documenting the promos and ephemera that defined 1980s and 1990s fandom.</li>
+          <li><strong>UK &amp; Asia Perspective:</strong> <span>Bridging classic Japanese releases with English-language collector notes.</span></li>
+          <li><strong>Primary-Source Checks:</strong> <span>Exact print dates, card-back codes, seal types, and visual diagrams.</span></li>
+          <li><strong>Built for Nostalgia:</strong> <span>Documenting the promos and ephemera that defined 1980s and 1990s fandom.</span></li>
         </ul>
       </div>
       <div class="pillars-grid" style="margin-top:18px;" aria-label="What we research and archive">
@@ -90,17 +93,16 @@
       </div>
     </section>
     <section class="section" aria-label="Latest from the Archive">
-      <a class="archive-spotlight" href="/guides/vintage-retro-game-vhs-collector-guide/">
-        <span class="archive-spotlight-thumb">
+      <div class="archive-spotlight">
+        <a class="archive-spotlight-media" href="/guides/vintage-retro-game-vhs-collector-guide/" aria-label="Explore Retro &amp; VHS">
           <img src="/assets/categories/retro-games-vhs.svg" alt="Vintage Retro Game and VHS Collector Quick Reference: Sealed and First-Print Checks artwork" width="640" height="360" loading="eager" decoding="async">
-        </span>
-        <span class="archive-spotlight-copy">
+        </a>
+        <div class="archive-spotlight-copy">
           <span class="archive-spotlight-label">Latest from the Archive</span>
-          <span class="archive-spotlight-title">Vintage Retro Game and VHS Collector Quick Reference: Sealed and First-Print Checks</span>
-          <span class="archive-spotlight-meta">Retro Games &middot; Updated 2026-12-21</span>
-        </span>
-        <span class="archive-spotlight-cta">Read guide &rarr;</span>
-      </a>
+          <span class="archive-spotlight-meta">Updated 2026-12-21</span>
+          <a class="archive-spotlight-link" href="/guides/vintage-retro-game-vhs-collector-guide/">Explore Retro &amp; VHS &rarr;</a>
+        </div>
+      </div>
     </section>
 
     <section class="section" aria-labelledby="suggest-heading">
@@ -111,8 +113,8 @@
           <p>Have a vintage franchise, obscure Japanese card, promotional telecard, VHS tape, or classic gaming magazine you want us to research and add to the archive? Send us your pick.</p>
         </div>
         <div class="suggest-actions">
-          <a class="btn btn-gold" href="mailto:hello@cardtimecapsule.com?subject=Time%20Capsule%20Research%20Suggestion">Email hello@cardtimecapsule.com</a>
           <a class="btn btn-secondary" href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer">Tag @cardtimecapsule on X</a>
+          <a class="btn btn-secondary" href="mailto:hello@cardtimecapsule.com?subject=Time%20Capsule%20Research%20Suggestion">Email hello@cardtimecapsule.com</a>
         </div>
       </div>
     </section>
@@ -150,7 +152,6 @@
     <section class="section" aria-labelledby="latest-yt-heading">
       <div class="section-head">
         <h2 id="latest-yt-heading">Latest on YouTube</h2>
-        <a href="https://www.youtube.com/@cardtimecapsuletv" target="_blank" rel="noopener noreferrer">@cardtimecapsuletv &rarr;</a>
       </div>
       <div class="yt-placeholder">
         <p>New collector Shorts and mini-docs launching this week.</p>
