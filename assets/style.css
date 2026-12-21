@@ -1467,3 +1467,56 @@ main { padding: 40px 0 72px; }
   letter-spacing: 0.09em;
   color: var(--ink-muted);
 }
+
+/* Phase 3: Inline Language Line (EN | 日本語 | ES | FR) & 8-tab Nav (1x8 desktop, 2x4 mobile) */
+.lang-inline { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.lang-inline .lang-link { color: var(--ink-muted); text-decoration: none; font-size: 0.78rem; font-weight: 700; padding: 2px 5px; border-radius: 5px; transition: color 0.15s ease, background 0.15s ease; }
+.lang-inline .lang-link:hover { color: var(--ink); text-decoration: none; }
+.lang-inline .lang-link.is-active { color: var(--gold); background: rgba(192, 126, 38, 0.15); font-weight: 800; }
+.lang-inline .lang-sep { color: #3a4152; font-size: 0.72rem; user-select: none; }
+.site-nav { display: flex; flex-wrap: nowrap; gap: 22px; align-items: center; border-top: 1px solid rgba(36, 40, 51, 0.7); padding-top: 9px; }
+.site-nav a.nav-ext { color: var(--ink-muted); }
+.site-nav a.nav-ext:hover { color: var(--cyan-hi); }
+@media (max-width: 640px) {
+  .brand-link { font-size: 0.88rem; gap: 6px; letter-spacing: 0.04em; }
+  .brand-logo { width: 26px; height: 26px; }
+  .header-top { gap: 6px; }
+  .lang-inline { gap: 3px; }
+  .lang-inline .lang-link { font-size: 0.72rem; padding: 2px 4px; }
+  .lang-inline .lang-sep { font-size: 0.66rem; }
+  .site-nav { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; row-gap: 7px; column-gap: 4px; width: 100%; padding-top: 8px; }
+  .site-nav a { font-size: 0.76rem; letter-spacing: 0; }
+}
+
+/* Clickable House Filter Badges on /watch/ */
+.house-filter-btn { display: inline-flex; align-items: center; gap: 6px; padding: 4px 6px; border-radius: 9px; border: 1px solid transparent; background: transparent; color: var(--ink-muted); font-family: inherit; font-size: 0.78rem; font-weight: 700; cursor: pointer; transition: border-color 0.15s ease, background 0.15s ease; }
+.house-filter-btn:hover { border-color: var(--cyan); background: rgba(0, 153, 203, 0.08); }
+.house-filter-btn.is-active { border-color: var(--gold); background: rgba(192, 126, 38, 0.16); color: var(--ink); }
+.house-filter-all { padding: 6px 12px; border: 1px solid var(--border); background: var(--surface); border-radius: 999px; height: 34px; }
+
+/* Instant Client-Side Archive Search (/guides/ & /franchises/) */
+.archive-search-wrap { margin: 0 0 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.archive-search-input { flex: 1 1 280px; min-width: 0; padding: 11px 14px; border-radius: 9px; border: 1px solid #323846; background: var(--surface); color: var(--ink); font-size: 0.94rem; font-family: inherit; }
+.archive-search-input:focus { outline: 2px solid var(--cyan-hi); outline-offset: 1px; }
+.archive-search-count { font-size: 0.84rem; color: var(--ink-muted); white-space: nowrap; }
+.archive-search-clear { padding: 8px 13px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-alt); color: var(--ink-body); font-size: 0.82rem; font-weight: 700; font-family: inherit; cursor: pointer; }
+.archive-search-clear:hover { border-color: var(--gold); color: var(--ink); }
+.archive-search-empty { padding: 26px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); text-align: center; color: var(--ink-muted); margin-bottom: 20px; }
+
+/* Interactive Japanese Telecard Checker */
+.checker-box { max-width: var(--prose-w); margin: 28px 0 36px; padding: 24px 22px; background: linear-gradient(145deg, #0c0f15 0%, #131823 100%); border: 1px solid var(--border); border-top: 3px solid var(--cyan); border-radius: var(--radius); }
+.checker-box h2 { margin: 4px 0 6px; font-size: 1.32rem; color: var(--ink); }
+.checker-box p.checker-intro { margin: 0 0 18px; color: var(--ink-muted); font-size: 0.94rem; }
+.checker-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 18px; }
+.checker-field label { display: block; font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--gold); margin-bottom: 6px; }
+.checker-field select { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #323846; background: #000000; color: var(--ink); font-size: 0.90rem; font-family: inherit; }
+.checker-verdict { padding: 16px 18px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); }
+.checker-verdict.is-unused { border-left: 4px solid #16c784; background: rgba(22, 199, 132, 0.08); }
+.checker-verdict.is-altered { border-left: 4px solid var(--gold); background: rgba(192, 126, 38, 0.10); }
+.checker-verdict.is-reprint { border-left: 4px solid var(--red); background: rgba(208, 0, 27, 0.10); }
+.checker-verdict-title { margin: 0 0 6px; font-size: 1.08rem; font-weight: 800; color: var(--ink); }
+.checker-verdict-list { margin: 8px 0 0; padding-left: 18px; color: var(--ink-body); font-size: 0.90rem; }
+.checker-verdict-list li { margin: 4px 0; }
+.checker-callout { margin: 0 0 24px; padding: 18px 20px; background: linear-gradient(90deg, rgba(0, 153, 203, 0.12), rgba(192, 126, 38, 0.08)); border: 1px solid var(--border); border-left: 3px solid var(--cyan); border-radius: var(--radius); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+.checker-callout h2 { margin: 4px 0 4px; font-size: 1.12rem; color: var(--ink); }
+.checker-callout p { margin: 0; font-size: 0.90rem; color: var(--ink-muted); max-width: 56ch; }

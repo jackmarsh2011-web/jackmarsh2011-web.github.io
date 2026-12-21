@@ -16,10 +16,10 @@
   <meta property="og:title" content="Franchise Hubs | Time Capsule">
   <meta property="og:description" content="Browse vintage Japanese cards, telecards, and retro gaming history by franchise.">
   <meta property="og:url" content="https://cardtimecapsule.com/franchises/">
-  <meta property="og:image" content="https://cardtimecapsule.com/assets/og-card.png">
+  <meta property="og:image" content="https://cardtimecapsule.com/assets/og/franchises.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta name="twitter:image" content="https://cardtimecapsule.com/assets/og-card.png">
+  <meta name="twitter:image" content="https://cardtimecapsule.com/assets/og/franchises.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@cardtimecapsule">
   <meta name="twitter:title" content="Franchise Hubs | Time Capsule">
@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=1b99f59e">
+  <link rel="stylesheet" href="/assets/style.css?v=6a61eea5">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cardtimecapsule.com/"}, {"@type": "ListItem", "position": 2, "name": "Franchises", "item": "https://cardtimecapsule.com/franchises/"}]}</script>
 </head>
 <body>
@@ -37,17 +37,17 @@
     <div class="header-inner">
       <div class="header-top">
         <a class="brand-link" href="/"><img class="brand-logo" src="/assets/logo.png" alt="Time Capsule logo" width="32" height="32"><span>Time Capsule</span></a>
-        <div class="header-socials" aria-label="Social and language">
-          <a href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer">X</a>
-          <a href="https://www.youtube.com/@cardtimecapsuletv" target="_blank" rel="noopener noreferrer">YouTube</a>
-          <details class="lang-switcher"><summary aria-label="Language">EN &#9662;</summary><ul class="lang-menu" role="menu"><li><a href="/franchises/" lang="en" aria-current="true"><strong>EN</strong> <span>English</span></a></li><li><a href="/ja/franchises/" lang="ja"><strong>JA</strong> <span>日本語</span></a></li><li><a href="/es/franchises/" lang="es"><strong>ES</strong> <span>Español</span></a></li><li><a href="/fr/franchises/" lang="fr"><strong>FR</strong> <span>Français</span></a></li></ul></details>
-        </div>
+        <nav class="lang-inline" aria-label="Language"><a class="lang-link is-active" href="/franchises/" lang="en" aria-current="true">EN</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang-link" href="/ja/franchises/" lang="ja">日本語</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang-link" href="/es/franchises/" lang="es">ES</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang-link" href="/fr/franchises/" lang="fr">FR</a></nav>
       </div>
       <nav class="site-nav" aria-label="Primary">
+        <a href="/">Home</a>
         <a href="/franchises/" aria-current="page">Franchises</a>
         <a href="/guides/">Guides</a>
         <a href="/fake-spotting/">Fake Spotting</a>
         <a href="/watch/">Grail Auctions</a>
+        <a href="/trending/">Trending</a>
+        <a class="nav-ext" href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer">X</a>
+        <a class="nav-ext" href="https://www.youtube.com/@cardtimecapsuletv" target="_blank" rel="noopener noreferrer">YouTube</a>
       </nav>
     </div>
     <div class="tri-stripe" aria-hidden="true"></div>
@@ -59,38 +59,100 @@
       <h1>Franchise Hubs</h1>
       <p>Browse vintage Japanese cards, telecards, and retro gaming history by franchise.</p>
     </div>
-    <div class="franchise-gallery">
-        <a class="franchise-tile" href="/franchises/dragon-ball/" aria-label="Explore Dragon Ball collector archive (1986-1997)">
+
+    <div class="archive-search-wrap" role="search">
+      <label class="sr-only" for="franchises-search-en">Search</label>
+      <input id="franchises-search-en" class="archive-search-input" type="search" placeholder="Search franchises by name or era..." autocomplete="off">
+      <span id="franchises-search-en-count" class="archive-search-count" data-showing="Showing" data-of="of">Showing 6 of 6</span>
+      <button type="button" id="franchises-search-en-clear" class="archive-search-clear" style="display:none;">Clear search</button>
+    </div>
+    <div id="franchises-search-en-empty" class="archive-search-empty" style="display:none;">
+      <p style="margin:0 0 10px;">No matching archive entries found.</p>
+      <button type="button" class="archive-search-clear" id="franchises-search-en-empty-clear">Clear search</button>
+    </div>
+    <script>
+      (function () {
+        function init() {
+        var input = document.getElementById("franchises-search-en");
+        var grid = document.getElementById("franchises-grid");
+        var countEl = document.getElementById("franchises-search-en-count");
+        var clearBtn = document.getElementById("franchises-search-en-clear");
+        var emptyEl = document.getElementById("franchises-search-en-empty");
+        var emptyClear = document.getElementById("franchises-search-en-empty-clear");
+        if (!input || !grid) return;
+        var items = Array.prototype.slice.call(grid.querySelectorAll(".franchise-tile"));
+        var total = items.length;
+        function update() {
+          var q = (input.value || "").trim().toLowerCase();
+          var visible = 0;
+          for (var i = 0; i < items.length; i++) {
+            var hay = (items[i].getAttribute("data-search") || items[i].textContent || "").toLowerCase();
+            var match = !q || hay.indexOf(q) !== -1;
+            items[i].style.display = match ? "" : "none";
+            if (match) visible++;
+          }
+          if (countEl) {
+            countEl.textContent = (countEl.getAttribute("data-showing") || "Showing") + " " + visible + " " + (countEl.getAttribute("data-of") || "of") + " " + total;
+          }
+          if (clearBtn) clearBtn.style.display = q ? "" : "none";
+          if (emptyEl) emptyEl.style.display = visible === 0 ? "" : "none";
+        }
+        function reset() { input.value = ""; update(); input.focus(); }
+        input.addEventListener("input", update);
+        if (clearBtn) clearBtn.addEventListener("click", reset);
+        if (emptyClear) emptyClear.addEventListener("click", reset);
+        }
+        if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", init); } else { init(); }
+      })();
+    </script>
+    <div class="franchise-gallery" id="franchises-grid">
+        <a class="franchise-tile" href="/franchises/dragon-ball/" aria-label="Explore Dragon Ball collector archive (1986-1997)" data-search="dragon ball dragon-ball 1986-1997 nagasakiya seals, 1988 bandai carddass part 1, visual adventure, and prism checks.">
           <img src="/assets/franchises/dragon-ball.svg" alt="Dragon Ball collector archive banner (1986-1997)" width="640" height="360" loading="eager" decoding="async">
           <span class="franchise-tile-cta"><span class="franchise-tile-badge">1 Guide</span><span class="franchise-tile-btn">Explore &rarr;</span></span>
           <span class="sr-only">Dragon Ball Vintage Carddass &amp; Collectibles Hub (1986-1997): Nagasakiya seals, 1988 Bandai Carddass Part 1, Visual Adventure, and prism checks.</span>
         </a>
-        <a class="franchise-tile" href="/franchises/nintendo/" aria-label="Explore Nintendo collector archive (1983-2001)">
+        <a class="franchise-tile" href="/franchises/nintendo/" aria-label="Explore Nintendo collector archive (1983-2001)" data-search="nintendo nintendo 1983-2001 famicom, nes, snes, n64, and game boy sealed checks, hardware, and ephemera.">
           <img src="/assets/franchises/nintendo.svg" alt="Nintendo collector archive banner (1983-2001)" width="640" height="360" loading="eager" decoding="async">
           <span class="franchise-tile-cta"><span class="franchise-tile-btn">Explore &rarr;</span></span>
           <span class="sr-only">Nintendo Retro Gaming, Hardware &amp; Ephemera Hub (1983-2001): Famicom, NES, SNES, N64, and Game Boy sealed checks, hardware, and ephemera.</span>
         </a>
-        <a class="franchise-tile" href="/franchises/one-piece/" aria-label="Explore One Piece collector archive (1997-2026)">
+        <a class="franchise-tile" href="/franchises/one-piece/" aria-label="Explore One Piece collector archive (1997-2026)" data-search="one piece one-piece 1997-2026 early japanese carddass, hyper battle, miracle battle, and promotional telecards.">
           <img src="/assets/franchises/one-piece.svg" alt="One Piece collector archive banner (1997-2026)" width="640" height="360" loading="eager" decoding="async">
           <span class="franchise-tile-cta"><span class="franchise-tile-btn">Explore &rarr;</span></span>
           <span class="sr-only">One Piece Vintage Cards &amp; Retro Collectibles Hub (1997-2026): Early Japanese Carddass, Hyper Battle, Miracle Battle, and promotional telecards.</span>
         </a>
-        <a class="franchise-tile" href="/franchises/playstation/" aria-label="Explore PlayStation collector archive (1994-2006)">
+        <a class="franchise-tile" href="/franchises/playstation/" aria-label="Explore PlayStation collector archive (1994-2006)" data-search="playstation playstation 1994-2006 ps1 and ps2 japanese launch promos, demo discs, classic jrpgs, and sealed games.">
           <img src="/assets/franchises/playstation.svg" alt="PlayStation collector archive banner (1994-2006)" width="640" height="360" loading="eager" decoding="async">
           <span class="franchise-tile-cta"><span class="franchise-tile-btn">Explore &rarr;</span></span>
           <span class="sr-only">PlayStation Retro Gaming &amp; Classic Promo Hub (1994-2006): PS1 and PS2 Japanese launch promos, demo discs, classic JRPGs, and sealed games.</span>
         </a>
-        <a class="franchise-tile" href="/franchises/pokemon/" aria-label="Explore Pokémon collector archive (1996-2002)">
+        <a class="franchise-tile" href="/franchises/pokemon/" aria-label="Explore Pokémon collector archive (1996-2002)" data-search="pokémon pokemon 1996-2002 1996 bandai carddass, base set, topsun gum cards, and early japanese promos.">
           <img src="/assets/franchises/pokemon.svg" alt="Pokémon collector archive banner (1996-2002)" width="640" height="360" loading="eager" decoding="async">
           <span class="franchise-tile-cta"><span class="franchise-tile-badge">1 Guide</span><span class="franchise-tile-btn">Explore &rarr;</span></span>
           <span class="sr-only">Pokémon Vintage Cards &amp; Collectibles Hub (1996-2002): 1996 Bandai Carddass, Base Set, Topsun gum cards, and early Japanese promos.</span>
         </a>
-        <a class="franchise-tile" href="/franchises/yu-gi-oh/" aria-label="Explore Yu-Gi-Oh! collector archive (1998-2005)">
+        <a class="franchise-tile" href="/franchises/yu-gi-oh/" aria-label="Explore Yu-Gi-Oh! collector archive (1998-2005)" data-search="yu-gi-oh! yu-gi-oh 1998-2005 1998 bandai carddass, early 1999 konami ocg series 1, and game boy promo cards.">
           <img src="/assets/franchises/yu-gi-oh.svg" alt="Yu-Gi-Oh! collector archive banner (1998-2005)" width="640" height="360" loading="eager" decoding="async">
           <span class="franchise-tile-cta"><span class="franchise-tile-btn">Explore &rarr;</span></span>
           <span class="sr-only">Yu-Gi-Oh! Vintage Bandai &amp; OCG Collector Hub (1998-2005): 1998 Bandai Carddass, early 1999 Konami OCG Series 1, and Game Boy promo cards.</span>
         </a>
     </div>
+
+      <section class="brief-box" aria-labelledby="franchises-brief-form-en-heading">
+        <span class="brief-kicker">Weekly Newsletter</span>
+        <h2 id="franchises-brief-form-en-heading">New Franchise Archive Alerts</h2>
+        <p class="brief-desc">Get notified when we add new franchise archives and guides.</p>
+        <form id="franchises-brief-form-en" class="brief-form" action="#" method="post">
+          <label class="sr-only" for="franchises-brief-form-en-email">Email</label>
+          <input id="franchises-brief-form-en-email" name="email" type="email" required autocomplete="email" placeholder="collector@example.com">
+          <input type="hidden" name="source_page" value="franchises">
+          <input type="hidden" name="lang" value="en">
+          <button type="submit">Join the Brief</button>
+        </form>
+        <p class="brief-note">Free weekly archive notes. Unsubscribe anytime.</p>
+        <p id="franchises-brief-form-en-status" class="brief-status" role="status" aria-live="polite"></p>
+      <script>(function(){var f=document.getElementById("franchises-brief-form-en");if(!f)return;var ep="";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("franchises-brief-form-en-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"You're already subscribed to the Time Capsule Brief.":"You're on the list! Watch your inbox for the next Time Capsule dispatch.";f.reset();}else{s.textContent="Please enter a valid email address and try again.";}}).catch(function(){if(s)s.textContent="Please enter a valid email address and try again.";});});})();</script>
+      </section>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">
