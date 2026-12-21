@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 338" role="img" aria-label="lotr">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#c07e26" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0a0c12" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="338" rx="18" fill="#0a0c12"/>
+  <rect width="600" height="338" rx="18" fill="url(#bg)"/>
+  <rect x="210" y="69" width="180" height="200" rx="18" fill="#0d1018" stroke="#242833" stroke-width="3"/>
+  <rect x="228" y="84" width="76" height="8" rx="4" fill="#0099cb"/>
+  <rect x="342" y="84" width="30" height="8" rx="4" fill="#c07e26"/>
+  <circle cx="300" cy="174" r="44" fill="none" stroke="#e5a94c" stroke-width="12"/><circle cx="300" cy="174" r="32" fill="none" stroke="#c07e26" stroke-width="2" stroke-dasharray="6 5"/>
+</svg>
