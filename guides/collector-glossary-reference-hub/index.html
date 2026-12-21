@@ -35,9 +35,11 @@
     <div class="header-inner">
       <a class="brand-link" href="/"><img class="brand-logo" src="/assets/logo.png" alt="Time Capsule logo" width="34" height="34"><span>Time Capsule</span></a>
       <nav class="site-nav" aria-label="Primary">
+        <a href="/">Home</a>
         <a href="/franchises/">Franchises</a>
         <a href="/guides/" aria-current="page">Guides</a>
-        <a href="https://x.com/cardtimecapsule" rel="noopener noreferrer">X (@cardtimecapsule)</a>
+        <a href="/watch/">Grail Watch</a>
+        <a href="https://x.com/cardtimecapsule" rel="noopener noreferrer">X</a>
         <a href="https://www.youtube.com/@cardtimecapsuletv" rel="noopener noreferrer">YouTube</a>
       </nav>
     </div>
@@ -85,6 +87,19 @@
 <hr>
 <p>More collector guides and daily drops: X <a href="https://x.com/cardtimecapsule" rel="noopener noreferrer">@cardtimecapsule</a> and YouTube <a href="https://www.youtube.com/@cardtimecapsuletv" rel="noopener noreferrer">@cardtimecapsuletv</a>.</p>
       </div>
+      <section class="brief-box brief-box-prose" aria-labelledby="guide-brief-form-heading">
+        <span class="brief-kicker">Free Collector Dispatch</span>
+        <h2 id="guide-brief-form-heading">Weekly Time Capsule Brief</h2>
+        <p class="brief-desc">Weekly rare auction results, fake-checks, and new collector guides. Free, zero spam.</p>
+        <form id="guide-brief-form" class="brief-form" action="#" method="post">
+          <label class="sr-only" for="guide-brief-form-email">Email address</label>
+          <input id="guide-brief-form-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="brief-note">Unsubscribe anytime. Never shared.</p>
+        <p id="guide-brief-form-status" class="brief-status" role="status" aria-live="polite"></p>
+      <script>(function(){var f=document.getElementById("guide-brief-form");if(!f)return;f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("guide-brief-form-status");if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";});})();</script>
+      </section>
       <aside class="discuss-box" aria-label="Community discussion">
         <div>
           <h2>Have a variant or collector note to add?</h2>
