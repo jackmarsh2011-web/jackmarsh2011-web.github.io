@@ -1604,12 +1604,13 @@ main { padding: 40px 0 72px; }
 .evolution-strip {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
+  gap: 8px;
   margin: 0 0 20px;
 }
 @media (max-width: 760px) {
   .evolution-strip {
     grid-template-columns: 1fr;
+    gap: 10px;
   }
 }
 .evolution-card {
@@ -1693,10 +1694,10 @@ main { padding: 40px 0 72px; }
   color: #cfd6e3;
 }
 .evolution-card figcaption {
-  padding: 11px 13px;
+  padding: 9px 11px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
   border-top: 1px solid rgba(36, 40, 51, 0.7);
 }
 .evolution-card strong {
