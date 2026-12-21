@@ -1529,6 +1529,333 @@ main { padding: 40px 0 72px; }
 .checker-callout h2 { margin: 4px 0 4px; font-size: 1.12rem; color: var(--ink); }
 .checker-callout p { margin: 0; font-size: 0.90rem; color: var(--ink-muted); max-width: 56ch; }
 
+/* Franchise Anniversary Calendar (/calendar/) */
+.cal-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 18px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+.cal-toolbar strong { color: var(--gold); }
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 0 0 28px;
+}
+.cal-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.16s ease, transform 0.16s ease;
+}
+.cal-card:hover { border-color: rgba(229, 169, 76, 0.55); transform: translateY(-2px); }
+.cal-card.is-soon { border-color: rgba(229, 169, 76, 0.5); box-shadow: 0 0 0 1px rgba(229, 169, 76, 0.15); }
+.cal-art-wrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #07090d;
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.cal-art-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cal-countdown-pill {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(8, 10, 15, 0.9);
+  border: 1px solid rgba(229, 169, 76, 0.65);
+  color: #f3c474;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.cal-countdown-pill.is-today {
+  background: rgba(208, 0, 27, 0.92);
+  border-color: #ff6b7c;
+  color: #ffffff;
+}
+.cal-body {
+  padding: 15px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+}
+.cal-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--cyan-hi);
+}
+.cal-anniv-badge {
+  color: var(--gold);
+  background: rgba(192, 126, 38, 0.14);
+  border: 1px solid rgba(192, 126, 38, 0.35);
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 0.72rem;
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+.cal-title {
+  margin: 0;
+  font-size: 1.04rem;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.cal-note {
+  margin: 0;
+  font-size: 0.87rem;
+  line-height: 1.5;
+  color: var(--ink-body);
+  flex: 1;
+}
+.cal-link {
+  margin-top: 4px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--cyan-hi);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.cal-link:hover { color: #ffffff; text-decoration: underline; }
+@media (max-width: 960px) {
+  .cal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .cal-grid { grid-template-columns: 1fr; gap: 14px; }
+}
+
+/* Hall of Fame Record Sales Slideshow on /watch/ */
+.hof-section {
+  margin: 14px 0 26px;
+  background: linear-gradient(160deg, #0d1018 0%, #121622 100%);
+  border: 1px solid rgba(192, 126, 38, 0.42);
+  border-radius: 14px;
+  padding: 18px 20px 16px;
+  position: relative;
+  overflow: hidden;
+}
+.hof-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.hof-kicker {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+.hof-head h2 {
+  margin: 0;
+  font-size: 1.28rem;
+  color: var(--ink);
+  line-height: 1.25;
+}
+.hof-head p {
+  margin: 4px 0 0;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  max-width: 64ch;
+}
+.hof-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.hof-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #151926;
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+.hof-btn:hover, .hof-btn:focus-visible {
+  border-color: var(--gold);
+  background: rgba(192, 126, 38, 0.18);
+  color: #ffffff;
+  outline: none;
+}
+.hof-counter {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  min-width: 42px;
+  text-align: center;
+}
+.hof-viewport {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #080a0f;
+  border: 1px solid var(--border);
+}
+.hof-slide {
+  display: none;
+  grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+  padding: 16px;
+}
+.hof-slide.is-active { display: grid; }
+.hof-media {
+  position: relative;
+  background: #05070b;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.hof-media img {
+  width: 100%;
+  max-height: 290px;
+  object-fit: contain;
+  display: block;
+  border-radius: 6px;
+}
+.hof-credit {
+  margin: 8px 0 0;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+.hof-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.hof-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.hof-price-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(192, 126, 38, 0.18);
+  border: 1px solid rgba(229, 169, 76, 0.65);
+  color: #f6cb7e;
+  font-size: 1.02rem;
+  font-weight: 800;
+}
+.hof-date-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #151926;
+  border: 1px solid var(--border);
+  color: var(--ink-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.hof-franchise-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(0, 153, 203, 0.14);
+  border: 1px solid rgba(0, 153, 203, 0.4);
+  color: var(--cyan-hi);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+.hof-title {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.hof-note {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--ink-body);
+}
+.hof-guide-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  margin-top: 2px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--cyan-hi);
+  text-decoration: none;
+}
+.hof-guide-link:hover { color: #ffffff; text-decoration: underline; }
+.hof-dots {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.hof-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(229, 169, 76, 0.5);
+  background: #1b2030;
+  padding: 0;
+  cursor: pointer;
+  transition: width 0.16s ease, background 0.16s ease;
+}
+.hof-dot.is-active {
+  width: 24px;
+  background: var(--gold);
+  border-color: #f3c474;
+}
+@media (max-width: 760px) {
+  .hof-section { padding: 14px 14px 12px; }
+  .hof-slide { grid-template-columns: 1fr; gap: 14px; padding: 12px; }
+  .hof-media img { max-height: 230px; }
+  .hof-title { font-size: 1.06rem; }
+}
+
 /* Final Polish: Crisp #e6e8ec nav tabs + Time Capsule gold active highlight + Editorial /trending/ cards */
 .site-nav a,
 .site-nav a.nav-ext {

@@ -62,6 +62,7 @@
 
 - [Grail Auctions](https://cardtimecapsule.com/watch/): Live public collector auctions across Goldin, Heritage Auctions, Fanatics Collect, and eBay.
 - [Trending This Week](https://cardtimecapsule.com/trending/): Active collector spotlights and matching live public auctions.
+- [Franchise Anniversary Calendar](https://cardtimecapsule.com/calendar/): Verified original debut dates and live anniversary countdowns across classic gaming, manga, anime, and TCG franchises.
 
 ## Localized Editions (EN, JA, ES, FR)
 
