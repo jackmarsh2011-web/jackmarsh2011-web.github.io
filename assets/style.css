@@ -1245,6 +1245,14 @@ main { padding: 40px 0 72px; }
 }
 .site-footer a { color: var(--ink-body); text-decoration: none; }
 .site-footer a:hover { color: var(--cyan-hi); text-decoration: underline; }
+.footer-affiliate-disclosure {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid rgba(36, 40, 51, 0.55);
+  font-size: 0.75rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+}
 
 /* Language Switcher (compact top-right pill) */
 .lang-switcher {
