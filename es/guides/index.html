@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=6a61eea5">
+  <link rel="stylesheet" href="/assets/style.css?v=e3449cf1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://cardtimecapsule.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://cardtimecapsule.com/es/guides/"}]}</script>
 </head>
 <body>
@@ -167,7 +167,7 @@
         <span class="brief-kicker">Boletín semanal</span>
         <h2 id="guides-brief-form-es-heading">Nuevas guías en tu correo</h2>
         <p class="brief-desc">Recibe nuestras últimas guías de coleccionismo directamente en tu bandeja.</p>
-        <form id="guides-brief-form-es" class="brief-form" action="#" method="post">
+        <form id="guides-brief-form-es" class="brief-form" action="https://subscribe.cardtimecapsule.com/api/subscribe" method="post">
           <label class="sr-only" for="guides-brief-form-es-email">Email</label>
           <input id="guides-brief-form-es-email" name="email" type="email" required autocomplete="email" placeholder="coleccionista@ejemplo.com">
           <input type="hidden" name="source_page" value="guides">
@@ -176,7 +176,7 @@
         </form>
         <p class="brief-note">Notas semanales gratuitas. Puedes darte de baja en cualquier momento.</p>
         <p id="guides-brief-form-es-status" class="brief-status" role="status" aria-live="polite"></p>
-      <script>(function(){var f=document.getElementById("guides-brief-form-es");if(!f)return;var ep="";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("guides-brief-form-es-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"Ya estabas suscrito al boletín de Time Capsule.":"Ya estás en la lista. Pronto recibirás el próximo envío de Time Capsule.";f.reset();}else{s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";}}).catch(function(){if(s)s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";});});})();</script>
+      <script>(function(){var f=document.getElementById("guides-brief-form-es");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("guides-brief-form-es-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"Ya estabas suscrito al boletín de Time Capsule.":"Ya estás en la lista. Pronto recibirás el próximo envío de Time Capsule.";f.reset();}else{s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";}}).catch(function(){if(s)s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";});});})();</script>
       </section>
   </main>
   <footer class="site-footer">

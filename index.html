@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=6a61eea5">
+  <link rel="stylesheet" href="/assets/style.css?v=e3449cf1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Time Capsule", "url": "https://cardtimecapsule.com/", "inLanguage": "en", "description": "Vintage Japanese trading cards, telecards, and retro gaming history, archived for collectors."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Time Capsule", "url": "https://cardtimecapsule.com/", "email": "hello@cardtimecapsule.com", "sameAs": ["https://x.com/cardtimecapsule", "https://www.youtube.com/@cardtimecapsuletv"]}</script>
 </head>
@@ -99,7 +99,7 @@
       <div class="trending-home-strip">
         <div class="trending-home-strip-left">
           <span class="pill">Trending This Week</span>
-          <span>1996 Pokémon First Prints &amp; Early Japanese Carddass &middot; Retro Nintendo &amp; Sega Boxed Cartridges</span>
+          <span>Doctor Doom &amp; Avengers: Doomsday &middot; 1996 Pokémon Japanese Origins &amp; Early Carddass</span>
         </div>
         <a class="trending-home-link" href="/trending/">View Trending This Week &rarr;</a>
       </div>
@@ -175,7 +175,7 @@
         <span class="brief-kicker">Weekly Newsletter</span>
         <h2 id="home-brief-form-en-heading">Weekly Time Capsule Brief</h2>
         <p class="brief-desc">Get the Weekly Time Capsule Brief: forgotten gems, notable sales, and new guides.</p>
-        <form id="home-brief-form-en" class="brief-form" action="#" method="post">
+        <form id="home-brief-form-en" class="brief-form" action="https://subscribe.cardtimecapsule.com/api/subscribe" method="post">
           <label class="sr-only" for="home-brief-form-en-email">Email</label>
           <input id="home-brief-form-en-email" name="email" type="email" required autocomplete="email" placeholder="collector@example.com">
           <input type="hidden" name="source_page" value="home">
@@ -184,7 +184,7 @@
         </form>
         <p class="brief-note">Free weekly archive notes. Unsubscribe anytime.</p>
         <p id="home-brief-form-en-status" class="brief-status" role="status" aria-live="polite"></p>
-      <script>(function(){var f=document.getElementById("home-brief-form-en");if(!f)return;var ep="";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("home-brief-form-en-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"You're already subscribed to the Time Capsule Brief.":"You're on the list! Watch your inbox for the next Time Capsule dispatch.";f.reset();}else{s.textContent="Please enter a valid email address and try again.";}}).catch(function(){if(s)s.textContent="Please enter a valid email address and try again.";});});})();</script>
+      <script>(function(){var f=document.getElementById("home-brief-form-en");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("home-brief-form-en-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"You're already subscribed to the Time Capsule Brief.":"You're on the list! Watch your inbox for the next Time Capsule dispatch.";f.reset();}else{s.textContent="Please enter a valid email address and try again.";}}).catch(function(){if(s)s.textContent="Please enter a valid email address and try again.";});});})();</script>
       </section>
   </main>
   <footer class="site-footer">

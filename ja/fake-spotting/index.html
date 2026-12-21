@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=6a61eea5">
+  <link rel="stylesheet" href="/assets/style.css?v=e3449cf1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "真贋チェック・鑑定ポイント", "description": "未使用テレカ、カードダス・プリズム、ヴィンテージカード、未開封レトロゲームやVHSの見分け方を解説しています。", "url": "https://cardtimecapsule.com/ja/fake-spotting/", "inLanguage": "ja", "dateModified": "2026-12-21"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://cardtimecapsule.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "真贋", "item": "https://cardtimecapsule.com/ja/fake-spotting/"}]}</script>
 </head>
@@ -108,7 +108,7 @@
         <span class="brief-kicker">週刊ニュースレター</span>
         <h2 id="fake-spotting-brief-form-ja-heading">真贋・偽造対策アラート</h2>
         <p class="brief-desc">最新の真贋チェックポイントと偽造対策ガイドをお届けします。</p>
-        <form id="fake-spotting-brief-form-ja" class="brief-form" action="#" method="post">
+        <form id="fake-spotting-brief-form-ja" class="brief-form" action="https://subscribe.cardtimecapsule.com/api/subscribe" method="post">
           <label class="sr-only" for="fake-spotting-brief-form-ja-email">Email</label>
           <input id="fake-spotting-brief-form-ja-email" name="email" type="email" required autocomplete="email" placeholder="collector@example.com">
           <input type="hidden" name="source_page" value="fake-spotting">
@@ -117,7 +117,7 @@
         </form>
         <p class="brief-note">週1回の無料アーカイブ便。いつでも解除できます。</p>
         <p id="fake-spotting-brief-form-ja-status" class="brief-status" role="status" aria-live="polite"></p>
-      <script>(function(){var f=document.getElementById("fake-spotting-brief-form-ja");if(!f)return;var ep="";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("fake-spotting-brief-form-ja-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"すでに Time Capsule ニュースレターにご登録済みです。":"登録が完了しました。次回の Time Capsule ニュースレターをお待ちください。";f.reset();}else{s.textContent="有効なメールアドレスを入力してもう一度お試しください。";}}).catch(function(){if(s)s.textContent="有効なメールアドレスを入力してもう一度お試しください。";});});})();</script>
+      <script>(function(){var f=document.getElementById("fake-spotting-brief-form-ja");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("fake-spotting-brief-form-ja-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"すでに Time Capsule ニュースレターにご登録済みです。":"登録が完了しました。次回の Time Capsule ニュースレターをお待ちください。";f.reset();}else{s.textContent="有効なメールアドレスを入力してもう一度お試しください。";}}).catch(function(){if(s)s.textContent="有効なメールアドレスを入力してもう一度お試しください。";});});})();</script>
       </section>
   </main>
   <footer class="site-footer">

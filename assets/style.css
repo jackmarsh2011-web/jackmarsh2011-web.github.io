@@ -1520,3 +1520,82 @@ main { padding: 40px 0 72px; }
 .checker-callout { margin: 0 0 24px; padding: 18px 20px; background: linear-gradient(90deg, rgba(0, 153, 203, 0.12), rgba(192, 126, 38, 0.08)); border: 1px solid var(--border); border-left: 3px solid var(--cyan); border-radius: var(--radius); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
 .checker-callout h2 { margin: 4px 0 4px; font-size: 1.12rem; color: var(--ink); }
 .checker-callout p { margin: 0; font-size: 0.90rem; color: var(--ink-muted); max-width: 56ch; }
+
+/* Final Polish: Crisp #e6e8ec nav tabs + Time Capsule gold active highlight + Editorial /trending/ cards */
+.site-nav a,
+.site-nav a.nav-ext {
+  color: #e6e8ec;
+  padding: 2px 6px;
+  border-radius: 6px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+.site-nav a:hover,
+.site-nav a.nav-ext:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+.site-nav a[aria-current="page"],
+.site-nav a.active {
+  color: #e5a94c;
+  background: rgba(229, 169, 76, 0.14);
+  border-bottom: 2px solid #c07e26;
+  font-weight: 800;
+}
+@media (max-width: 640px) {
+  .site-nav a,
+  .site-nav a.nav-ext {
+    padding: 2px 4px;
+  }
+}
+
+/* Editorial Trending This Week Cards */
+.key-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+  margin: 0 0 18px;
+}
+.key-item-card {
+  background: #0b0d12;
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--cyan);
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.key-item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.key-item-card h3 {
+  margin: 0;
+  font-size: 1.00rem;
+  color: var(--ink);
+  line-height: 1.35;
+}
+.key-item-note {
+  margin: 0;
+  font-size: 0.90rem;
+  color: var(--ink-body);
+}
+.key-item-context {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  padding-top: 8px;
+  border-top: 1px solid rgba(36, 40, 51, 0.7);
+}
+.editorial-takeaway {
+  margin: 0 0 18px;
+  padding: 12px 15px;
+  background: rgba(192, 126, 38, 0.08);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: 8px;
+  font-size: 0.90rem;
+  color: var(--ink-body);
+}

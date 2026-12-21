@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=6a61eea5">
+  <link rel="stylesheet" href="/assets/style.css?v=e3449cf1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Time Capsule", "url": "https://cardtimecapsule.com/ja/", "inLanguage": "ja", "description": "日本のヴィンテージ・トレーディングカード、テレホンカード、レトロゲーム史をまとめたコレクター向けアーカイブ。"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Time Capsule", "url": "https://cardtimecapsule.com/", "email": "hello@cardtimecapsule.com", "sameAs": ["https://x.com/cardtimecapsule", "https://www.youtube.com/@cardtimecapsuletv"]}</script>
 </head>
@@ -99,7 +99,7 @@
       <div class="trending-home-strip">
         <div class="trending-home-strip-left">
           <span class="pill">今週のトレンド</span>
-          <span>1996年ポケモン初期カードと初期カードダス &middot; レトロ任天堂・セガの箱付きカセット</span>
+          <span>ドクター・ドゥームと『アベンジャーズ: ドゥームズデイ』 &middot; 1996年ポケモン日本初期リリースとカードダス</span>
         </div>
         <a class="trending-home-link" href="/ja/trending/">今週のトレンドを見る &rarr;</a>
       </div>
@@ -175,7 +175,7 @@
         <span class="brief-kicker">週刊ニュースレター</span>
         <h2 id="home-brief-form-ja-heading">週刊 Time Capsule ブリーフ</h2>
         <p class="brief-desc">忘れられた名作、注目オークション、最新ガイドを毎週メールでお届けします。</p>
-        <form id="home-brief-form-ja" class="brief-form" action="#" method="post">
+        <form id="home-brief-form-ja" class="brief-form" action="https://subscribe.cardtimecapsule.com/api/subscribe" method="post">
           <label class="sr-only" for="home-brief-form-ja-email">Email</label>
           <input id="home-brief-form-ja-email" name="email" type="email" required autocomplete="email" placeholder="collector@example.com">
           <input type="hidden" name="source_page" value="home">
@@ -184,7 +184,7 @@
         </form>
         <p class="brief-note">週1回の無料アーカイブ便。いつでも解除できます。</p>
         <p id="home-brief-form-ja-status" class="brief-status" role="status" aria-live="polite"></p>
-      <script>(function(){var f=document.getElementById("home-brief-form-ja");if(!f)return;var ep="";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("home-brief-form-ja-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"すでに Time Capsule ニュースレターにご登録済みです。":"登録が完了しました。次回の Time Capsule ニュースレターをお待ちください。";f.reset();}else{s.textContent="有効なメールアドレスを入力してもう一度お試しください。";}}).catch(function(){if(s)s.textContent="有効なメールアドレスを入力してもう一度お試しください。";});});})();</script>
+      <script>(function(){var f=document.getElementById("home-brief-form-ja");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("home-brief-form-ja-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"すでに Time Capsule ニュースレターにご登録済みです。":"登録が完了しました。次回の Time Capsule ニュースレターをお待ちください。";f.reset();}else{s.textContent="有効なメールアドレスを入力してもう一度お試しください。";}}).catch(function(){if(s)s.textContent="有効なメールアドレスを入力してもう一度お試しください。";});});})();</script>
       </section>
   </main>
   <footer class="site-footer">

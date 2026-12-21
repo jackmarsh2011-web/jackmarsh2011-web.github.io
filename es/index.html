@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=6a61eea5">
+  <link rel="stylesheet" href="/assets/style.css?v=e3449cf1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Time Capsule", "url": "https://cardtimecapsule.com/es/", "inLanguage": "es", "description": "Cartas japonesas vintage, telecards e historia del videojuego retro, archivadas para coleccionistas."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Time Capsule", "url": "https://cardtimecapsule.com/", "email": "hello@cardtimecapsule.com", "sameAs": ["https://x.com/cardtimecapsule", "https://www.youtube.com/@cardtimecapsuletv"]}</script>
 </head>
@@ -99,7 +99,7 @@
       <div class="trending-home-strip">
         <div class="trending-home-strip-left">
           <span class="pill">Tendencias de la semana</span>
-          <span>Primeras ediciones Pokémon de 1996 y Carddass japonés &middot; Cartuchos retro de Nintendo y Sega en caja</span>
+          <span>Doctor Doom y Avengers: Doomsday &middot; Orígenes japoneses de Pokémon 1996 y Carddass</span>
         </div>
         <a class="trending-home-link" href="/es/trending/">Ver tendencias de la semana &rarr;</a>
       </div>
@@ -175,7 +175,7 @@
         <span class="brief-kicker">Boletín semanal</span>
         <h2 id="home-brief-form-es-heading">Resumen Semanal de Time Capsule</h2>
         <p class="brief-desc">Recibe el Resumen Semanal de Time Capsule: joyas olvidadas, ventas destacadas y nuevas guías.</p>
-        <form id="home-brief-form-es" class="brief-form" action="#" method="post">
+        <form id="home-brief-form-es" class="brief-form" action="https://subscribe.cardtimecapsule.com/api/subscribe" method="post">
           <label class="sr-only" for="home-brief-form-es-email">Email</label>
           <input id="home-brief-form-es-email" name="email" type="email" required autocomplete="email" placeholder="coleccionista@ejemplo.com">
           <input type="hidden" name="source_page" value="home">
@@ -184,7 +184,7 @@
         </form>
         <p class="brief-note">Notas semanales gratuitas. Puedes darte de baja en cualquier momento.</p>
         <p id="home-brief-form-es-status" class="brief-status" role="status" aria-live="polite"></p>
-      <script>(function(){var f=document.getElementById("home-brief-form-es");if(!f)return;var ep="";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("home-brief-form-es-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"Ya estabas suscrito al boletín de Time Capsule.":"Ya estás en la lista. Pronto recibirás el próximo envío de Time Capsule.";f.reset();}else{s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";}}).catch(function(){if(s)s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";});});})();</script>
+      <script>(function(){var f=document.getElementById("home-brief-form-es");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("home-brief-form-es-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"Ya estabas suscrito al boletín de Time Capsule.":"Ya estás en la lista. Pronto recibirás el próximo envío de Time Capsule.";f.reset();}else{s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";}}).catch(function(){if(s)s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";});});})();</script>
       </section>
   </main>
   <footer class="site-footer">
