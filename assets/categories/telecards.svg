@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Telecards collector guide banner">
+  <defs>
+    <linearGradient id="bg-telecards" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="55%" stop-color="#0d0f13"/>
+      <stop offset="100%" stop-color="#141822"/>
+    </linearGradient>
+    <pattern id="grid-telecards" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-tc" cx="76%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#0099cb" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#c07e26" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tc-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd54f"/>
+      <stop offset="100%" stop-color="#c07e26"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" fill="url(#bg-telecards)"/>
+  <rect width="640" height="360" fill="url(#grid-telecards)"/>
+
+  <!-- Time Capsule tri-stripe top bar -->
+  <rect x="0" y="0" width="214" height="4" fill="#c07e26"/>
+  <rect x="214" y="0" width="213" height="4" fill="#0099cb"/>
+  <rect x="427" y="0" width="213" height="4" fill="#d0001b"/>
+
+  <rect width="640" height="360" fill="url(#glow-tc)"/>
+
+  <!-- Left column typography -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="36" y="42" width="132" height="26" rx="13" fill="#151820" stroke="#29b6e8" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="102" y="59" text-anchor="middle" fill="#29b6e8" font-size="11" font-weight="700" letter-spacing="1.3">1982-2006</text>
+
+    <text x="36" y="108" fill="#9aa2b1" font-size="11" font-weight="700" letter-spacing="2.2">TIME CAPSULE · COLLECTOR GUIDE</text>
+    <text x="36" y="168" fill="#ffffff" font-size="42" font-weight="800" letter-spacing="-0.8">Telecards</text>
+    <rect x="36" y="186" width="56" height="3" rx="1.5" fill="#29b6e8"/>
+    <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">NTT · QUO · 50 &amp; 105 UNITS</text>
+    <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
+  </g>
+
+  <!-- Classic Japanese notched magnetic telephone card -->
+  <g transform="translate(490, 184)">
+    <!-- Back shadow card -->
+    <rect x="-102" y="-66" width="204" height="132" rx="10" transform="rotate(-6)" fill="#0d0f13" stroke="#242833" stroke-width="1.6"/>
+    <!-- Front notched telecard -->
+    <path d="M -98 -68 L -58 -68 A 10 10 0 0 0 -38 -68 L 98 -68 Q 108 -68 108 -58 L 108 58 Q 108 68 98 68 L -98 68 Q -108 68 -108 58 L -108 -58 Q -108 -68 -98 -68 Z" fill="#10141e" stroke="#29b6e8" stroke-opacity="0.75" stroke-width="2.2"/>
+    <!-- Top magnetic orientation arrow & corner unit bars -->
+    <polygon points="-86,-48 -72,-54 -72,-42" fill="#29b6e8"/>
+    <g fill="url(#tc-gold)">
+      <rect x="64" y="-54" width="28" height="4" rx="2"/>
+      <rect x="64" y="-46" width="28" height="4" rx="2"/>
+      <rect x="64" y="-38" width="28" height="4" rx="2"/>
+    </g>
+    <!-- Clean 5mm unused punch-track zone -->
+    <rect x="-92" y="-20" width="184" height="36" rx="6" fill="#080a0f" stroke="#c07e26" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="5 4"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#9aa2b1">
+      <text x="-76" y="2">0</text>
+      <text x="-44" y="2">10</text>
+      <text x="-6" y="2">30</text>
+      <text x="34" y="2" fill="#ffd54f">50</text>
+      <text x="64" y="2" fill="#29b6e8">105</text>
+    </g>
+    <!-- Bottom NTT-style stamp & dial keypad dots -->
+    <rect x="-92" y="30" width="76" height="22" rx="4" fill="#151820" stroke="#242833" stroke-width="1"/>
+    <text x="-54" y="45" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#ffffff" letter-spacing="1.2">50 UNITS</text>
+    <g fill="#29b6e8" fill-opacity="0.75">
+      <circle cx="48" cy="35" r="3"/><circle cx="60" cy="35" r="3"/><circle cx="72" cy="35" r="3"/>
+      <circle cx="48" cy="47" r="3"/><circle cx="60" cy="47" r="3"/><circle cx="72" cy="47" r="3"/>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="639" height="359" fill="none" stroke="#242833" stroke-width="1"/>
+</svg>

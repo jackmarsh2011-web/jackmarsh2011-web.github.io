@@ -24,6 +24,10 @@
 - [Pokémon Vintage Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/pokemon/): Collector hub for vintage 1990s Japanese Pokémon cards, Carddass, Topsun, early promos, and retro handheld gaming history.
 - [Yu-Gi-Oh! Vintage Bandai & OCG Collector Hub](https://cardtimecapsule.com/franchises/yu-gi-oh/): Collector hub for 1998 Bandai Yu-Gi-Oh! Carddass, early 1999 Konami OCG Series 1 releases, Game Boy promos, and vintage duel history.
 
-## Grail Auction Watch
+## Fake Spotting & Authentication
 
-- [Grail Auction Watch](https://cardtimecapsule.com/watch/): Curated public headline auction comps and notable collector listings across Goldin, Heritage Auctions, Fanatics Collect, and eBay.
+- [Fake Spotting & Authentication](https://cardtimecapsule.com/fake-spotting/): Collector authentication and fake-spotting guides for unused telecards, Carddass prisms, and sealed retro games and VHS.
+
+## Grail Auctions
+
+- [Grail Auctions](https://cardtimecapsule.com/watch/): Curated public headline auction comps and notable collector listings across Goldin, Heritage Auctions, Fanatics Collect, and eBay.
