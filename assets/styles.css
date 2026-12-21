@@ -326,39 +326,74 @@ main { padding: 40px 0 72px; }
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
 }
-.franchise-card {
-  background: var(--surface);
+.franchise-tile {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #050608;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
-  display: flex;
-  flex-direction: column;
+  text-decoration: none;
+  color: var(--ink);
   transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
 }
-.franchise-card:hover {
+.franchise-tile:hover,
+.franchise-tile:focus-visible {
   transform: translateY(-2px);
   border-color: var(--gold);
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(192, 126, 38, 0.35);
+  text-decoration: none;
+  outline: none;
 }
-.franchise-card-media {
-  display: block;
-  background: #050608;
-  border-bottom: 1px solid var(--border);
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-}
-.franchise-card-media img {
+.franchise-tile img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
-.franchise-card-body {
-  padding: 16px 18px 18px;
+.franchise-tile-cta {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
   display: flex;
-  flex-direction: column;
-  gap: 8px;
-  flex: 1;
+  align-items: center;
+  gap: 6px;
+  pointer-events: none;
+}
+.franchise-tile-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: rgba(13, 15, 19, 0.86);
+  border: 1px solid rgba(41, 182, 232, 0.45);
+  color: var(--cyan-hi);
+  backdrop-filter: blur(4px);
+}
+.franchise-tile-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: rgba(13, 15, 19, 0.9);
+  border: 1px solid rgba(192, 126, 38, 0.75);
+  color: #ffffff;
+  backdrop-filter: blur(4px);
+  transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+.franchise-tile:hover .franchise-tile-btn,
+.franchise-tile:focus-visible .franchise-tile-btn {
+  background: var(--gold);
+  border-color: var(--gold-hi);
+  color: #050608;
 }
 .franchise-card-pills {
   display: flex;
@@ -377,40 +412,6 @@ main { padding: 40px 0 72px; }
   border-color: rgba(0, 153, 203, 0.35);
   color: var(--cyan-hi);
 }
-.franchise-card h3 {
-  margin: 2px 0 0;
-  font-size: 1.08rem;
-  line-height: 1.3;
-}
-.franchise-card h3 a {
-  color: var(--ink);
-  text-decoration: none;
-}
-.franchise-card h3 a:hover {
-  color: var(--cyan-hi);
-}
-.franchise-card p {
-  margin: 0;
-  font-size: 0.9rem;
-  color: var(--ink-muted);
-  line-height: 1.5;
-}
-.franchise-card-foot {
-  margin-top: auto;
-  padding-top: 10px;
-  border-top: 1px solid var(--border);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 0.82rem;
-  color: var(--ink-muted);
-}
-.franchise-card-foot a {
-  color: var(--cyan-hi);
-  font-weight: 600;
-  text-decoration: none;
-}
-.franchise-card-foot a:hover { text-decoration: underline; }
 .franchise-banner {
   margin: 0 0 28px;
   max-width: var(--prose-w);
