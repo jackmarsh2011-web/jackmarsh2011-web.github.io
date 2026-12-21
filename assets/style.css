@@ -1628,49 +1628,33 @@ main { padding: 40px 0 72px; }
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
-.trending-hero-banner {
-  position: relative;
-  margin: 4px 0 22px;
-  padding: 24px 24px 26px;
-  background:
-    radial-gradient(circle at 88% 18%, rgba(47, 184, 114, 0.22), transparent 46%),
-    radial-gradient(circle at 14% 85%, rgba(229, 169, 76, 0.16), transparent 50%),
-    linear-gradient(135deg, #0b0f17 0%, #090d12 58%, #0c1713 100%);
-  border: 1px solid rgba(229, 169, 76, 0.42);
-  border-top: 3px solid #e5a94c;
-  border-radius: 14px;
+.trending-emblem-banner {
+  margin: 0 0 18px;
+  border-radius: 10px;
   overflow: hidden;
+  background: #080b10;
+  border: 1px solid rgba(255, 255, 255, 0.08);
 }
-.trending-hero-banner::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-  background-size: 28px 28px;
-  pointer-events: none;
+.trending-emblem-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
-.trending-hero-inner {
-  position: relative;
-  z-index: 1;
-}
-.trending-hero-emblem-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-bottom: 14px;
+.trending-hero-copy {
+  margin: 0 0 22px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
 }
 .trending-hero-pills {
   display: flex;
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
+  margin-bottom: 12px;
 }
 .trending-hero-kicker {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
   padding: 4px 10px;
   border-radius: 999px;
   font-size: 0.72rem;
@@ -1694,7 +1678,7 @@ main { padding: 40px 0 72px; }
   background: rgba(47, 184, 114, 0.14);
   border: 1px solid rgba(47, 184, 114, 0.4);
 }
-.trending-hero-banner h1 {
+.trending-hero-copy h1 {
   margin: 0 0 10px;
   font-size: clamp(1.55rem, 3.6vw, 2.25rem);
   line-height: 1.18;
@@ -1703,41 +1687,40 @@ main { padding: 40px 0 72px; }
 }
 .trending-hero-dek {
   margin: 0;
-  max-width: 72ch;
+  max-width: 74ch;
   font-size: 0.96rem;
   line-height: 1.58;
   color: #cfd6e3;
 }
-.trending-hero-watermark {
-  position: absolute;
-  right: 14px;
-  bottom: 10px;
-  z-index: 2;
-  font-size: 0.70rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: rgba(208, 215, 227, 0.65);
-  pointer-events: none;
-}
-@media (max-width: 600px) {
-  .trending-hero-banner {
-    padding: 18px 16px 26px;
-  }
-}
 .evolution-card figcaption {
-  padding: 10px 12px;
+  padding: 11px 13px;
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 4px;
   border-top: 1px solid rgba(36, 40, 51, 0.7);
 }
 .evolution-card strong {
-  font-size: 0.88rem;
+  font-size: 0.90rem;
   color: var(--ink);
+  line-height: 1.3;
 }
 .evolution-card span {
-  font-size: 0.78rem;
+  font-size: 0.80rem;
   color: var(--ink-muted);
+  line-height: 1.4;
+}
+.evolution-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #e5a94c;
+  text-decoration: none;
+  line-height: 1.38;
+}
+.evolution-link:hover {
+  color: #ffd17d;
+  text-decoration: underline;
 }
 
 /* Flagship 5-Part Weekly Collector Feature on /trending/ */

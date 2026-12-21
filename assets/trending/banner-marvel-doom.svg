@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Marvel Doctor Doom Weekly Collector Spotlight Emblem">
+  <defs>
+    <linearGradient id="doomBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0e14"/>
+      <stop offset="55%" stop-color="#0c1713"/>
+      <stop offset="100%" stop-color="#080b10"/>
+    </linearGradient>
+    <radialGradient id="emeraldGlow" cx="78%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#2fb872" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2fb872" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="16%" cy="55%" r="42%">
+      <stop offset="0%" stop-color="#e5a94c" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#e5a94c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steelGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d8e0eb"/>
+      <stop offset="50%" stop-color="#8b97a8"/>
+      <stop offset="100%" stop-color="#4e5866"/>
+    </linearGradient>
+    <linearGradient id="goldBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e5a94c"/>
+      <stop offset="50%" stop-color="#2fb872"/>
+      <stop offset="100%" stop-color="#c93636"/>
+    </linearGradient>
+    <pattern id="archGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="14" fill="url(#doomBg)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#archGrid)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#emeraldGlow)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#goldGlow)"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#goldBar)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="13" fill="none" stroke="#2fb872" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <!-- Left Archival Shield & Armored Mask Crest -->
+  <g transform="translate(56, 38)">
+    <polygon points="88,4 166,34 156,126 88,180 20,126 10,34" fill="#0d1814" stroke="#e5a94c" stroke-width="2.5"/>
+    <polygon points="88,16 154,42 146,120 88,166 30,120 22,42" fill="#10211a" stroke="#2fb872" stroke-opacity="0.7" stroke-width="1.4"/>
+    <!-- Stylized Hood Silhouette -->
+    <path d="M88,28 C58,34 40,62 38,104 L52,138 L88,154 L124,138 L138,104 C136,62 118,34 88,28 Z" fill="#195c3a" stroke="#2fb872" stroke-width="1.5"/>
+    <!-- Classic Flat-Silver Mask Crest -->
+    <path d="M88,44 L116,58 L113,108 L88,136 L63,108 L60,58 Z" fill="url(#steelGrad)" stroke="#090c10" stroke-width="2"/>
+    <line x1="88" y1="45" x2="88" y2="135" stroke="#3c4450" stroke-width="1.4"/>
+    <!-- Plain Dark Eye Slits (1962 authentic) -->
+    <polygon points="67,76 83,80 81,86 68,83" fill="#0b0e13"/>
+    <polygon points="109,76 93,80 95,86 108,83" fill="#0b0e13"/>
+    <!-- Mouth Grille -->
+    <rect x="74" y="102" width="28" height="15" rx="2" fill="#1b212b" stroke="#5c6675" stroke-width="1"/>
+    <line x1="81" y1="102" x2="81" y2="117" stroke="#8e99a8" stroke-width="1.2"/>
+    <line x1="88" y1="102" x2="88" y2="117" stroke="#8e99a8" stroke-width="1.2"/>
+    <line x1="95" y1="102" x2="95" y2="117" stroke="#8e99a8" stroke-width="1.2"/>
+    <!-- Gold Cloak Clasps -->
+    <circle cx="50" cy="134" r="9" fill="#e5a94c" stroke="#0b0e13" stroke-width="2"/>
+    <circle cx="126" cy="134" r="9" fill="#e5a94c" stroke="#0b0e13" stroke-width="2"/>
+    <path d="M59,136 Q88,148 117,136" fill="none" stroke="#e5a94c" stroke-width="2.2" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- Bold Archival Emblem Typography -->
+  <g transform="translate(268, 70)">
+    <rect x="0" y="0" width="256" height="28" rx="14" fill="#c93636" fill-opacity="0.18" stroke="#e54848" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="128" y="18.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#ff8f8f" letter-spacing="2.2">MARVEL COLLECTOR ARCHIVE</text>
+
+    <text x="0" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="52" font-weight="900" fill="#ffffff" letter-spacing="1.2">DOCTOR DOOM</text>
+    <text x="2" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#e5a94c" letter-spacing="2.4">1962 SILVER AGE  /  1990S CARDS  /  2026 DOOMSDAY</text>
+  </g>
+
+  <!-- Right Era Accent Tag -->
+  <g transform="translate(972, 54)">
+    <rect x="0" y="0" width="176" height="86" rx="10" fill="#0b1117" fill-opacity="0.82" stroke="#e5a94c" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="88" y="30" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#7ee3b0" letter-spacing="1.8">WEEKLY SPOTLIGHT</text>
+    <text x="88" y="57" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="900" fill="#ffffff">1962 - 2026</text>
+    <text x="88" y="75" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#9aa4b5">LATVERIA EDITION</text>
+  </g>
+
+  <!-- Subtle TC Corner Watermark -->
+  <text x="1174" y="242" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#b8c2d1" opacity="0.72">TC &#183; cardtimecapsule.com</text>
+</svg>
