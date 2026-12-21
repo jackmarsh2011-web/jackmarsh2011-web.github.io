@@ -28,6 +28,14 @@
 
 - [Fake Spotting & Authentication](https://cardtimecapsule.com/fake-spotting/): Collector authentication and fake-spotting guides for unused telecards, Carddass prisms, and sealed retro games and VHS.
 
-## Grail Auctions
+## Grail Auctions & Trending This Week
 
-- [Grail Auctions](https://cardtimecapsule.com/watch/): Curated public headline auction comps and notable collector listings across Goldin, Heritage Auctions, Fanatics Collect, and eBay.
+- [Grail Auctions](https://cardtimecapsule.com/watch/): Live public collector auctions across Goldin, Heritage Auctions, Fanatics Collect, and eBay.
+- [Trending This Week](https://cardtimecapsule.com/trending/): Active collector spotlights and matching live public auctions.
+
+## Localized Editions (EN, JA, ES, FR)
+
+- [English](https://cardtimecapsule.com/)
+- [Japanese (日本語)](https://cardtimecapsule.com/ja/)
+- [Spanish (Español)](https://cardtimecapsule.com/es/)
+- [French (Français)](https://cardtimecapsule.com/fr/)
