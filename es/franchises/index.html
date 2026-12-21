@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=4e56974d">
+  <link rel="stylesheet" href="/assets/style.css?v=e11bd2d0">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://cardtimecapsule.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Franquicias", "item": "https://cardtimecapsule.com/es/franchises/"}]}</script>
 </head>
 <body>
@@ -90,6 +90,13 @@
             var match = !q || hay.indexOf(q) !== -1;
             items[i].style.display = match ? "" : "none";
             if (match) visible++;
+          }
+          var secs = Array.prototype.slice.call(grid.querySelectorAll("[data-cat-section]"));
+          for (var s = 0; s < secs.length; s++) {
+            var scards = secs[s].querySelectorAll(".franchise-tile");
+            var anyVis = false;
+            for (var k = 0; k < scards.length; k++) { if (scards[k].style.display !== "none") { anyVis = true; break; } }
+            secs[s].style.display = anyVis ? "" : "none";
           }
           if (countEl) {
             countEl.textContent = (countEl.getAttribute("data-showing") || "Showing") + " " + visible + " " + (countEl.getAttribute("data-of") || "of") + " " + total;

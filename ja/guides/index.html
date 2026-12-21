@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=4e56974d">
+  <link rel="stylesheet" href="/assets/style.css?v=e11bd2d0">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://cardtimecapsule.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ガイド", "item": "https://cardtimecapsule.com/ja/guides/"}]}</script>
 </head>
 <body>
@@ -63,7 +63,7 @@
     <div class="archive-search-wrap" role="search">
       <label class="sr-only" for="guides-search-ja">Search</label>
       <input id="guides-search-ja" class="archive-search-input" type="search" placeholder="作品名、年代、キーワードでガイドを検索..." autocomplete="off">
-      <span id="guides-search-ja-count" class="archive-search-count" data-showing="表示中:" data-of="/">表示中: 8 / 8</span>
+      <span id="guides-search-ja-count" class="archive-search-count" data-showing="表示中:" data-of="/">表示中: 7 / 7</span>
       <button type="button" id="guides-search-ja-clear" class="archive-search-clear" style="display:none;">検索をクリア</button>
     </div>
     <div id="guides-search-ja-empty" class="archive-search-empty" style="display:none;">
@@ -91,6 +91,13 @@
             items[i].style.display = match ? "" : "none";
             if (match) visible++;
           }
+          var secs = Array.prototype.slice.call(grid.querySelectorAll("[data-cat-section]"));
+          for (var s = 0; s < secs.length; s++) {
+            var scards = secs[s].querySelectorAll(".guide-card");
+            var anyVis = false;
+            for (var k = 0; k < scards.length; k++) { if (scards[k].style.display !== "none") { anyVis = true; break; } }
+            secs[s].style.display = anyVis ? "" : "none";
+          }
           if (countEl) {
             countEl.textContent = (countEl.getAttribute("data-showing") || "Showing") + " " + visible + " " + (countEl.getAttribute("data-of") || "of") + " " + total;
           }
@@ -105,7 +112,48 @@
         if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", init); } else { init(); }
       })();
     </script>
-    <div class="card-grid" id="guides-grid">
+    <div id="guides-grid">
+    <section class="guides-cat-section" data-cat-section="cards">
+      <div class="guides-cat-head"><h2>カード</h2><span class="guides-cat-count">3</span></div>
+      <div class="card-grid">
+        <article class="guide-card" data-search="1996年ポケモン最初期カード完全ガイド: カードダス vs 旧裏第1弾 vs トップサン pokemon 最初期の日本製ポケモンカード3系統(1996年9月バンダイ・カードダス第1弾、1996年10月20日ポケモンカード旧裏第1弾、1997年トップサン)の正確な発売日、見分け方、psa 10鑑定数と公開オークション実績。 1996-pokemon-first-cards-carddass-base-topsun">
+          <a class="guide-card-media" href="/ja/guides/1996-pokemon-first-cards-carddass-base-topsun/">
+            <img src="/assets/franchises/pokemon.svg" alt="1996年ポケモン最初期カード完全ガイド: カードダス vs 旧裏第1弾 vs トップサン artwork" width="640" height="360" loading="eager" decoding="async">
+          </a>
+          <div class="guide-card-body">
+            <span class="card-tag">pokemon</span>
+            <h3><a href="/ja/guides/1996-pokemon-first-cards-carddass-base-topsun/">1996年ポケモン最初期カード完全ガイド: カードダス vs 旧裏第1弾 vs トップサン</a></h3>
+            <p>最初期の日本製ポケモンカード3系統(1996年9月バンダイ・カードダス第1弾、1996年10月20日ポケモンカード旧裏第1弾、1997年トップサン)の正確な発売日、見分け方、PSA 10鑑定数と公開オークション実績。</p>
+            <div class="card-meta"><span>更新日 2026-12-21</span><a href="/ja/guides/1996-pokemon-first-cards-carddass-base-topsun/">ガイドを読む &rarr;</a></div>
+          </div>
+        </article>
+        <article class="guide-card" data-search="ドラゴンボール最初期カード &amp; カードダス・プリズム真贋ガイド dragon-ball 1986年ナガサキヤのシールから1988年バンダイ・カードダス第1弾までの歴史、裏面表記による初版と復刻版(リプリント)の見分け方、偽造プリズムカードの確認ポイント。 first-dragon-ball-cards-carddass-prism-guide">
+          <a class="guide-card-media" href="/ja/guides/first-dragon-ball-cards-carddass-prism-guide/">
+            <img src="/assets/franchises/dragon-ball.svg" alt="ドラゴンボール最初期カード &amp; カードダス・プリズム真贋ガイド artwork" width="640" height="360" loading="eager" decoding="async">
+          </a>
+          <div class="guide-card-body">
+            <span class="card-tag">dragon ball</span>
+            <h3><a href="/ja/guides/first-dragon-ball-cards-carddass-prism-guide/">ドラゴンボール最初期カード &amp; カードダス・プリズム真贋ガイド</a></h3>
+            <p>1986年ナガサキヤのシールから1988年バンダイ・カードダス第1弾までの歴史、裏面表記による初版と復刻版(リプリント)の見分け方、偽造プリズムカードの確認ポイント。</p>
+            <div class="card-meta"><span>更新日 2026-12-21</span><a href="/ja/guides/first-dragon-ball-cards-carddass-prism-guide/">ガイドを読む &rarr;</a></div>
+          </div>
+        </article>
+        <article class="guide-card" data-search="first vintage one piece cards: 1999 bandai carddass hyper battle guide one-piece guide to the first vintage one piece cards: the 1998 weekly jump character card insert, bandai&#x27;s carddass hyper battle first stage of november 1999, the oda name copyright error, early promos such as c-j1, and condition and grading notes. first-vintage-one-piece-cards-1999-hyper-battle">
+          <a class="guide-card-media" href="/ja/guides/first-vintage-one-piece-cards-1999-hyper-battle/">
+            <img src="/assets/franchises/one-piece.svg" alt="First Vintage One Piece Cards: 1999 Bandai Carddass Hyper Battle Guide artwork" width="640" height="360" loading="eager" decoding="async">
+          </a>
+          <div class="guide-card-body">
+            <span class="card-tag">one piece</span>
+            <h3><a href="/ja/guides/first-vintage-one-piece-cards-1999-hyper-battle/">First Vintage One Piece Cards: 1999 Bandai Carddass Hyper Battle Guide</a></h3>
+            <p>Guide to the first vintage One Piece cards: the 1998 Weekly Jump character card insert, Bandai&#x27;s Carddass Hyper Battle First Stage of November 1999, the Oda name copyright error, early promos such as C-J1, and condition and grading notes.</p>
+            <div class="card-meta"><span>更新日 2026-12-21</span><a href="/ja/guides/first-vintage-one-piece-cards-1999-hyper-battle/">ガイドを読む &rarr;</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="guides-cat-section" data-cat-section="consoles_games">
+      <div class="guides-cat-head"><h2>ゲーム機・レトロゲーム</h2><span class="guides-cat-count">1</span></div>
+      <div class="card-grid">
         <article class="guide-card" data-search="ヴィンテージ・レトロゲーム &amp; vhs未開封・初版チェックガイド retro-games 未開封レトロゲームとヴィンテージvhsの工場シュリンク種類、再シュリンク(リシール)の見分け方、初版マーカー、日本版セルとレンタル版の判別法、2022年から2026年の公開オークション指標。 vintage-retro-game-vhs-collector-guide">
           <a class="guide-card-media" href="/ja/guides/vintage-retro-game-vhs-collector-guide/">
             <img src="/assets/categories/retro-games-vhs.svg" alt="ヴィンテージ・レトロゲーム &amp; VHS未開封・初版チェックガイド artwork" width="640" height="360" loading="eager" decoding="async">
@@ -117,6 +165,27 @@
             <div class="card-meta"><span>更新日 2026-12-21</span><a href="/ja/guides/vintage-retro-game-vhs-collector-guide/">ガイドを読む &rarr;</a></div>
           </div>
         </article>
+      </div>
+    </section>
+    <section class="guides-cat-section" data-cat-section="vhs">
+      <div class="guides-cat-head"><h2>VHS</h2><span class="guides-cat-count">1</span></div>
+      <div class="card-grid">
+        <article class="guide-card" data-search="first ever dragon ball z vhs: japanese and western release guide dragon-ball what was the first dragon ball z vhs? the first japanese release was toei video&#x27;s vhs of the first dbz movie on 9 february 1990, and the first us release was dragon ball z: arrival on 19 august 1997. timeline, retail vs rental marks, seal and first-print checks. first-ever-dragon-ball-z-vhs">
+          <a class="guide-card-media" href="/ja/guides/first-ever-dragon-ball-z-vhs/">
+            <img src="/assets/franchises/dragon-ball.svg" alt="First Ever Dragon Ball Z VHS: Japanese and Western Release Guide artwork" width="640" height="360" loading="eager" decoding="async">
+          </a>
+          <div class="guide-card-body">
+            <span class="card-tag">dragon ball</span>
+            <h3><a href="/ja/guides/first-ever-dragon-ball-z-vhs/">First Ever Dragon Ball Z VHS: Japanese and Western Release Guide</a></h3>
+            <p>What was the first Dragon Ball Z VHS? The first Japanese release was Toei Video&#x27;s VHS of the first DBZ movie on 9 February 1990, and the first US release was Dragon Ball Z: Arrival on 19 August 1997. Timeline, retail vs rental marks, seal and first-print checks.</p>
+            <div class="card-meta"><span>更新日 2026-12-21</span><a href="/ja/guides/first-ever-dragon-ball-z-vhs/">ガイドを読む &rarr;</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="guides-cat-section" data-cat-section="telephone_cards">
+      <div class="guides-cat-head"><h2>テレホンカード</h2><span class="guides-cat-count">2</span></div>
+      <div class="card-grid">
         <article class="guide-card" data-search="pokémon telephone cards: complete vintage collector guide pokemon collector guide to vintage japanese pokémon telephone cards from 1996 to the early 2000s: magazine prize cards, pokémon center openings, movie and ana cards, key eras, how to tell unused from used, fake tells and public sales records. pokemon-telephone-cards">
           <a class="guide-card-media" href="/ja/guides/pokemon-telephone-cards/">
             <img src="/assets/franchises/pokemon.svg" alt="Pokémon Telephone Cards: Complete Vintage Collector Guide artwork" width="640" height="360" loading="eager" decoding="async">
@@ -139,50 +208,8 @@
             <div class="card-meta"><span>更新日 2026-12-21</span><a href="/ja/guides/japanese-telecards-unused-fake-guide/">ガイドを読む &rarr;</a></div>
           </div>
         </article>
-        <article class="guide-card" data-search="first vintage one piece cards: 1999 bandai carddass hyper battle guide one-piece guide to the first vintage one piece cards: the 1998 weekly jump character card insert, bandai&#x27;s carddass hyper battle first stage of november 1999, the oda name copyright error, early promos such as c-j1, and condition and grading notes. first-vintage-one-piece-cards-1999-hyper-battle">
-          <a class="guide-card-media" href="/ja/guides/first-vintage-one-piece-cards-1999-hyper-battle/">
-            <img src="/assets/franchises/one-piece.svg" alt="First Vintage One Piece Cards: 1999 Bandai Carddass Hyper Battle Guide artwork" width="640" height="360" loading="eager" decoding="async">
-          </a>
-          <div class="guide-card-body">
-            <span class="card-tag">one piece</span>
-            <h3><a href="/ja/guides/first-vintage-one-piece-cards-1999-hyper-battle/">First Vintage One Piece Cards: 1999 Bandai Carddass Hyper Battle Guide</a></h3>
-            <p>Guide to the first vintage One Piece cards: the 1998 Weekly Jump character card insert, Bandai&#x27;s Carddass Hyper Battle First Stage of November 1999, the Oda name copyright error, early promos such as C-J1, and condition and grading notes.</p>
-            <div class="card-meta"><span>更新日 2026-12-21</span><a href="/ja/guides/first-vintage-one-piece-cards-1999-hyper-battle/">ガイドを読む &rarr;</a></div>
-          </div>
-        </article>
-        <article class="guide-card" data-search="first ever dragon ball z vhs: japanese and western release guide dragon-ball what was the first dragon ball z vhs? the first japanese release was toei video&#x27;s vhs of the first dbz movie on 9 february 1990, and the first us release was dragon ball z: arrival on 19 august 1997. timeline, retail vs rental marks, seal and first-print checks. first-ever-dragon-ball-z-vhs">
-          <a class="guide-card-media" href="/ja/guides/first-ever-dragon-ball-z-vhs/">
-            <img src="/assets/franchises/dragon-ball.svg" alt="First Ever Dragon Ball Z VHS: Japanese and Western Release Guide artwork" width="640" height="360" loading="eager" decoding="async">
-          </a>
-          <div class="guide-card-body">
-            <span class="card-tag">dragon ball</span>
-            <h3><a href="/ja/guides/first-ever-dragon-ball-z-vhs/">First Ever Dragon Ball Z VHS: Japanese and Western Release Guide</a></h3>
-            <p>What was the first Dragon Ball Z VHS? The first Japanese release was Toei Video&#x27;s VHS of the first DBZ movie on 9 February 1990, and the first US release was Dragon Ball Z: Arrival on 19 August 1997. Timeline, retail vs rental marks, seal and first-print checks.</p>
-            <div class="card-meta"><span>更新日 2026-12-21</span><a href="/ja/guides/first-ever-dragon-ball-z-vhs/">ガイドを読む &rarr;</a></div>
-          </div>
-        </article>
-        <article class="guide-card" data-search="ドラゴンボール最初期カード &amp; カードダス・プリズム真贋ガイド dragon-ball 1986年ナガサキヤのシールから1988年バンダイ・カードダス第1弾までの歴史、裏面表記による初版と復刻版(リプリント)の見分け方、偽造プリズムカードの確認ポイント。 first-dragon-ball-cards-carddass-prism-guide">
-          <a class="guide-card-media" href="/ja/guides/first-dragon-ball-cards-carddass-prism-guide/">
-            <img src="/assets/franchises/dragon-ball.svg" alt="ドラゴンボール最初期カード &amp; カードダス・プリズム真贋ガイド artwork" width="640" height="360" loading="eager" decoding="async">
-          </a>
-          <div class="guide-card-body">
-            <span class="card-tag">dragon ball</span>
-            <h3><a href="/ja/guides/first-dragon-ball-cards-carddass-prism-guide/">ドラゴンボール最初期カード &amp; カードダス・プリズム真贋ガイド</a></h3>
-            <p>1986年ナガサキヤのシールから1988年バンダイ・カードダス第1弾までの歴史、裏面表記による初版と復刻版(リプリント)の見分け方、偽造プリズムカードの確認ポイント。</p>
-            <div class="card-meta"><span>更新日 2026-12-21</span><a href="/ja/guides/first-dragon-ball-cards-carddass-prism-guide/">ガイドを読む &rarr;</a></div>
-          </div>
-        </article>
-        <article class="guide-card" data-search="1996年ポケモン最初期カード完全ガイド: カードダス vs 旧裏第1弾 vs トップサン pokemon 最初期の日本製ポケモンカード3系統(1996年9月バンダイ・カードダス第1弾、1996年10月20日ポケモンカード旧裏第1弾、1997年トップサン)の正確な発売日、見分け方、psa 10鑑定数と公開オークション実績。 1996-pokemon-first-cards-carddass-base-topsun">
-          <a class="guide-card-media" href="/ja/guides/1996-pokemon-first-cards-carddass-base-topsun/">
-            <img src="/assets/franchises/pokemon.svg" alt="1996年ポケモン最初期カード完全ガイド: カードダス vs 旧裏第1弾 vs トップサン artwork" width="640" height="360" loading="eager" decoding="async">
-          </a>
-          <div class="guide-card-body">
-            <span class="card-tag">pokemon</span>
-            <h3><a href="/ja/guides/1996-pokemon-first-cards-carddass-base-topsun/">1996年ポケモン最初期カード完全ガイド: カードダス vs 旧裏第1弾 vs トップサン</a></h3>
-            <p>最初期の日本製ポケモンカード3系統(1996年9月バンダイ・カードダス第1弾、1996年10月20日ポケモンカード旧裏第1弾、1997年トップサン)の正確な発売日、見分け方、PSA 10鑑定数と公開オークション実績。</p>
-            <div class="card-meta"><span>更新日 2026-12-21</span><a href="/ja/guides/1996-pokemon-first-cards-carddass-base-topsun/">ガイドを読む &rarr;</a></div>
-          </div>
-        </article>
+      </div>
+    </section>
     </div>
 
       <section class="brief-box" aria-labelledby="guides-brief-form-ja-heading">

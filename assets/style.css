@@ -2798,3 +2798,39 @@ main { padding: 40px 0 72px; }
   .site-nav a.nav-icon { width: 24px; height: 24px; }
   .site-nav a.nav-icon svg { width: 14px; height: 14px; }
 }
+
+/* Grouped category sections on /guides/ */
+.guides-cat-section {
+  margin: 0 0 32px;
+}
+.guides-cat-section:last-of-type {
+  margin-bottom: 12px;
+}
+.guides-cat-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.guides-cat-head h2 {
+  margin: 0;
+  font-size: 1.24rem;
+  color: #ffffff;
+  letter-spacing: 0.01em;
+}
+.guides-cat-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  background: rgba(192, 126, 38, 0.16);
+  border: 1px solid rgba(229, 169, 76, 0.45);
+  color: #f6cb7e;
+}
