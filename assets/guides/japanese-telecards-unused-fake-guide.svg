@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="UNUSED VS PUNCHED TELECARD SCHEMATIC">
+  <rect width="960" height="560" rx="14" fill="#000000"/>
+  <rect x="1" y="1" width="958" height="558" rx="13" fill="none" stroke="#242833" stroke-width="2"/>
+  <!-- Tri-stripe brand bar -->
+  <rect x="0" y="0" width="320" height="5" fill="#c07e26"/>
+  <rect x="320" y="0" width="320" height="5" fill="#0099cb"/>
+  <rect x="640" y="0" width="320" height="5" fill="#d0001b"/>
+  <!-- Header -->
+  <rect x="32" y="24" width="166" height="26" rx="5" fill="#151820" stroke="#242833" stroke-width="1"/>
+  <rect x="40" y="34" width="10" height="6" fill="#c07e26"/>
+  <rect x="50" y="34" width="10" height="6" fill="#0099cb"/>
+  <rect x="60" y="34" width="10" height="6" fill="#d0001b"/>
+  <text x="78" y="42" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">TIME CAPSULE</text>
+  <text x="928" y="42" text-anchor="end" fill="#9aa2b1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">ARCHIVAL REFERENCE</text>
+  <text x="32" y="84" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.3">UNUSED VS PUNCHED TELECARD SCHEMATIC</text>
+  <text x="32" y="108" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14">How to verify unused NTT telephone cards, unit bars, back codes, and altered-card tells</text>
+  <line x1="32" y1="124" x2="928" y2="124" stroke="#242833" stroke-width="1.5"/>
+
+  <!-- Left Panel: UNUSED -->
+  <rect x="32" y="142" width="432" height="248" rx="12" fill="#0d0f13" stroke="#0099cb" stroke-width="1.5"/>
+  <rect x="48" y="158" width="128" height="24" rx="4" fill="#082a38"/>
+  <text x="60" y="175" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">UNUSED CHECK</text>
+  <text x="448" y="175" text-anchor="end" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600">No holes = Unused</text>
+
+  <!-- Unused Card Drawing -->
+  <rect x="56" y="198" width="230" height="142" rx="10" fill="#151820" stroke="#3a4254" stroke-width="2"/>
+  <!-- 5mm Punch Zone highlight -->
+  <rect x="64" y="206" width="214" height="22" rx="4" fill="#0a222d" stroke="#0099cb" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="171" y="221" text-anchor="middle" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">CLEAN PUNCH ZONE (~5 MM)</text>
+  <!-- Corner Unit Bars -->
+  <rect x="242" y="242" width="30" height="5" rx="1" fill="#c07e26"/>
+  <rect x="242" y="252" width="30" height="5" rx="1" fill="#c07e26"/>
+  <rect x="242" y="262" width="30" height="5" rx="1" fill="#475063"/>
+  <!-- Magnetic stripe / back code -->
+  <rect x="68" y="294" width="206" height="24" rx="3" fill="#0a0c10" stroke="#242833"/>
+  <text x="171" y="310" text-anchor="middle" fill="#e4e7ee" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">50 (331-378)  NTT</text>
+
+  <!-- Right callouts inside Left Panel -->
+  <text x="302" y="216" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Zero Holes</text>
+  <text x="302" y="236" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Check both sides:</text>
+  <text x="302" y="254" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">holes go through.</text>
+  <text x="302" y="286" fill="#c07e26" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Corner Bars</text>
+  <text x="302" y="306" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">2 bars = 50 units</text>
+  <text x="302" y="324" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">3 bars = 105 units</text>
+  <text x="302" y="344" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Must match print</text>
+
+  <!-- Right Panel: USED / ALTERED TELLS -->
+  <rect x="496" y="142" width="432" height="248" rx="12" fill="#0d0f13" stroke="#d0001b" stroke-width="1.5"/>
+  <rect x="512" y="158" width="168" height="24" rx="4" fill="#33080e"/>
+  <text x="524" y="175" fill="#ff5a6e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">USED / ALTERED</text>
+  <text x="912" y="175" text-anchor="end" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600">Any hole = Used</text>
+
+  <!-- Punched Card Drawing -->
+  <rect x="520" y="198" width="214" height="142" rx="10" fill="#151820" stroke="#4a262c" stroke-width="2"/>
+  <rect x="528" y="206" width="198" height="22" rx="4" fill="#290c11" stroke="#d0001b" stroke-width="1"/>
+  <!-- Punched holes -->
+  <circle cx="556" cy="217" r="6" fill="#000000" stroke="#ff5a6e" stroke-width="2"/>
+  <circle cx="586" cy="217" r="6" fill="#000000" stroke="#ff5a6e" stroke-width="2"/>
+  <circle cx="616" cy="217" r="5" fill="#290c11" stroke="#c07e26" stroke-width="2" stroke-dasharray="2 2"/>
+  <text x="676" y="221" text-anchor="middle" fill="#ff8f9c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">PUNCH + DIMPLE</text>
+  <!-- Scale labels -->
+  <text x="542" y="254" fill="#9aa2b1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">0  1  5  10  30  50</text>
+  <rect x="532" y="294" width="190" height="24" rx="3" fill="#0a0c10" stroke="#242833"/>
+  <text x="627" y="310" text-anchor="middle" fill="#ff8f9c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">SEAM / TAPE / FILLER?</text>
+
+  <!-- Altered / Fake Tells List -->
+  <text x="748" y="216" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Red-Flag Tells</text>
+  <text x="748" y="240" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Filled / patched hole</text>
+  <text x="748" y="262" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Glossy tape on track</text>
+  <text x="748" y="284" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Shorter cut card</text>
+  <text x="748" y="306" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Blurry copyright line</text>
+  <text x="748" y="328" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Print on both sides</text>
+  <text x="748" y="350" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Glued sticker face</text>
+
+  <!-- Bottom Reference Strip: Units & Back Codes -->
+  <rect x="32" y="408" width="896" height="96" rx="10" fill="#0d0f13" stroke="#242833" stroke-width="1.5"/>
+  <text x="52" y="434" fill="#c07e26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">UNIT TIERS &amp; BACK CODE DECODER</text>
+  <text x="52" y="460" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="600">50 units (500 yen, 2 bars)   |   105 units (1,000 yen, 3 bars)   |   320 &amp; 540 units (4 &amp; 5 bars, pulled Dec 1991)</text>
+  <text x="52" y="486" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">6-digit code e.g. 331-378 = issuing office/region + design number.  110-xxx (from Apr 1986) = NTT blank stock, not proof of rarity.</text>
+
+  <!-- Footer watermark -->
+  <line x1="32" y1="518" x2="928" y2="518" stroke="#1b1f29" stroke-width="1"/>
+  <text x="32" y="542" fill="#9aa2b1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">TIME CAPSULE  |  cardtimecapsule.com</text>
+  <text x="928" y="542" text-anchor="end" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">@cardtimecapsule</text>
+</svg>

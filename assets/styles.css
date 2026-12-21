@@ -294,6 +294,28 @@ main { padding: 40px 0 72px; }
   border-radius: var(--radius);
   overflow: hidden;
 }
+
+.guide-visual {
+  margin: 0 0 30px;
+  max-width: var(--prose-w);
+  background: #000000;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.guide-visual img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.guide-visual figcaption {
+  padding: 11px 16px;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
 .hero-figure figcaption {
   padding: 10px 14px;
   font-size: 0.82rem;

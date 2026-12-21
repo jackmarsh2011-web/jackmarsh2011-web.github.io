@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="FACTORY SEAL &amp; VHS AUTHENTICATION CHECKLIST">
+  <rect width="960" height="580" rx="14" fill="#000000"/>
+  <rect x="1" y="1" width="958" height="578" rx="13" fill="none" stroke="#242833" stroke-width="2"/>
+  <!-- Tri-stripe brand bar -->
+  <rect x="0" y="0" width="320" height="5" fill="#c07e26"/>
+  <rect x="320" y="0" width="320" height="5" fill="#0099cb"/>
+  <rect x="640" y="0" width="320" height="5" fill="#d0001b"/>
+  <!-- Header -->
+  <rect x="32" y="24" width="166" height="26" rx="5" fill="#151820" stroke="#242833" stroke-width="1"/>
+  <rect x="40" y="34" width="10" height="6" fill="#c07e26"/>
+  <rect x="50" y="34" width="10" height="6" fill="#0099cb"/>
+  <rect x="60" y="34" width="10" height="6" fill="#d0001b"/>
+  <text x="78" y="42" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">TIME CAPSULE</text>
+  <text x="928" y="42" text-anchor="end" fill="#9aa2b1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">ARCHIVAL REFERENCE</text>
+  <text x="32" y="84" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.3">FACTORY SEAL &amp; VHS AUTHENTICATION CHECKLIST</text>
+  <text x="32" y="108" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14">Visual reference for H-seam &amp; Y-fold seals, reseal warning signs, and Japanese retail vs rental VHS marks</text>
+  <line x1="32" y1="124" x2="928" y2="124" stroke="#242833" stroke-width="1.5"/>
+
+  <!-- Panel 1: H-Seam & Factory Wrap -->
+  <rect x="32" y="142" width="286" height="378" rx="12" fill="#0d0f13" stroke="#0099cb" stroke-width="1.5"/>
+  <rect x="48" y="158" width="176" height="24" rx="4" fill="#082a38"/>
+  <text x="60" y="175" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">1. H-SEAM / FACTORY</text>
+
+  <!-- H-Seam Schematic Box -->
+  <rect x="92" y="198" width="166" height="122" rx="8" fill="#151820" stroke="#3a4254" stroke-width="2"/>
+  <line x1="92" y1="259" x2="258" y2="259" stroke="#29b6e8" stroke-width="2.5" stroke-dasharray="6 3"/>
+  <line x1="112" y1="198" x2="112" y2="320" stroke="#29b6e8" stroke-width="2"/>
+  <line x1="238" y1="198" x2="238" y2="320" stroke="#29b6e8" stroke-width="2"/>
+  <text x="175" y="251" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">H-OVERLAP SEAM</text>
+  <text x="175" y="338" text-anchor="middle" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11">Flat narrow welded seams</text>
+
+  <text x="48" y="364" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Factory Wrap Checks</text>
+  <text x="48" y="386" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- 2 flat, narrow welded seams</text>
+  <text x="48" y="408" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- 1 smooth folded edge</text>
+  <text x="48" y="430" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Even shrink across all sides</text>
+  <text x="48" y="452" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Old wrap relaxes at corners</text>
+  <text x="48" y="474" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Hype stickers sit under wrap</text>
+  <text x="48" y="502" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Other types: V-seam, Tube, 3-sided</text>
+
+  <!-- Panel 2: Y-Fold & Reseal Warnings -->
+  <rect x="337" y="142" width="286" height="378" rx="12" fill="#0d0f13" stroke="#d0001b" stroke-width="1.5"/>
+  <rect x="353" y="158" width="194" height="24" rx="4" fill="#33080e"/>
+  <text x="365" y="175" fill="#ff5a6e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">2. Y-FOLD &amp; RESEALS</text>
+
+  <!-- Y-Fold Schematic -->
+  <rect x="397" y="198" width="166" height="122" rx="8" fill="#151820" stroke="#3a4254" stroke-width="2"/>
+  <polyline points="397,198 446,259 397,320" fill="none" stroke="#c07e26" stroke-width="2.5"/>
+  <polyline points="563,198 514,259 563,320" fill="none" stroke="#c07e26" stroke-width="2.5"/>
+  <line x1="446" y1="259" x2="514" y2="259" stroke="#c07e26" stroke-width="2.5"/>
+  <text x="480" y="250" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">Y-FOLD ENDS</text>
+  <text x="480" y="338" text-anchor="middle" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11">Triangular folded corners</text>
+
+  <text x="353" y="364" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Reseal Warning Signs</text>
+  <text x="353" y="386" fill="#ff8f9c" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Weld where a fold belongs</text>
+  <text x="353" y="408" fill="#ff8f9c" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Doubled or offset seams</text>
+  <text x="353" y="430" fill="#ff8f9c" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Thick melted bead / dimples</text>
+  <text x="353" y="452" fill="#ff8f9c" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Drum-tight film on old tape</text>
+  <text x="353" y="474" fill="#ff8f9c" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Worn box under pristine film</text>
+  <text x="353" y="502" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Also watch for new tab on old film</text>
+
+  <!-- Panel 3: JP Retail vs Rental + Grading Note -->
+  <rect x="642" y="142" width="286" height="378" rx="12" fill="#0d0f13" stroke="#c07e26" stroke-width="1.5"/>
+  <rect x="658" y="158" width="204" height="24" rx="4" fill="#2e200a"/>
+  <text x="670" y="175" fill="#e6a84c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">3. JP RETAIL VS RENTAL</text>
+
+  <!-- Gold vs Silver JVA Hologram Badges -->
+  <rect x="658" y="198" width="254" height="58" rx="8" fill="#151820" stroke="#c07e26" stroke-width="1.5"/>
+  <circle cx="688" cy="227" r="16" fill="#c07e26" stroke="#f0c77c" stroke-width="2"/>
+  <text x="688" y="231" text-anchor="middle" fill="#000000" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="800">JVA</text>
+  <text x="716" y="222" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Gold JVA Hologram</text>
+  <text x="716" y="242" fill="#e6a84c" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Japanese Retail (Sell-Through)</text>
+
+  <rect x="658" y="266" width="254" height="58" rx="8" fill="#151820" stroke="#475063" stroke-width="1.5"/>
+  <circle cx="688" cy="295" r="16" fill="#8b93a3" stroke="#d0d5df" stroke-width="2"/>
+  <text x="688" y="299" text-anchor="middle" fill="#000000" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="800">JVA</text>
+  <text x="716" y="290" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Silver JVA Hologram</text>
+  <text x="716" y="310" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Rental copy (not retail sealed)</text>
+
+  <text x="658" y="354" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Key Grading Rules</text>
+  <text x="658" y="378" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Seal grade = condition only,</text>
+  <text x="668" y="408" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">not proof of factory seal</text>
+  <text x="658" y="422" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Studio watermark proves</text>
+  <text x="668" y="452" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">original film, not print run</text>
+  <text x="658" y="466" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Date by packaging &amp; art,</text>
+  <text x="668" y="484" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">not copyright year alone</text>
+
+  <!-- Footer watermark -->
+  <line x1="32" y1="538" x2="928" y2="538" stroke="#1b1f29" stroke-width="1"/>
+  <text x="32" y="562" fill="#9aa2b1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">TIME CAPSULE  |  cardtimecapsule.com</text>
+  <text x="928" y="562" text-anchor="end" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">@cardtimecapsule</text>
+</svg>

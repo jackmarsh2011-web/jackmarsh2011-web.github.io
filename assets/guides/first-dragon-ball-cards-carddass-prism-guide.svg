@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="DRAGON BALL FIRST CARDS &amp; PRISM CHECK (1986-1991)">
+  <rect width="960" height="580" rx="14" fill="#000000"/>
+  <rect x="1" y="1" width="958" height="578" rx="13" fill="none" stroke="#242833" stroke-width="2"/>
+  <!-- Tri-stripe brand bar -->
+  <rect x="0" y="0" width="320" height="5" fill="#c07e26"/>
+  <rect x="320" y="0" width="320" height="5" fill="#0099cb"/>
+  <rect x="640" y="0" width="320" height="5" fill="#d0001b"/>
+  <!-- Header -->
+  <rect x="32" y="24" width="166" height="26" rx="5" fill="#151820" stroke="#242833" stroke-width="1"/>
+  <rect x="40" y="34" width="10" height="6" fill="#c07e26"/>
+  <rect x="50" y="34" width="10" height="6" fill="#0099cb"/>
+  <rect x="60" y="34" width="10" height="6" fill="#d0001b"/>
+  <text x="78" y="42" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">TIME CAPSULE</text>
+  <text x="928" y="42" text-anchor="end" fill="#9aa2b1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">ARCHIVAL REFERENCE</text>
+  <text x="32" y="84" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.3">DRAGON BALL FIRST CARDS &amp; PRISM CHECK (1986-1991)</text>
+  <text x="32" y="108" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14">From 1986 Nagasakiya seals to 1988-1991 Bandai Carddass Parts 1-9, plus original vs reprint and prism tells</text>
+  <line x1="32" y1="124" x2="928" y2="124" stroke="#242833" stroke-width="1.5"/>
+
+  <!-- Top Zone: 1986-1991 Release Progression -->
+  <text x="32" y="152" fill="#c07e26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">1. RELEASE PROGRESSION (1986 TO 1991)</text>
+  <line x1="88" y1="192" x2="872" y2="192" stroke="#242833" stroke-width="3"/>
+
+  <!-- 5 progression cards -->
+  <rect x="32" y="170" width="168" height="114" rx="10" fill="#0d0f13" stroke="#c07e26" stroke-width="1.5"/>
+  <text x="46" y="196" fill="#c07e26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">FEB 1986</text>
+  <text x="46" y="218" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="800">Nagasakiya Seals</text>
+  <text x="46" y="240" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Part 1: 16 cards</text>
+  <text x="46" y="258" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Tenkaichi Cola candy</text>
+  <text x="46" y="274" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Blank white backs</text>
+
+  <rect x="214" y="170" width="154" height="114" rx="10" fill="#0d0f13" stroke="#242833" stroke-width="1.5"/>
+  <text x="228" y="196" fill="#e4e7ee" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">1986</text>
+  <text x="228" y="218" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="800">Bandai Postcards</text>
+  <text x="228" y="240" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Early licensed</text>
+  <text x="228" y="258" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Bandai issue</text>
+
+  <rect x="382" y="170" width="174" height="114" rx="10" fill="#0d0f13" stroke="#0099cb" stroke-width="1.5"/>
+  <text x="396" y="196" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">END OF 1988</text>
+  <text x="396" y="218" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="800">Carddass Part 1</text>
+  <text x="396" y="240" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Bandai vending</text>
+  <text x="396" y="258" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">42-card first set</text>
+  <text x="396" y="274" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">1st main-series run</text>
+
+  <rect x="570" y="170" width="170" height="114" rx="10" fill="#0d0f13" stroke="#242833" stroke-width="1.5"/>
+  <text x="584" y="196" fill="#e4e7ee" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">1989 - 1990</text>
+  <text x="584" y="218" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="800">Parts 2 to 6</text>
+  <text x="584" y="240" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">1989: Parts 2 &amp; 3</text>
+  <text x="584" y="258" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">1990: Parts 4, 5 &amp; 6</text>
+  <text x="584" y="274" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Saiyan / Namek arcs</text>
+
+  <rect x="754" y="170" width="174" height="114" rx="10" fill="#0d0f13" stroke="#242833" stroke-width="1.5"/>
+  <text x="768" y="196" fill="#e4e7ee" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">1991</text>
+  <text x="768" y="218" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="800">Parts 7 to 9</text>
+  <text x="768" y="240" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Frieza &amp; Super Saiyan</text>
+  <text x="768" y="258" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Early prism era</text>
+  <text x="768" y="274" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Main-series classic</text>
+
+  <!-- Bottom Zone: Original vs Reprint / Fake Check -->
+  <text x="32" y="318" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">2. ORIGINAL VS REPRINT &amp; PRISM FAKE CHECK</text>
+
+  <!-- Left Box: Original -->
+  <rect x="32" y="334" width="434" height="186" rx="12" fill="#0d0f13" stroke="#0099cb" stroke-width="1.5"/>
+  <rect x="48" y="350" width="172" height="24" rx="4" fill="#082a38"/>
+  <text x="60" y="367" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">ORIGINAL TELLS</text>
+  <text x="48" y="400" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Back credit:</text>
+  <text x="140" y="400" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">BANDAI 1988 or 1991 + MADE IN JAPAN</text>
+  <text x="48" y="424" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Prism foil:</text>
+  <text x="140" y="424" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Crisp honeycomb or dot pattern under tilt</text>
+  <text x="48" y="448" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Print dots:</text>
+  <text x="140" y="448" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Fine, regular dots &amp; sharp linework</text>
+  <text x="48" y="476" fill="#c07e26" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700">1988 caveat:</text>
+  <text x="140" y="476" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Also in 1989 file-book &amp; 1994 Expo quiz;</text>
+  <text x="140" y="494" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">check bottom-right back corner details.</text>
+
+  <!-- Right Box: Reprint & Fake -->
+  <rect x="494" y="334" width="434" height="186" rx="12" fill="#0d0f13" stroke="#d0001b" stroke-width="1.5"/>
+  <rect x="510" y="350" width="210" height="24" rx="4" fill="#33080e"/>
+  <text x="522" y="367" fill="#ff5a6e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">REPRINT &amp; FAKE TELLS</text>
+  <text x="510" y="400" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Reprint back:</text>
+  <text x="614" y="400" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Later year, no year, or newer Toei credit</text>
+  <text x="510" y="424" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Fake prism:</text>
+  <text x="614" y="424" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Dull, smeared, psychedelic, or flat sparkle</text>
+  <text x="510" y="448" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700">Print quality:</text>
+  <text x="614" y="448" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Fuzzy outlines or soft dot structure</text>
+  <text x="510" y="476" fill="#ff8f9c" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700">Best test:</text>
+  <text x="614" y="476" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">Tilt in two opposite directions &amp; compare</text>
+  <text x="614" y="494" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">directly against a verified genuine copy.</text>
+
+  <!-- Footer watermark -->
+  <line x1="32" y1="538" x2="928" y2="538" stroke="#1b1f29" stroke-width="1"/>
+  <text x="32" y="562" fill="#9aa2b1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">TIME CAPSULE  |  cardtimecapsule.com</text>
+  <text x="928" y="562" text-anchor="end" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">@cardtimecapsule</text>
+</svg>

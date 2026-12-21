@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="TIME CAPSULE ARCHIVAL CATEGORY MAP">
+  <rect width="960" height="580" rx="14" fill="#000000"/>
+  <rect x="1" y="1" width="958" height="578" rx="13" fill="none" stroke="#242833" stroke-width="2"/>
+  <!-- Tri-stripe brand bar -->
+  <rect x="0" y="0" width="320" height="5" fill="#c07e26"/>
+  <rect x="320" y="0" width="320" height="5" fill="#0099cb"/>
+  <rect x="640" y="0" width="320" height="5" fill="#d0001b"/>
+  <!-- Header -->
+  <rect x="32" y="24" width="166" height="26" rx="5" fill="#151820" stroke="#242833" stroke-width="1"/>
+  <rect x="40" y="34" width="10" height="6" fill="#c07e26"/>
+  <rect x="50" y="34" width="10" height="6" fill="#0099cb"/>
+  <rect x="60" y="34" width="10" height="6" fill="#d0001b"/>
+  <text x="78" y="42" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">TIME CAPSULE</text>
+  <text x="928" y="42" text-anchor="end" fill="#9aa2b1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">ARCHIVAL REFERENCE</text>
+  <text x="32" y="84" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.3">TIME CAPSULE ARCHIVAL CATEGORY MAP</text>
+  <text x="32" y="108" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14">Four core collector pillars connecting our verified guides, terminology, and authentication checklists</text>
+  <line x1="32" y1="124" x2="928" y2="124" stroke="#242833" stroke-width="1.5"/>
+
+  <!-- Pillar 1: Prepaid Cards -->
+  <rect x="32" y="142" width="436" height="180" rx="12" fill="#0d0f13" stroke="#c07e26" stroke-width="1.5"/>
+  <rect x="48" y="158" width="144" height="24" rx="4" fill="#2e200a"/>
+  <text x="60" y="175" fill="#e6a84c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">01  PREPAID CARDS</text>
+  <text x="48" y="206" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700">Telecards, QUO, Orange &amp; Io Cards</text>
+  <text x="48" y="232" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- 50 units (2 bars) &amp; 105 units (3 bars)</text>
+  <text x="48" y="254" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Punch hole check (no holes = unused)</text>
+  <text x="48" y="276" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- 6-digit back code &amp; 110 white-card stock</text>
+  <text x="48" y="298" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- IC telecards (1999+), altered-card tells</text>
+
+  <!-- Pillar 2: Carddass & Prisms -->
+  <rect x="492" y="142" width="436" height="180" rx="12" fill="#0d0f13" stroke="#0099cb" stroke-width="1.5"/>
+  <rect x="508" y="158" width="174" height="24" rx="4" fill="#082a38"/>
+  <text x="520" y="175" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">02  CARDDASS &amp; PRISMS</text>
+  <text x="508" y="206" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700">Early Japanese Vending &amp; TCG Lines</text>
+  <text x="508" y="232" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Bandai Carddass (vending, non-TCG)</text>
+  <text x="508" y="254" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Prism &amp; hidden prism (peel-tab foil)</text>
+  <text x="508" y="276" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Original 1988/1991 backs vs reprints</text>
+  <text x="508" y="298" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Topsun (1997) &amp; Base Set No Rarity Symbol</text>
+
+  <!-- Pillar 3: Sealed Games & VHS -->
+  <rect x="32" y="340" width="436" height="180" rx="12" fill="#0d0f13" stroke="#d0001b" stroke-width="1.5"/>
+  <rect x="48" y="356" width="184" height="24" rx="4" fill="#33080e"/>
+  <text x="60" y="373" fill="#ff5a6e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">03  SEALED GAMES &amp; VHS</text>
+  <text x="48" y="404" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700">Factory Wrap, Reseals &amp; Print Runs</text>
+  <text x="48" y="430" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- V-seam, H-seam, Y-fold, Tube &amp; 3-sided</text>
+  <text x="48" y="452" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Reseal checks (beads, dimples, box wear)</text>
+  <text x="48" y="474" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- JP Retail (Gold JVA) vs Rental (Silver JVA)</text>
+  <text x="48" y="496" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Studio watermarks &amp; first-print markers</text>
+
+  <!-- Pillar 4: Grading & Condition -->
+  <rect x="492" y="340" width="436" height="180" rx="12" fill="#0d0f13" stroke="#4a5368" stroke-width="1.5"/>
+  <rect x="508" y="356" width="186" height="24" rx="4" fill="#1b1f29"/>
+  <text x="520" y="373" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">04  GRADING &amp; CONDITION</text>
+  <text x="508" y="404" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700">Slabs, Pop Counts &amp; Verification</text>
+  <text x="508" y="430" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Third-party grading vs raw authentication</text>
+  <text x="508" y="452" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Seal grade = condition, not authenticity</text>
+  <text x="508" y="474" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Dated population counts &amp; label quirks</text>
+  <text x="508" y="496" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">- Surface, corners, prism &amp; magnetic checks</text>
+
+  <!-- Footer watermark -->
+  <line x1="32" y1="538" x2="928" y2="538" stroke="#1b1f29" stroke-width="1"/>
+  <text x="32" y="562" fill="#9aa2b1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">TIME CAPSULE  |  cardtimecapsule.com</text>
+  <text x="928" y="562" text-anchor="end" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">@cardtimecapsule</text>
+</svg>

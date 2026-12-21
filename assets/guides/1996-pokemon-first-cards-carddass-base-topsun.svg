@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="1996 POKEMON FIRST-CARDS RELEASE TIMELINE">
+  <rect width="960" height="560" rx="14" fill="#000000"/>
+  <rect x="1" y="1" width="958" height="558" rx="13" fill="none" stroke="#242833" stroke-width="2"/>
+  <!-- Tri-stripe brand bar -->
+  <rect x="0" y="0" width="320" height="5" fill="#c07e26"/>
+  <rect x="320" y="0" width="320" height="5" fill="#0099cb"/>
+  <rect x="640" y="0" width="320" height="5" fill="#d0001b"/>
+  <!-- Header -->
+  <rect x="32" y="24" width="166" height="26" rx="5" fill="#151820" stroke="#242833" stroke-width="1"/>
+  <rect x="40" y="34" width="10" height="6" fill="#c07e26"/>
+  <rect x="50" y="34" width="10" height="6" fill="#0099cb"/>
+  <rect x="60" y="34" width="10" height="6" fill="#d0001b"/>
+  <text x="78" y="42" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">TIME CAPSULE</text>
+  <text x="928" y="42" text-anchor="end" fill="#9aa2b1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">ARCHIVAL REFERENCE</text>
+  <text x="32" y="84" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.3">1996 POKEMON FIRST-CARDS RELEASE TIMELINE</text>
+  <text x="32" y="108" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14">Exact Japanese release order separating Bandai Carddass, Media Factory Base Set, and 1997 Topsun gum cards</text>
+  <line x1="32" y1="124" x2="928" y2="124" stroke="#242833" stroke-width="1.5"/>
+
+  <!-- Timeline Track -->
+  <line x1="72" y1="204" x2="888" y2="204" stroke="#242833" stroke-width="4"/>
+  <line x1="72" y1="204" x2="344" y2="204" stroke="#c07e26" stroke-width="4"/>
+  <line x1="344" y1="204" x2="616" y2="204" stroke="#0099cb" stroke-width="4"/>
+  <line x1="616" y1="204" x2="888" y2="204" stroke="#d0001b" stroke-width="4"/>
+
+  <!-- Node 1: May 1996 -->
+  <circle cx="132" cy="204" r="10" fill="#c07e26" stroke="#000000" stroke-width="3"/>
+  <text x="132" y="176" text-anchor="middle" fill="#c07e26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">MAY 1996</text>
+  <rect x="32" y="230" width="200" height="164" rx="10" fill="#0d0f13" stroke="#242833" stroke-width="1.5"/>
+  <text x="48" y="258" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="800">1. Bandai Club</text>
+  <text x="48" y="280" fill="#c07e26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">STICKERS (PRE-CARD)</text>
+  <text x="48" y="308" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Maker: Bandai</text>
+  <text x="48" y="330" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Earliest licensed</text>
+  <text x="48" y="348" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">sticker release before</text>
+  <text x="48" y="366" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">trading cards arrived.</text>
+
+  <!-- Node 2: Sep 1996 -->
+  <circle cx="364" cy="204" r="10" fill="#0099cb" stroke="#000000" stroke-width="3"/>
+  <text x="364" y="176" text-anchor="middle" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">21-30 SEP 1996</text>
+  <rect x="252" y="230" width="224" height="164" rx="10" fill="#0d0f13" stroke="#0099cb" stroke-width="1.5"/>
+  <text x="268" y="258" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="800">2. Carddass Part 1</text>
+  <text x="268" y="280" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">FIRST CARDS (NON-TCG)</text>
+  <text x="268" y="308" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Bandai vending (20 yen)</text>
+  <text x="268" y="328" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">~59 x 86 mm, no HP/attacks</text>
+  <text x="268" y="348" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Red &amp; green front bands</text>
+  <text x="268" y="368" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Part 2: 1-10 Oct 1996</text>
+
+  <!-- Node 3: Oct 1996 -->
+  <circle cx="604" cy="204" r="10" fill="#d0001b" stroke="#000000" stroke-width="3"/>
+  <text x="604" y="176" text-anchor="middle" fill="#ff5a6e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">20 OCT 1996</text>
+  <rect x="496" y="230" width="216" height="164" rx="10" fill="#0d0f13" stroke="#d0001b" stroke-width="1.5"/>
+  <text x="512" y="258" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="800">3. JP Base Set</text>
+  <text x="512" y="280" fill="#ff5a6e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">FIRST TCG EXPANSION</text>
+  <text x="512" y="308" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Media Factory, 102 cards</text>
+  <text x="512" y="328" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">63 x 88 mm playable TCG</text>
+  <text x="512" y="348" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">No Rarity Symbol 1st run</text>
+  <text x="512" y="368" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12">CoroCoro promo: 15 Oct</text>
+
+  <!-- Node 4: 1997 -->
+  <circle cx="828" cy="204" r="10" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+  <text x="828" y="176" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">1997</text>
+  <rect x="732" y="230" width="196" height="164" rx="10" fill="#0d0f13" stroke="#242833" stroke-width="1.5"/>
+  <text x="748" y="258" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="800">4. Topsun</text>
+  <text x="748" y="280" fill="#c07e26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">GUM-PACK CARDS</text>
+  <text x="748" y="308" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Top Seika (non-TCG)</text>
+  <text x="748" y="328" fill="#e4e7ee" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">~58.7 x 85.7 mm</text>
+  <text x="748" y="348" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Blue back (1st run)</text>
+  <text x="748" y="368" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Green back (later run)</text>
+
+  <!-- Bottom Callout: ©1995 Confusion -->
+  <rect x="32" y="414" width="896" height="90" rx="10" fill="#151820" stroke="#c07e26" stroke-width="1.5"/>
+  <text x="52" y="442" fill="#c07e26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800">KEY COLLECTOR TRAP: WHY TOPSUN CARDS SAY ©1995</text>
+  <text x="52" y="468" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14">The ©1995 notice is the Pokemon franchise copyright (Nintendo / Creatures / Game Freak), not the card print year.</text>
+  <text x="52" y="490" fill="#9aa2b1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13">Topsun cards released in 1997 (after Carddass and Base Set). PSA labels for the same card can read either 1995 or 1997.</text>
+
+  <!-- Footer watermark -->
+  <line x1="32" y1="518" x2="928" y2="518" stroke="#1b1f29" stroke-width="1"/>
+  <text x="32" y="542" fill="#9aa2b1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">TIME CAPSULE  |  cardtimecapsule.com</text>
+  <text x="928" y="542" text-anchor="end" fill="#29b6e8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">@cardtimecapsule</text>
+</svg>
