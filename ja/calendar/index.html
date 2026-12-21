@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=9f0c60e3">
+  <link rel="stylesheet" href="/assets/style.css?v=34fe1d51">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "フランチャイズ周年記念カレンダー", "description": "人気カード・漫画・アニメ・レトロゲームの正確な初回発売・連載開始日と、次の周年記念日までのカウントダウンを一覧で確認できます。", "url": "https://cardtimecapsule.com/ja/calendar/", "inLanguage": "ja", "dateModified": "2026-12-21"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://cardtimecapsule.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "カレンダー", "item": "https://cardtimecapsule.com/ja/calendar/"}]}</script>
 </head>
@@ -59,9 +59,42 @@
       <h1>フランチャイズ周年記念カレンダー</h1>
       <p>人気カード・漫画・アニメ・レトロゲームの正確な初回発売・連載開始日と、次の周年記念日までのカウントダウンを一覧で確認できます。</p>
     </div>
-    <div class="cal-toolbar"><span><strong>15</strong> フランチャイズ記念日</span><span>次の記念日が近い順に自動並び替え</span></div>
+    <div class="cal-filter-bar" role="group" aria-label="Filter calendar milestones"><button type="button" class="cal-filter-btn is-active" data-cal-filter="all" aria-pressed="true">すべて</button><button type="button" class="cal-filter-btn" data-cal-filter="anniversary" aria-pressed="false">記念日</button><button type="button" class="cal-filter-btn" data-cal-filter="release" aria-pressed="false">2027年公開</button></div>
+    <div class="cal-toolbar"><span><strong id="cal-visible-count">43</strong> フランチャイズ記念日</span><span>次の記念日が近い順に自動並び替え</span></div>
     <div class="cal-grid" id="cal-grid">
-      <article class="cal-card" data-id="zelda-debut" data-month="2" data-day="21" data-debut="1986">
+      <article class="cal-card is-soon" data-id="sailor-moon-1991" data-type="anniversary" data-target-date="" data-month="12" data-day="28" data-debut="1991">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと7日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">美少女戦士セーラームーン 連載開始記念日</h2>
+          <p class="cal-subtitle">1991年12月28日 &middot; <span data-cal-anniv>35周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/sailor-moon.svg" alt="Sailor Moon" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1991年12月28日発売の『なかよし』1992年2月号で武内直子氏『美少女戦士セーラームーン』が始まりました。</p>
+        </div>
+      </article>
+      <article class="cal-card is-soon" data-id="demon-slayer-2016" data-type="anniversary" data-target-date="" data-month="2" data-day="15" data-debut="2016">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと56日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">鬼滅の刃 連載開始記念日</h2>
+          <p class="cal-subtitle">2016年2月15日 &middot; <span data-cal-anniv>11周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/demon-slayer.svg" alt="Demon Slayer" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">2016年2月15日発売の週刊少年ジャンプ11号で吾峠呼世晴氏『鬼滅の刃』が連載開始しました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="zelda-debut" data-type="anniversary" data-target-date="" data-month="2" data-day="21" data-debut="1986">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと62日</span>
@@ -77,7 +110,7 @@
           <p class="cal-note">1986年2月21日にファミコンディスクシステムで発売され、任天堂を代表する冒険シリーズが始まりました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="pokemon-day" data-month="2" data-day="27" data-debut="1996">
+      <article class="cal-card" data-id="pokemon-day" data-type="anniversary" data-target-date="" data-month="2" data-day="27" data-debut="1996">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと68日</span>
@@ -93,7 +126,71 @@
           <p class="cal-note">1996年2月27日にゲームボーイ用『ポケットモンスター 赤・緑』が日本で発売されました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="batman-debut" data-month="3" data-day="30" data-debut="1939">
+      <article class="cal-card" data-id="hunter-x-hunter-1998" data-type="anniversary" data-target-date="" data-month="3" data-day="3" data-debut="1998">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと72日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">HUNTER×HUNTER 連載開始記念日</h2>
+          <p class="cal-subtitle">1998年3月3日 &middot; <span data-cal-anniv>29周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/hunter-x-hunter.svg" alt="Hunter x Hunter" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1998年3月3日発売の週刊少年ジャンプ14号で冨樫義博氏『HUNTER×HUNTER』が始まりました。</p>
+        </div>
+      </article>
+      <article class="cal-card is-release" data-id="release-sonic-4-2027" data-type="release" data-target-date="2027-03-19" data-month="3" data-day="19" data-debut="2027">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと88日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">ソニック・ザ・ムービー第4作</h2>
+          <p class="cal-subtitle">劇場公開予定 &middot; 2027年3月19日</p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/sonic.svg" alt="Sonic the Hedgehog" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">パラマウント制作『ソニック』映画第4作が2027年3月19日公開予定で、初期メガドライブ版や90年代セガ販促品に注目が集まります。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="resident-evil-1996" data-type="anniversary" data-target-date="" data-month="3" data-day="22" data-debut="1996">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと91日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">バイオハザード 初代PS版発売記念日</h2>
+          <p class="cal-subtitle">1996年3月22日 &middot; <span data-cal-anniv>31周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/resident-evil.svg" alt="Resident Evil" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1996年3月22日にカプコンから初代PlayStation用『バイオハザード』が発売されました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="kingdom-hearts-2002" data-type="anniversary" data-target-date="" data-month="3" data-day="28" data-debut="2002">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと97日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">キングダム ハーツ PS2版発売記念日</h2>
+          <p class="cal-subtitle">2002年3月28日 &middot; <span data-cal-anniv>25周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/kingdom-hearts.svg" alt="Kingdom Hearts" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">2002年3月28日にスクウェアからPS2用『キングダム ハーツ』が日本で発売されました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="batman-debut" data-type="anniversary" data-target-date="" data-month="3" data-day="30" data-debut="1939">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと99日</span>
@@ -109,7 +206,103 @@
           <p class="cal-note">1939年3月30日発売の『Detective Comics #27』でバットマンが初登場しました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="ghibli-founding" data-month="6" data-day="15" data-debut="1985">
+      <article class="cal-card" data-id="gundam-1979" data-type="anniversary" data-target-date="" data-month="4" data-day="7" data-debut="1979">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと107日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">機動戦士ガンダム 初回放送記念日</h2>
+          <p class="cal-subtitle">1979年4月7日 &middot; <span data-cal-anniv>48周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/gundam.svg" alt="Mobile Suit Gundam" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1979年4月7日に『機動戦士ガンダム』が初放送され、リアルロボットアニメの歴史が始まりました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="simpsons-1987" data-type="anniversary" data-target-date="" data-month="4" data-day="19" data-debut="1987">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと119日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">ザ・シンプソンズ テレビ初放送記念日</h2>
+          <p class="cal-subtitle">1987年4月19日 &middot; <span data-cal-anniv>40周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/simpsons.svg" alt="The Simpsons" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1987年4月19日に『トレイシー・ウルマン・ショー』内の短編として『ザ・シンプソンズ』が初放送されました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="kirby-1992" data-type="anniversary" data-target-date="" data-month="4" data-day="27" data-debut="1992">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと127日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">星のカービィ 発売記念日</h2>
+          <p class="cal-subtitle">1992年4月27日 &middot; <span data-cal-anniv>35周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/kirby.svg" alt="Kirby" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1992年4月27日にゲームボーイ用『星のカービィ』が日本で発売されました。</p>
+        </div>
+      </article>
+      <article class="cal-card is-release" data-id="release-zelda-movie-2027" data-type="release" data-target-date="2027-04-30" data-month="4" data-day="30" data-debut="2027">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと130日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">実写映画『ゼルダの伝説』</h2>
+          <p class="cal-subtitle">劇場公開予定 &middot; 2027年4月30日</p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/zelda.svg" alt="The Legend of Zelda" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">任天堂とソニーによる実写映画『ゼルダの伝説』が2027年4月30日公開予定で、初代ディスク版や金カートリッジに注目が集まります。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="star-wars-1977" data-type="anniversary" data-target-date="" data-month="5" data-day="25" data-debut="1977">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと155日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">スター・ウォーズ 全米公開記念日</h2>
+          <p class="cal-subtitle">1977年5月25日 &middot; <span data-cal-anniv>50周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/star-wars.svg" alt="Star Wars" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1977年5月25日に『スター・ウォーズ』が全米公開され、同年Topps第1弾カードも登場しました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="dragon-quest-1986" data-type="anniversary" data-target-date="" data-month="5" data-day="27" data-debut="1986">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと157日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">ドラゴンクエストの日（ファミコン版発売日）</h2>
+          <p class="cal-subtitle">1986年5月27日 &middot; <span data-cal-anniv>41周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/dragon-quest.svg" alt="Dragon Quest" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1986年5月27日にエニックスからファミコン用『ドラゴンクエスト』が発売されました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="ghibli-founding" data-type="anniversary" data-target-date="" data-month="6" data-day="15" data-debut="1985">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと176日</span>
@@ -125,7 +318,23 @@
           <p class="cal-note">1985年6月15日に宮崎駿・高畑勲・鈴木敏夫らによって東京で設立されました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="sonic-debut" data-month="6" data-day="23" data-debut="1991">
+      <article class="cal-card is-release" data-id="release-beyond-spider-verse-2027" data-type="release" data-target-date="2027-06-18" data-month="6" data-day="18" data-debut="2027">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと179日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">スパイダーマン：ビヨンド・ザ・スパイダーバース</h2>
+          <p class="cal-subtitle">劇場公開予定 &middot; 2027年6月18日</p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/spider-man.svg" alt="Spider-Man" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">ソニー・ピクチャーズの三部作完結編が2027年6月18日公開予定で、マイルズ初登場号や90年代スパイダーマンホロカードが注目されます。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="sonic-debut" data-type="anniversary" data-target-date="" data-month="6" data-day="23" data-debut="1991">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと184日</span>
@@ -141,7 +350,71 @@
           <p class="cal-note">1991年6月23日に北米メガドライブ（Genesis）で発売され、16ビット時代を象徴する名作となりました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="one-piece-debut" data-month="7" data-day="22" data-debut="1997">
+      <article class="cal-card" data-id="digimon-1997" data-type="anniversary" data-target-date="" data-month="6" data-day="26" data-debut="1997">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと187日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">デジタルモンスター 発売記念日</h2>
+          <p class="cal-subtitle">1997年6月26日 &middot; <span data-cal-anniv>30周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/digimon.svg" alt="Digimon" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1997年6月26日にバンダイから初代携帯液晶ゲーム『デジタルモンスター』が発売されました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="harry-potter-1997" data-type="anniversary" data-target-date="" data-month="6" data-day="26" data-debut="1997">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと187日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">ハリー・ポッター第1巻 英国初版発売日</h2>
+          <p class="cal-subtitle">1997年6月26日 &middot; <span data-cal-anniv>30周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/harry-potter.svg" alt="Harry Potter" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1997年6月26日に英国ブルームズベリー社から『ハリー・ポッターと賢者の石』初版が刊行されました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="my-hero-academia-2014" data-type="anniversary" data-target-date="" data-month="7" data-day="7" data-debut="2014">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと198日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">僕のヒーローアカデミア 連載開始記念日</h2>
+          <p class="cal-subtitle">2014年7月7日 &middot; <span data-cal-anniv>13周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/my-hero-academia.svg" alt="My Hero Academia" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">2014年7月7日発売の週刊少年ジャンプ32号で堀越耕平氏『僕のヒーローアカデミア』が始まりました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="metal-gear-1987" data-type="anniversary" data-target-date="" data-month="7" data-day="13" data-debut="1987">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと204日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">メタルギア MSX2版発売記念日</h2>
+          <p class="cal-subtitle">1987年7月13日 &middot; <span data-cal-anniv>40周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/metal-gear.svg" alt="Metal Gear" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1987年7月13日にコナミからMSX2用『メタルギア』が日本で発売されました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="one-piece-debut" data-type="anniversary" data-target-date="" data-month="7" data-day="22" data-debut="1997">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと213日</span>
@@ -157,7 +430,23 @@
           <p class="cal-note">1997年7月22日発売の週刊少年ジャンプ34号で尾田栄一郎氏の連載が始まりました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="mtg-alpha" data-month="8" data-day="5" data-debut="1993">
+      <article class="cal-card is-release" data-id="release-minecraft-squared-2027" data-type="release" data-target-date="2027-07-23" data-month="7" data-day="23" data-debut="2027">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと214日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">マインクラフト／ザ・ムービー 続編</h2>
+          <p class="cal-subtitle">劇場公開予定 &middot; 2027年7月23日</p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/minecraft.svg" alt="Minecraft" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">ワーナー公式続編が2027年7月23日公開予定で、初期Xbox 360パッケージ版や日本向けコンソール初版に注目が集まります。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="mtg-alpha" data-type="anniversary" data-target-date="" data-month="8" data-day="5" data-debut="1993">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと227日</span>
@@ -173,7 +462,55 @@
           <p class="cal-note">1993年8月5日のGen Conでリミテッド・エディション（アルファ版）が初公開されました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="marvel-comics-1" data-month="8" data-day="31" data-debut="1939">
+      <article class="cal-card" data-id="metroid-1986" data-type="anniversary" data-target-date="" data-month="8" data-day="6" data-debut="1986">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと228日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">メトロイド 発売記念日</h2>
+          <p class="cal-subtitle">1986年8月6日 &middot; <span data-cal-anniv>41周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/metroid.svg" alt="Metroid" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1986年8月6日に任天堂からファミコンディスクシステム用『メトロイド』が発売されました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="bleach-2001" data-type="anniversary" data-target-date="" data-month="8" data-day="7" data-debut="2001">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと229日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">BLEACH 連載開始記念日</h2>
+          <p class="cal-subtitle">2001年8月7日 &middot; <span data-cal-anniv>26周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/bleach.svg" alt="Bleach" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">2001年8月7日発売の週刊少年ジャンプ36・37合併号で久保帯人氏『BLEACH』が連載開始しました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="street-fighter-1987" data-type="anniversary" data-target-date="" data-month="8" data-day="30" data-debut="1987">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと252日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">ストリートファイター アーケード稼働記念日</h2>
+          <p class="cal-subtitle">1987年8月30日 &middot; <span data-cal-anniv>40周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/street-fighter.svg" alt="Street Fighter" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1987年8月30日にカプコンから初代『ストリートファイター』がアーケード稼働しました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="marvel-comics-1" data-type="anniversary" data-target-date="" data-month="8" data-day="31" data-debut="1939">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと253日</span>
@@ -189,7 +526,7 @@
           <p class="cal-note">1939年8月31日にTimely Publicationsから『Marvel Comics #1』が発売されました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="super-mario-bros" data-month="9" data-day="13" data-debut="1985">
+      <article class="cal-card" data-id="super-mario-bros" data-type="anniversary" data-target-date="" data-month="9" data-day="13" data-debut="1985">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと266日</span>
@@ -205,7 +542,7 @@
           <p class="cal-note">1985年9月13日に任天堂からファミコン用ソフトとして発売され、家庭用ゲームの歴史を変えました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="yugioh-debut" data-month="9" data-day="17" data-debut="1996">
+      <article class="cal-card" data-id="yugioh-debut" data-type="anniversary" data-target-date="" data-month="9" data-day="17" data-debut="1996">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと270日</span>
@@ -221,7 +558,7 @@
           <p class="cal-note">1996年9月17日発売の週刊少年ジャンプ42号で高橋和希氏の連載が始まりました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="naruto-debut" data-month="9" data-day="21" data-debut="1999">
+      <article class="cal-card" data-id="naruto-debut" data-type="anniversary" data-target-date="" data-month="9" data-day="21" data-debut="1999">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと274日</span>
@@ -237,7 +574,23 @@
           <p class="cal-note">1999年9月21日発売の週刊少年ジャンプ43号で岸本斉史氏の連載が始まりました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="pokemon-tcg-jp" data-month="10" data-day="20" data-debut="1996">
+      <article class="cal-card" data-id="evangelion-1995" data-type="anniversary" data-target-date="" data-month="10" data-day="4" data-debut="1995">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと287日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">新世紀エヴァンゲリオン 初回放送記念日</h2>
+          <p class="cal-subtitle">1995年10月4日 &middot; <span data-cal-anniv>32周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/evangelion.svg" alt="Neon Genesis Evangelion" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1995年10月4日にテレビ東京系で『新世紀エヴァンゲリオン』の放送が始まりました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="pokemon-tcg-jp" data-type="anniversary" data-target-date="" data-month="10" data-day="20" data-debut="1996">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと303日</span>
@@ -253,7 +606,39 @@
           <p class="cal-note">1996年10月20日にメディアファクトリーから日本版ポケモンカード第1弾が発売されました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="dragon-ball-debut" data-month="11" data-day="20" data-debut="1984">
+      <article class="cal-card" data-id="hello-kitty-1974" data-type="anniversary" data-target-date="" data-month="11" data-day="1" data-debut="1974">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと315日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">ハローキティ（サンリオ）誕生記念日</h2>
+          <p class="cal-subtitle">1974年11月1日 &middot; <span data-cal-anniv>53周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/hello-kitty.svg" alt="Hello Kitty / Sanrio" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1974年11月1日にサンリオからハローキティが誕生しました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="disney-steamboat-willie" data-type="anniversary" data-target-date="" data-month="11" data-day="18" data-debut="1928">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと332日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">ディズニー・ミッキーマウス誕生記念日（蒸気船ウィリー）</h2>
+          <p class="cal-subtitle">1928年11月18日 &middot; <span data-cal-anniv>99周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/disney.svg" alt="Disney" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1928年11月18日にニューヨークで『蒸気船ウィリー』が公開され、ミッキーマウスがスクリーンデビューしました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="dragon-ball-debut" data-type="anniversary" data-target-date="" data-month="11" data-day="20" data-debut="1984">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと334日</span>
@@ -269,7 +654,23 @@
           <p class="cal-note">1984年11月20日発売の週刊少年ジャンプ51号で鳥山明氏の連載が始まりました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="playstation-launch" data-month="12" data-day="3" data-debut="1994">
+      <article class="cal-card" data-id="doraemon-1969" data-type="anniversary" data-target-date="" data-month="12" data-day="1" data-debut="1969">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと345日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">ドラえもん 連載開始記念日</h2>
+          <p class="cal-subtitle">1969年12月1日 &middot; <span data-cal-anniv>58周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/doraemon.svg" alt="Doraemon" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1969年12月1日発売の小学館の学年誌1970年1月号で藤子・F・不二雄氏『ドラえもん』が始まりました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="playstation-launch" data-type="anniversary" data-target-date="" data-month="12" data-day="3" data-debut="1994">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと347日</span>
@@ -285,7 +686,55 @@
           <p class="cal-note">1994年12月3日にソニーから初代PlayStation（SCPH-1000）が日本で発売されました。</p>
         </div>
       </article>
-      <article class="cal-card" data-id="final-fantasy-debut" data-month="12" data-day="18" data-debut="1987">
+      <article class="cal-card" data-id="akira-1982" data-type="anniversary" data-target-date="" data-month="12" data-day="6" data-debut="1982">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと350日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">AKIRA 連載開始記念日</h2>
+          <p class="cal-subtitle">1982年12月6日 &middot; <span data-cal-anniv>45周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/akira.svg" alt="Akira" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1982年12月6日発売の講談社『ヤングマガジン』で大友克洋氏『AKIRA』の連載が始まりました。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="mega-man-1987" data-type="anniversary" data-target-date="" data-month="12" data-day="17" data-debut="1987">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと361日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">ロックマン（Mega Man）発売記念日</h2>
+          <p class="cal-subtitle">1987年12月17日 &middot; <span data-cal-anniv>40周年</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/mega-man.svg" alt="Mega Man" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">1987年12月17日にカプコンからファミコン用『ロックマン』が発売されました。</p>
+        </div>
+      </article>
+      <article class="cal-card is-release" data-id="release-avengers-secret-wars-2027" data-type="release" data-target-date="2027-12-17" data-month="12" data-day="17" data-debut="2027">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
+          <span class="cal-countdown-pill" data-cal-pill>あと361日</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">アベンジャーズ：シークレット・ウォーズ</h2>
+          <p class="cal-subtitle">劇場公開予定 &middot; 2027年12月17日</p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/marvel.svg" alt="Marvel" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">マーベル・スタジオ『アベンジャーズ：シークレット・ウォーズ』が2027年12月17日公開予定で、1984年原作コミックや90年代カードが注目されます。</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="final-fantasy-debut" data-type="anniversary" data-target-date="" data-month="12" data-day="18" data-debut="1987">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">TIME CAPSULE COUNTDOWN</span>
           <span class="cal-countdown-pill" data-cal-pill>あと362日</span>
@@ -308,6 +757,7 @@
         if (!grid) return;
         var lang = "ja";
         var todayLabel = "\u672c\u65e5!";
+        var releasedLabel = "\u516c\u958b\u6e08\u307f";
         var now = new Date();
         var todayUtc = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
         function ordEn(n) {
@@ -330,6 +780,23 @@
         }
         var cards = Array.prototype.slice.call(grid.querySelectorAll('.cal-card'));
         cards.forEach(function (card) {
+          var cType = card.getAttribute('data-type') || 'anniversary';
+          var pill = card.querySelector('[data-cal-pill]');
+          if (cType === 'release') {
+            var iso = card.getAttribute('data-target-date') || '';
+            var parts = iso.split('-');
+            if (parts.length === 3) {
+              var targetUtc = Date.UTC(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+              var diffDays = Math.round((targetUtc - todayUtc) / 86400000);
+              card.setAttribute('data-days', String(diffDays >= 0 ? diffDays : 999999));
+              card.classList.toggle('is-soon', diffDays >= 0 && diffDays <= 60);
+              if (pill) {
+                pill.textContent = diffDays < 0 ? releasedLabel : countdownText(diffDays);
+                pill.classList.toggle('is-today', diffDays === 0);
+              }
+            }
+            return;
+          }
           var m = parseInt(card.getAttribute('data-month'), 10);
           var d = parseInt(card.getAttribute('data-day'), 10);
           var debut = parseInt(card.getAttribute('data-debut'), 10);
@@ -343,7 +810,6 @@
           var anniv = Math.max(1, y - debut);
           card.setAttribute('data-days', String(diffDays));
           card.classList.toggle('is-soon', diffDays <= 60);
-          var pill = card.querySelector('[data-cal-pill]');
           if (pill) {
             pill.textContent = countdownText(diffDays);
             pill.classList.toggle('is-today', diffDays === 0);
@@ -355,6 +821,27 @@
           return parseInt(a.getAttribute('data-days'), 10) - parseInt(b.getAttribute('data-days'), 10);
         });
         cards.forEach(function (c) { grid.appendChild(c); });
+
+        var countEl = document.getElementById('cal-visible-count');
+        var filterBtns = Array.prototype.slice.call(document.querySelectorAll('[data-cal-filter]'));
+        filterBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var mode = btn.getAttribute('data-cal-filter') || 'all';
+            filterBtns.forEach(function (b) {
+              var on = b === btn;
+              b.classList.toggle('is-active', on);
+              b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            });
+            var shown = 0;
+            cards.forEach(function (c) {
+              var ct = c.getAttribute('data-type') || 'anniversary';
+              var vis = mode === 'all' || ct === mode;
+              c.classList.toggle('is-hidden', !vis);
+              if (vis) shown += 1;
+            });
+            if (countEl) countEl.textContent = String(shown);
+          });
+        });
       })();
     </script>
 

@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=9f0c60e3">
+  <link rel="stylesheet" href="/assets/style.css?v=34fe1d51">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Calendario de Aniversarios de Franquicias", "description": "Fechas originales verificadas y cuenta regresiva en vivo hacia el próximo aniversario de las grandes franquicias de cartas, manga, anime y videojuegos retro.", "url": "https://cardtimecapsule.com/es/calendar/", "inLanguage": "es", "dateModified": "2026-12-21"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://cardtimecapsule.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Calendario", "item": "https://cardtimecapsule.com/es/calendar/"}]}</script>
 </head>
@@ -59,9 +59,42 @@
       <h1>Calendario de Aniversarios de Franquicias</h1>
       <p>Fechas originales verificadas y cuenta regresiva en vivo hacia el próximo aniversario de las grandes franquicias de cartas, manga, anime y videojuegos retro.</p>
     </div>
-    <div class="cal-toolbar"><span><strong>15</strong> HITOS DE FRANQUICIAS</span><span>Ordenado automáticamente por el aniversario más cercano</span></div>
+    <div class="cal-filter-bar" role="group" aria-label="Filter calendar milestones"><button type="button" class="cal-filter-btn is-active" data-cal-filter="all" aria-pressed="true">Todos</button><button type="button" class="cal-filter-btn" data-cal-filter="anniversary" aria-pressed="false">Aniversarios</button><button type="button" class="cal-filter-btn" data-cal-filter="release" aria-pressed="false">Estrenos 2027</button></div>
+    <div class="cal-toolbar"><span><strong id="cal-visible-count">43</strong> HITOS DE FRANQUICIAS</span><span>Ordenado automáticamente por el aniversario más cercano</span></div>
     <div class="cal-grid" id="cal-grid">
-      <article class="cal-card" data-id="zelda-debut" data-month="2" data-day="21" data-debut="1986">
+      <article class="cal-card is-soon" data-id="sailor-moon-1991" data-type="anniversary" data-target-date="" data-month="12" data-day="28" data-debut="1991">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 7 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut del manga Sailor Moon</h2>
+          <p class="cal-subtitle">28 Dic 1991 &middot; <span data-cal-anniv>35.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/sailor-moon.svg" alt="Sailor Moon" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Sailor Moon de Naoko Takeuchi debutó en la revista Nakayoshi el 28 de diciembre de 1991.</p>
+        </div>
+      </article>
+      <article class="cal-card is-soon" data-id="demon-slayer-2016" data-type="anniversary" data-target-date="" data-month="2" data-day="15" data-debut="2016">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 56 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut del manga Demon Slayer</h2>
+          <p class="cal-subtitle">15 Feb 2016 &middot; <span data-cal-anniv>11.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/demon-slayer.svg" alt="Demon Slayer" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Demon Slayer de Koyoharu Gotouge debutó en Weekly Shonen Jump #11 el 15 de febrero de 2016.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="zelda-debut" data-type="anniversary" data-target-date="" data-month="2" data-day="21" data-debut="1986">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 62 días</span>
@@ -77,7 +110,7 @@
           <p class="cal-note">Lanzado el 21 de febrero de 1986 en Famicom Disk System en Japón, dando inicio a la saga de aventuras de Nintendo.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="pokemon-day" data-month="2" data-day="27" data-debut="1996">
+      <article class="cal-card" data-id="pokemon-day" data-type="anniversary" data-target-date="" data-month="2" data-day="27" data-debut="1996">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 68 días</span>
@@ -93,7 +126,71 @@
           <p class="cal-note">Pocket Monsters Rojo y Verde debutaron en Game Boy en Japón el 27 de febrero de 1996.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="batman-debut" data-month="3" data-day="30" data-debut="1939">
+      <article class="cal-card" data-id="hunter-x-hunter-1998" data-type="anniversary" data-target-date="" data-month="3" data-day="3" data-debut="1998">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 72 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut del manga Hunter x Hunter</h2>
+          <p class="cal-subtitle">3 Mar 1998 &middot; <span data-cal-anniv>29.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/hunter-x-hunter.svg" alt="Hunter x Hunter" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Hunter x Hunter de Yoshihiro Togashi debutó en Weekly Shonen Jump #14 el 3 de marzo de 1998.</p>
+        </div>
+      </article>
+      <article class="cal-card is-release" data-id="release-sonic-4-2027" data-type="release" data-target-date="2027-03-19" data-month="3" data-day="19" data-debut="2027">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 88 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Sonic 4: La Película</h2>
+          <p class="cal-subtitle">Estreno en cines &middot; 19 Mar 2027</p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/sonic.svg" alt="Sonic the Hedgehog" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">La cuarta película de Sonic llega a los cines el 19 de marzo de 2027, renovando el interés por cartuchos de Mega Drive y promos de Sega.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="resident-evil-1996" data-type="anniversary" data-target-date="" data-month="3" data-day="22" data-debut="1996">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 91 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Lanzamiento de Resident Evil en PlayStation</h2>
+          <p class="cal-subtitle">22 Mar 1996 &middot; <span data-cal-anniv>31.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/resident-evil.svg" alt="Resident Evil" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Capcom lanzó Biohazard (Resident Evil) para PlayStation en Japón el 22 de marzo de 1996.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="kingdom-hearts-2002" data-type="anniversary" data-target-date="" data-month="3" data-day="28" data-debut="2002">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 97 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Lanzamiento de Kingdom Hearts en PS2</h2>
+          <p class="cal-subtitle">28 Mar 2002 &middot; <span data-cal-anniv>25.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/kingdom-hearts.svg" alt="Kingdom Hearts" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Square lanzó Kingdom Hearts para PlayStation 2 en Japón el 28 de marzo de 2002.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="batman-debut" data-type="anniversary" data-target-date="" data-month="3" data-day="30" data-debut="1939">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 99 días</span>
@@ -109,7 +206,103 @@
           <p class="cal-note">Detective Comics #27 llegó a los quioscos el 30 de marzo de 1939, presentando a Batman por primera vez.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="ghibli-founding" data-month="6" data-day="15" data-debut="1985">
+      <article class="cal-card" data-id="gundam-1979" data-type="anniversary" data-target-date="" data-month="4" data-day="7" data-debut="1979">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 107 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Estreno de Mobile Suit Gundam</h2>
+          <p class="cal-subtitle">7 Abr 1979 &middot; <span data-cal-anniv>48.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/gundam.svg" alt="Mobile Suit Gundam" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Mobile Suit Gundam de Sunrise se estrenó en Japón el 7 de abril de 1979.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="simpsons-1987" data-type="anniversary" data-target-date="" data-month="4" data-day="19" data-debut="1987">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 119 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut televisivo de Los Simpson</h2>
+          <p class="cal-subtitle">19 Abr 1987 &middot; <span data-cal-anniv>40.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/simpsons.svg" alt="The Simpsons" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Los Simpson de Matt Groening debutaron como corto en The Tracey Ullman Show el 19 de abril de 1987.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="kirby-1992" data-type="anniversary" data-target-date="" data-month="4" data-day="27" data-debut="1992">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 127 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut de Kirby&#x27;s Dream Land en Game Boy</h2>
+          <p class="cal-subtitle">27 Abr 1992 &middot; <span data-cal-anniv>35.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/kirby.svg" alt="Kirby" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">HAL Laboratory y Nintendo lanzaron Kirby&#x27;s Dream Land para Game Boy en Japón el 27 de abril de 1992.</p>
+        </div>
+      </article>
+      <article class="cal-card is-release" data-id="release-zelda-movie-2027" data-type="release" data-target-date="2027-04-30" data-month="4" data-day="30" data-debut="2027">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 130 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">The Legend of Zelda (Película Live-Action)</h2>
+          <p class="cal-subtitle">Estreno en cines &middot; 30 Abr 2027</p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/zelda.svg" alt="The Legend of Zelda" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">La película live-action de Nintendo y Sony se estrena el 30 de abril de 2027, impulsando el interés por los cartuchos dorados clásicos.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="star-wars-1977" data-type="anniversary" data-target-date="" data-month="5" data-day="25" data-debut="1977">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 155 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Estreno original de Star Wars</h2>
+          <p class="cal-subtitle">25 May 1977 &middot; <span data-cal-anniv>50.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/star-wars.svg" alt="Star Wars" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Star Wars se estrenó en cines el 25 de mayo de 1977 junto con la icónica primera serie de cromos Topps.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="dragon-quest-1986" data-type="anniversary" data-target-date="" data-month="5" data-day="27" data-debut="1986">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 157 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Día de Dragon Quest (Lanzamiento Famicom)</h2>
+          <p class="cal-subtitle">27 May 1986 &middot; <span data-cal-anniv>41.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/dragon-quest.svg" alt="Dragon Quest" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Enix lanzó Dragon Quest en Famicom en Japón el 27 de mayo de 1986, definiendo el JRPG de consola.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="ghibli-founding" data-type="anniversary" data-target-date="" data-month="6" data-day="15" data-debut="1985">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 176 días</span>
@@ -125,7 +318,23 @@
           <p class="cal-note">Fundado en Tokio el 15 de junio de 1985 por Hayao Miyazaki, Isao Takahata y Toshio Suzuki.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="sonic-debut" data-month="6" data-day="23" data-debut="1991">
+      <article class="cal-card is-release" data-id="release-beyond-spider-verse-2027" data-type="release" data-target-date="2027-06-18" data-month="6" data-day="18" data-debut="2027">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 179 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Spider-Man: Beyond the Spider-Verse</h2>
+          <p class="cal-subtitle">Estreno en cines &middot; 18 Jun 2027</p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/spider-man.svg" alt="Spider-Man" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">El cierre de la trilogía de Sony Pictures llega el 18 de junio de 2027, destacando cómics clave de Miles Morales y holos de los 90.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="sonic-debut" data-type="anniversary" data-target-date="" data-month="6" data-day="23" data-debut="1991">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 184 días</span>
@@ -141,7 +350,71 @@
           <p class="cal-note">Sonic the Hedgehog debutó en Sega Genesis el 23 de junio de 1991, marcando la era de los 16 bits.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="one-piece-debut" data-month="7" data-day="22" data-debut="1997">
+      <article class="cal-card" data-id="digimon-1997" data-type="anniversary" data-target-date="" data-month="6" data-day="26" data-debut="1997">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 187 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Lanzamiento original de Digimon</h2>
+          <p class="cal-subtitle">26 Jun 1997 &middot; <span data-cal-anniv>30.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/digimon.svg" alt="Digimon" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Bandai lanzó la mascota virtual original Digital Monster en Japón el 26 de junio de 1997.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="harry-potter-1997" data-type="anniversary" data-target-date="" data-month="6" data-day="26" data-debut="1997">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 187 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Publicación original de Harry Potter</h2>
+          <p class="cal-subtitle">26 Jun 1997 &middot; <span data-cal-anniv>30.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/harry-potter.svg" alt="Harry Potter" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Bloomsbury publicó Harry Potter y la piedra filosofal en el Reino Unido el 26 de junio de 1997.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="my-hero-academia-2014" data-type="anniversary" data-target-date="" data-month="7" data-day="7" data-debut="2014">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 198 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut del manga My Hero Academia</h2>
+          <p class="cal-subtitle">7 Jul 2014 &middot; <span data-cal-anniv>13.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/my-hero-academia.svg" alt="My Hero Academia" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">My Hero Academia de Kohei Horikoshi debutó en Weekly Shonen Jump #32 el 7 de julio de 2014.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="metal-gear-1987" data-type="anniversary" data-target-date="" data-month="7" data-day="13" data-debut="1987">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 204 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut de Metal Gear en MSX2</h2>
+          <p class="cal-subtitle">13 Jul 1987 &middot; <span data-cal-anniv>40.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/metal-gear.svg" alt="Metal Gear" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Konami lanzó el Metal Gear original de Hideo Kojima en MSX2 en Japón el 13 de julio de 1987.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="one-piece-debut" data-type="anniversary" data-target-date="" data-month="7" data-day="22" data-debut="1997">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 213 días</span>
@@ -157,7 +430,23 @@
           <p class="cal-note">El manga One Piece de Eiichiro Oda debutó en Weekly Shonen Jump #34 el 22 de julio de 1997.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="mtg-alpha" data-month="8" data-day="5" data-debut="1993">
+      <article class="cal-card is-release" data-id="release-minecraft-squared-2027" data-type="release" data-target-date="2027-07-23" data-month="7" data-day="23" data-debut="2027">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 214 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">A Minecraft Movie Squared</h2>
+          <p class="cal-subtitle">Estreno en cines &middot; 23 Jul 2027</p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/minecraft.svg" alt="Minecraft" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">La secuela oficial de Warner Bros. se estrena el 23 de julio de 2027, destacando las primeras ediciones físicas en consola.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="mtg-alpha" data-type="anniversary" data-target-date="" data-month="8" data-day="5" data-debut="1993">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 227 días</span>
@@ -173,7 +462,55 @@
           <p class="cal-note">Limited Edition Alpha debutó en Gen Con el 5 de agosto de 1993, creando los juegos de cartas modernos.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="marvel-comics-1" data-month="8" data-day="31" data-debut="1939">
+      <article class="cal-card" data-id="metroid-1986" data-type="anniversary" data-target-date="" data-month="8" data-day="6" data-debut="1986">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 228 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Lanzamiento de Metroid en Japón</h2>
+          <p class="cal-subtitle">6 Ago 1986 &middot; <span data-cal-anniv>41.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/metroid.svg" alt="Metroid" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Nintendo lanzó Metroid para Famicom Disk System en Japón el 6 de agosto de 1986.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="bleach-2001" data-type="anniversary" data-target-date="" data-month="8" data-day="7" data-debut="2001">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 229 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut del manga Bleach</h2>
+          <p class="cal-subtitle">7 Ago 2001 &middot; <span data-cal-anniv>26.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/bleach.svg" alt="Bleach" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Bleach de Tite Kubo debutó en Weekly Shonen Jump #36-37 el 7 de agosto de 2001.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="street-fighter-1987" data-type="anniversary" data-target-date="" data-month="8" data-day="30" data-debut="1987">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 252 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut en arcade de Street Fighter</h2>
+          <p class="cal-subtitle">30 Ago 1987 &middot; <span data-cal-anniv>40.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/street-fighter.svg" alt="Street Fighter" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Capcom estrenó la recreativa original de Street Fighter en Japón el 30 de agosto de 1987.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="marvel-comics-1" data-type="anniversary" data-target-date="" data-month="8" data-day="31" data-debut="1939">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 253 días</span>
@@ -189,7 +526,7 @@
           <p class="cal-note">Timely Publications publicó Marvel Comics #1 el 31 de agosto de 1939, iniciando el universo Marvel.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="super-mario-bros" data-month="9" data-day="13" data-debut="1985">
+      <article class="cal-card" data-id="super-mario-bros" data-type="anniversary" data-target-date="" data-month="9" data-day="13" data-debut="1985">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 266 días</span>
@@ -205,7 +542,7 @@
           <p class="cal-note">Nintendo lanzó Super Mario Bros. en Famicom en Japón el 13 de septiembre de 1985.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="yugioh-debut" data-month="9" data-day="17" data-debut="1996">
+      <article class="cal-card" data-id="yugioh-debut" data-type="anniversary" data-target-date="" data-month="9" data-day="17" data-debut="1996">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 270 días</span>
@@ -221,7 +558,7 @@
           <p class="cal-note">El manga Yu-Gi-Oh! de Kazuki Takahashi debutó en Weekly Shonen Jump #42 el 17 de septiembre de 1996.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="naruto-debut" data-month="9" data-day="21" data-debut="1999">
+      <article class="cal-card" data-id="naruto-debut" data-type="anniversary" data-target-date="" data-month="9" data-day="21" data-debut="1999">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 274 días</span>
@@ -237,7 +574,23 @@
           <p class="cal-note">Naruto de Masashi Kishimoto debutó en Weekly Shonen Jump #43 el 21 de septiembre de 1999.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="pokemon-tcg-jp" data-month="10" data-day="20" data-debut="1996">
+      <article class="cal-card" data-id="evangelion-1995" data-type="anniversary" data-target-date="" data-month="10" data-day="4" data-debut="1995">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 287 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Estreno de Neon Genesis Evangelion</h2>
+          <p class="cal-subtitle">4 Oct 1995 &middot; <span data-cal-anniv>32.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/evangelion.svg" alt="Neon Genesis Evangelion" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Neon Genesis Evangelion de Hideaki Anno se estrenó en TV Tokyo el 4 de octubre de 1995.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="pokemon-tcg-jp" data-type="anniversary" data-target-date="" data-month="10" data-day="20" data-debut="1996">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 303 días</span>
@@ -253,7 +606,39 @@
           <p class="cal-note">Media Factory lanzó la primera expansión del Pokémon TCG en Japón el 20 de octubre de 1996.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="dragon-ball-debut" data-month="11" data-day="20" data-debut="1984">
+      <article class="cal-card" data-id="hello-kitty-1974" data-type="anniversary" data-target-date="" data-month="11" data-day="1" data-debut="1974">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 315 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut de Hello Kitty (Sanrio)</h2>
+          <p class="cal-subtitle">1 Nov 1974 &middot; <span data-cal-anniv>53.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/hello-kitty.svg" alt="Hello Kitty / Sanrio" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Hello Kitty de Sanrio debutó oficialmente en Japón el 1 de noviembre de 1974.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="disney-steamboat-willie" data-type="anniversary" data-target-date="" data-month="11" data-day="18" data-debut="1928">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 332 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut de Disney y Mickey Mouse (Steamboat Willie)</h2>
+          <p class="cal-subtitle">18 Nov 1928 &middot; <span data-cal-anniv>99.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/disney.svg" alt="Disney" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Steamboat Willie se estrenó en Nueva York el 18 de noviembre de 1928, presentando a Mickey Mouse al mundo.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="dragon-ball-debut" data-type="anniversary" data-target-date="" data-month="11" data-day="20" data-debut="1984">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 334 días</span>
@@ -269,7 +654,23 @@
           <p class="cal-note">Dragon Ball de Akira Toriyama debutó en Weekly Shonen Jump #51 el 20 de noviembre de 1984.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="playstation-launch" data-month="12" data-day="3" data-debut="1994">
+      <article class="cal-card" data-id="doraemon-1969" data-type="anniversary" data-target-date="" data-month="12" data-day="1" data-debut="1969">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 345 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut del manga Doraemon</h2>
+          <p class="cal-subtitle">1 Dic 1969 &middot; <span data-cal-anniv>58.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/doraemon.svg" alt="Doraemon" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Doraemon de Fujiko F. Fujio debutó en las revistas de Shogakukan el 1 de diciembre de 1969.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="playstation-launch" data-type="anniversary" data-target-date="" data-month="12" data-day="3" data-debut="1994">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 347 días</span>
@@ -285,7 +686,55 @@
           <p class="cal-note">Sony lanzó la PlayStation original (SCPH-1000) en Japón el 3 de diciembre de 1994.</p>
         </div>
       </article>
-      <article class="cal-card" data-id="final-fantasy-debut" data-month="12" data-day="18" data-debut="1987">
+      <article class="cal-card" data-id="akira-1982" data-type="anniversary" data-target-date="" data-month="12" data-day="6" data-debut="1982">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 350 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut del manga Akira</h2>
+          <p class="cal-subtitle">6 Dic 1982 &middot; <span data-cal-anniv>45.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/akira.svg" alt="Akira" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Akira de Katsuhiro Otomo debutó en Young Magazine de Kodansha el 6 de diciembre de 1982.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="mega-man-1987" data-type="anniversary" data-target-date="" data-month="12" data-day="17" data-debut="1987">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 361 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Debut de Mega Man (Rockman) en Famicom</h2>
+          <p class="cal-subtitle">17 Dic 1987 &middot; <span data-cal-anniv>40.º aniversario</span></p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/mega-man.svg" alt="Mega Man" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Capcom lanzó Rockman (Mega Man) en Famicom en Japón el 17 de diciembre de 1987.</p>
+        </div>
+      </article>
+      <article class="cal-card is-release" data-id="release-avengers-secret-wars-2027" data-type="release" data-target-date="2027-12-17" data-month="12" data-day="17" data-debut="2027">
+        <div class="cal-countdown-bar">
+          <span class="cal-countdown-label">CUENTA REGRESIVA</span>
+          <span class="cal-countdown-pill" data-cal-pill>Faltan 361 días</span>
+        </div>
+        <div class="cal-head">
+          <h2 class="cal-title">Avengers: Secret Wars</h2>
+          <p class="cal-subtitle">Estreno en cines &middot; 17 Dic 2027</p>
+        </div>
+        <div class="cal-art-wrap">
+          <img src="/assets/calendar/marvel.svg" alt="Marvel" width="640" height="300" loading="eager" decoding="async">
+        </div>
+        <div class="cal-foot">
+          <p class="cal-note">Avengers: Secret Wars de Marvel Studios llega el 17 de diciembre de 2027, destacando los cómics de 1984 y los holos Impel de los 90.</p>
+        </div>
+      </article>
+      <article class="cal-card" data-id="final-fantasy-debut" data-type="anniversary" data-target-date="" data-month="12" data-day="18" data-debut="1987">
         <div class="cal-countdown-bar">
           <span class="cal-countdown-label">CUENTA REGRESIVA</span>
           <span class="cal-countdown-pill" data-cal-pill>Faltan 362 días</span>
@@ -308,6 +757,7 @@
         if (!grid) return;
         var lang = "es";
         var todayLabel = "\u00a1Hoy!";
+        var releasedLabel = "Estrenada";
         var now = new Date();
         var todayUtc = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
         function ordEn(n) {
@@ -330,6 +780,23 @@
         }
         var cards = Array.prototype.slice.call(grid.querySelectorAll('.cal-card'));
         cards.forEach(function (card) {
+          var cType = card.getAttribute('data-type') || 'anniversary';
+          var pill = card.querySelector('[data-cal-pill]');
+          if (cType === 'release') {
+            var iso = card.getAttribute('data-target-date') || '';
+            var parts = iso.split('-');
+            if (parts.length === 3) {
+              var targetUtc = Date.UTC(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+              var diffDays = Math.round((targetUtc - todayUtc) / 86400000);
+              card.setAttribute('data-days', String(diffDays >= 0 ? diffDays : 999999));
+              card.classList.toggle('is-soon', diffDays >= 0 && diffDays <= 60);
+              if (pill) {
+                pill.textContent = diffDays < 0 ? releasedLabel : countdownText(diffDays);
+                pill.classList.toggle('is-today', diffDays === 0);
+              }
+            }
+            return;
+          }
           var m = parseInt(card.getAttribute('data-month'), 10);
           var d = parseInt(card.getAttribute('data-day'), 10);
           var debut = parseInt(card.getAttribute('data-debut'), 10);
@@ -343,7 +810,6 @@
           var anniv = Math.max(1, y - debut);
           card.setAttribute('data-days', String(diffDays));
           card.classList.toggle('is-soon', diffDays <= 60);
-          var pill = card.querySelector('[data-cal-pill]');
           if (pill) {
             pill.textContent = countdownText(diffDays);
             pill.classList.toggle('is-today', diffDays === 0);
@@ -355,6 +821,27 @@
           return parseInt(a.getAttribute('data-days'), 10) - parseInt(b.getAttribute('data-days'), 10);
         });
         cards.forEach(function (c) { grid.appendChild(c); });
+
+        var countEl = document.getElementById('cal-visible-count');
+        var filterBtns = Array.prototype.slice.call(document.querySelectorAll('[data-cal-filter]'));
+        filterBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var mode = btn.getAttribute('data-cal-filter') || 'all';
+            filterBtns.forEach(function (b) {
+              var on = b === btn;
+              b.classList.toggle('is-active', on);
+              b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            });
+            var shown = 0;
+            cards.forEach(function (c) {
+              var ct = c.getAttribute('data-type') || 'anniversary';
+              var vis = mode === 'all' || ct === mode;
+              c.classList.toggle('is-hidden', !vis);
+              if (vis) shown += 1;
+            });
+            if (countEl) countEl.textContent = String(shown);
+          });
+        });
       })();
     </script>
 

@@ -57,6 +57,8 @@
 ## Fake Spotting & Authentication
 
 - [Fake Spotting & Authentication](https://cardtimecapsule.com/fake-spotting/): Collector authentication and fake-spotting guides for unused telecards, Carddass prisms, and sealed retro games and VHS.
+- [1996 Pokémon Card Identifier](https://cardtimecapsule.com/tools/pokemon-1996-checker/): Interactive 3-tap identifier for 1996 Japanese Base Set, Topsun, and Bandai Carddass Pokémon cards.
+- [Sealed VHS & Retro Game Checker](https://cardtimecapsule.com/tools/sealed-vhs-game-checker/): Interactive 3-tap authenticity checker for factory H-seams, Y-folds, studio watermarks, and reseal tells.
 
 ## Grail Auctions & Trending This Week
 
