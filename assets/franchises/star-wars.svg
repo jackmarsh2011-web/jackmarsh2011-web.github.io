@@ -13,6 +13,34 @@
       <stop offset="55%" stop-color="#e5a94c" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="glow-star-wars" cx="77%" cy="51%" r="44%">
+      <stop offset="0%" stop-color="#e5a94c" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#0099cb" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sw-space" cx="40%" cy="34%" r="76%">
+      <stop offset="0%" stop-color="#1b2740"/>
+      <stop offset="60%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#03050a"/>
+    </radialGradient>
+    <linearGradient id="sw-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8e2a4"/>
+      <stop offset="50%" stop-color="#c07e26"/>
+      <stop offset="100%" stop-color="#f3d38a"/>
+    </linearGradient>
+    <radialGradient id="sw-planet" cx="34%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#f2c98a"/>
+      <stop offset="55%" stop-color="#b8803a"/>
+      <stop offset="100%" stop-color="#4e2f10"/>
+    </radialGradient>
+    <linearGradient id="sw-blue" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a6fa8"/>
+      <stop offset="100%" stop-color="#bff0ff"/>
+    </linearGradient>
+    <linearGradient id="sw-red" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7a0010"/>
+      <stop offset="100%" stop-color="#ff6b6b"/>
+    </linearGradient>
   </defs>
   <rect width="640" height="360" fill="url(#bg-star-wars)"/>
   <rect width="640" height="360" fill="url(#grid-star-wars)"/>
@@ -29,12 +57,33 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">1977 TOPPS · KENNER · VHS</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(490, 186)">
-    <rect x="-86" y="-116" width="172" height="232" rx="14" fill="#0d0f13" fill-opacity="0.88" stroke="#e5a94c" stroke-opacity="0.55" stroke-width="2"/>
-    <rect x="-76" y="-106" width="152" height="26" rx="6" fill="#151820" stroke="#242833" stroke-width="1"/>
-    <rect x="-66" y="-97" width="76" height="8" rx="3" fill="#e5a94c" fill-opacity="0.85"/>
-    <rect x="40" y="-97" width="26" height="8" rx="3" fill="#e5a94c" fill-opacity="0.85"/>
-    <rect x="-76" y="-70" width="152" height="176" rx="8" fill="#090b0f" stroke="#242833" stroke-width="1.2"/>
-    <g transform="translate(0,18)"><circle r="48" fill="#151820" stroke="#e5a94c" stroke-width="2.5"/><circle cx="-30" cy="-30" r="2" fill="#ffffff" fill-opacity="0.7"/><circle cx="32" cy="-26" r="1.6" fill="#ffffff" fill-opacity="0.7"/><circle cx="28" cy="34" r="2" fill="#ffffff" fill-opacity="0.7"/><circle cx="-34" cy="26" r="1.6" fill="#ffffff" fill-opacity="0.7"/><path d="M-34,30 L30,-30" stroke="#7bd6f5" stroke-width="5" stroke-linecap="round"/><path d="M34,30 L-30,-30" stroke="#d0001b" stroke-width="5" stroke-linecap="round"/><circle r="7" fill="#ffffff" fill-opacity="0.9"/></g>
+  <g>
+    <circle cx="500" cy="182" r="112" fill="none" stroke="#0099cb" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="500" cy="182" r="100" fill="none" stroke="#e5a94c" stroke-opacity="0.40" stroke-width="1.6"/>
+    <circle cx="500" cy="186" r="90" fill="#000000" fill-opacity="0.45"/>
+    <circle cx="500" cy="182" r="90" fill="url(#sw-gold)" stroke="#5a3a0c" stroke-width="1.2"/>
+    <circle cx="500" cy="182" r="82" fill="#1a1d24"/>
+    <circle cx="500" cy="182" r="78" fill="url(#sw-space)" stroke="#e5a94c" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="452" cy="140" r="1.6" fill="#ffffff" fill-opacity="0.9"/><circle cx="470" cy="222" r="1.3" fill="#ffffff" fill-opacity="0.7"/><circle cx="540" cy="132" r="1.4" fill="#ffffff" fill-opacity="0.8"/><circle cx="556" cy="214" r="1.7" fill="#ffffff" fill-opacity="0.9"/><circle cx="520" cy="244" r="1.2" fill="#ffffff" fill-opacity="0.6"/><circle cx="444" cy="196" r="1.1" fill="#ffffff" fill-opacity="0.6"/><circle cx="566" cy="170" r="1.1" fill="#ffffff" fill-opacity="0.7"/><circle cx="486" cy="126" r="1.0" fill="#ffffff" fill-opacity="0.6"/><circle cx="372" cy="100" r="1.8" fill="#ffffff" fill-opacity="0.8"/><circle cx="610" cy="90" r="1.5" fill="#ffffff" fill-opacity="0.7"/><circle cx="624" cy="270" r="1.6" fill="#ffffff" fill-opacity="0.7"/><circle cx="380" cy="284" r="1.4" fill="#ffffff" fill-opacity="0.6"/>
+    <!-- Ringed desert planet -->
+    <ellipse cx="514" cy="204" rx="58" ry="13" transform="rotate(-18 514 204)" fill="none" stroke="#e5a94c" stroke-opacity="0.55" stroke-width="3"/>
+    <circle cx="514" cy="204" r="30" fill="url(#sw-planet)"/>
+    <path d="M 488 196 Q 514 204 542 198" fill="none" stroke="#5a3410" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M 492 212 Q 516 220 538 212" fill="none" stroke="#5a3410" stroke-opacity="0.35" stroke-width="1.6"/>
+    <ellipse cx="504" cy="192" rx="9" ry="4.5" transform="rotate(-30 504 192)" fill="#ffffff" fill-opacity="0.30"/>
+    <ellipse cx="514" cy="204" rx="58" ry="13" transform="rotate(-18 514 204)" fill="none" stroke="#f3d38a" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="150 220"/>
+    <!-- Crossed energy blades -->
+    <g stroke-linecap="round">
+      <line x1="448" y1="232" x2="544" y2="130" stroke="#7bd6f5" stroke-opacity="0.35" stroke-width="12"/>
+      <line x1="448" y1="232" x2="544" y2="130" stroke="url(#sw-blue)" stroke-width="5"/>
+      <line x1="450" y1="230" x2="542" y2="132" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.6"/>
+      <line x1="552" y1="232" x2="456" y2="130" stroke="#ff3b3b" stroke-opacity="0.32" stroke-width="12"/>
+      <line x1="552" y1="232" x2="456" y2="130" stroke="url(#sw-red)" stroke-width="5"/>
+      <line x1="550" y1="230" x2="458" y2="132" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1.6"/>
+    </g>
+    <circle cx="500" cy="181" r="6" fill="#ffffff" fill-opacity="0.95"/>
+    <circle cx="500" cy="181" r="11" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+    <path d="M 434 142 A 78 78 0 0 1 524 108" fill="none" stroke="#ffffff" stroke-opacity="0.30" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#f3d38a" fill-opacity="0.75"><polygon points="372,208 373.9,212.1 378,214 373.9,215.9 372,220 370.1,215.9 366,214 370.1,212.1"/><polygon points="622,115 623.6,118.4 627,120 623.6,121.6 622,125 620.4,121.6 617,120 620.4,118.4"/></g>
   </g>
 </svg>

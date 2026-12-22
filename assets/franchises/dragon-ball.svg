@@ -32,6 +32,7 @@
 
   <!-- Ambient radial glow & background accents -->
   <rect width="640" height="360" fill="url(#glow-db)"/>
+  <g data-safe-shift="22" transform="translate(22 0)">
   <!-- Prism-foil diamond scatter -->
   <g fill="#f5b700" fill-opacity="0.22" stroke="#ffd54f" stroke-opacity="0.35" stroke-width="0.8">
     <polygon points="380,92 390,82 400,92 390,102"/>
@@ -56,7 +57,7 @@
     <rect x="36" y="186" width="56" height="3" rx="1.5" fill="#e8941c"/>
 
     <!-- Archival subtitle -->
-    <text x="36" y="216" fill="#d7dce6" font-size="12.5" font-weight="600" letter-spacing="1.5">NAGASAKIYA · CARDDASS · PRISMS</text>
+    <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.1">NAGASAKIYA · CARDDASS · PRISMS</text>
 
     <!-- Bottom archival coordinates -->
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
@@ -77,6 +78,8 @@
       <polygon points="482.0,189.0 485.2,197.6 494.4,198.0 487.1,203.7 489.6,212.5 482.0,207.4 474.4,212.5 476.9,203.7 469.6,198.0 478.8,197.6"/>
       <polygon points="518.0,185.0 521.2,193.6 530.4,194.0 523.1,199.7 525.6,208.5 518.0,203.4 510.4,208.5 512.9,199.7 505.6,194.0 514.8,193.6"/>
     </g>
+  </g>
+
   </g>
 
   <!-- Clean inner archival border -->

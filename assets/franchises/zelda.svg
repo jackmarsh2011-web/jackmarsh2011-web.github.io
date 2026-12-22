@@ -13,6 +13,31 @@
       <stop offset="55%" stop-color="#1b8a5a" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="glow-zelda" cx="77%" cy="51%" r="44%">
+      <stop offset="0%" stop-color="#c9a227" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#1f8f6a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="zl-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8e6a8"/>
+      <stop offset="50%" stop-color="#b8862a"/>
+      <stop offset="100%" stop-color="#f3d892"/>
+    </linearGradient>
+    <radialGradient id="zl-green" cx="38%" cy="32%" r="74%">
+      <stop offset="0%" stop-color="#1f6b4e"/>
+      <stop offset="60%" stop-color="#0d3a2a"/>
+      <stop offset="100%" stop-color="#04140e"/>
+    </radialGradient>
+    <linearGradient id="zl-blade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9aa6b4"/>
+      <stop offset="45%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#7c8794"/>
+    </linearGradient>
+    <radialGradient id="zl-gem" cx="38%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#9ff5d4"/>
+      <stop offset="55%" stop-color="#1fa37a"/>
+      <stop offset="100%" stop-color="#0a4a36"/>
+    </radialGradient>
   </defs>
   <rect width="640" height="360" fill="url(#bg-zelda)"/>
   <rect width="640" height="360" fill="url(#grid-zelda)"/>
@@ -24,17 +49,28 @@
     <rect x="36" y="42" width="126" height="26" rx="13" fill="#151820" stroke="#e5a94c" stroke-opacity="0.65" stroke-width="1.2"/>
     <text x="99" y="59" text-anchor="middle" fill="#e5a94c" font-size="11.5" font-weight="700" letter-spacing="1.4">DEBUT 1986</text>
     <text x="36" y="108" fill="#9aa2b1" font-size="11" font-weight="700" letter-spacing="2.2">TIME CAPSULE · MILESTONE</text>
-    <text x="36" y="166" fill="#ffffff" font-size="38" font-weight="800" letter-spacing="-0.6">Legend of Zelda</text>
+    <text x="36" y="166" fill="#ffffff" font-size="34" font-weight="800" letter-spacing="-0.6">Legend of Zelda</text>
     <rect x="36" y="186" width="56" height="3" rx="1.5" fill="#e5a94c"/>
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">FAMICOM DISK · NES GOLD</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(490, 186)">
-    <rect x="-86" y="-116" width="172" height="232" rx="14" fill="#0d0f13" fill-opacity="0.88" stroke="#e5a94c" stroke-opacity="0.55" stroke-width="2"/>
-    <rect x="-76" y="-106" width="152" height="26" rx="6" fill="#151820" stroke="#242833" stroke-width="1"/>
-    <rect x="-66" y="-97" width="76" height="8" rx="3" fill="#e5a94c" fill-opacity="0.85"/>
-    <rect x="40" y="-97" width="26" height="8" rx="3" fill="#1b8a5a" fill-opacity="0.85"/>
-    <rect x="-76" y="-70" width="152" height="176" rx="8" fill="#090b0f" stroke="#242833" stroke-width="1.2"/>
-    <g transform="translate(0,18)" fill="#e5a94c" stroke="#f7d388" stroke-width="1.5"><polygon points="0,-48 -24,-6 24,-6"/><polygon points="-24,-4 -48,38 0,38"/><polygon points="24,-4 0,38 48,38"/></g>
+  <g>
+    <circle cx="500" cy="182" r="112" fill="none" stroke="#1f8f6a" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="500" cy="182" r="100" fill="none" stroke="#c9a227" stroke-opacity="0.40" stroke-width="1.6"/>
+    <circle cx="500" cy="186" r="90" fill="#000000" fill-opacity="0.45"/>
+    <circle cx="500" cy="182" r="90" fill="url(#zl-gold)" stroke="#5a3a0c" stroke-width="1.2"/>
+    <circle cx="586.0" cy="182.0" r="3" fill="#2fbf8f" stroke="#0b3a2a" stroke-width="0.6"/><circle cx="574.5" cy="225.0" r="3" fill="#f3d38a" stroke="#0b3a2a" stroke-width="0.6"/><circle cx="543.0" cy="256.5" r="3" fill="#2fbf8f" stroke="#0b3a2a" stroke-width="0.6"/><circle cx="500.0" cy="268.0" r="3" fill="#f3d38a" stroke="#0b3a2a" stroke-width="0.6"/><circle cx="457.0" cy="256.5" r="3" fill="#2fbf8f" stroke="#0b3a2a" stroke-width="0.6"/><circle cx="425.5" cy="225.0" r="3" fill="#f3d38a" stroke="#0b3a2a" stroke-width="0.6"/><circle cx="414.0" cy="182.0" r="3" fill="#2fbf8f" stroke="#0b3a2a" stroke-width="0.6"/><circle cx="425.5" cy="139.0" r="3" fill="#f3d38a" stroke="#0b3a2a" stroke-width="0.6"/><circle cx="457.0" cy="107.5" r="3" fill="#2fbf8f" stroke="#0b3a2a" stroke-width="0.6"/><circle cx="500.0" cy="96.0" r="3" fill="#f3d38a" stroke="#0b3a2a" stroke-width="0.6"/><circle cx="543.0" cy="107.5" r="3" fill="#2fbf8f" stroke="#0b3a2a" stroke-width="0.6"/><circle cx="574.5" cy="139.0" r="3" fill="#f3d38a" stroke="#0b3a2a" stroke-width="0.6"/>
+    <circle cx="500" cy="182" r="78" fill="url(#zl-green)" stroke="#f3d892" stroke-opacity="0.5" stroke-width="1.2"/>
+    <circle cx="500" cy="182" r="66" fill="none" stroke="#f3d892" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 5"/>
+    <!-- Heirloom sword, point down -->
+    <g>
+      <polygon points="494,148 506,148 506,222 500,236 494,222" fill="url(#zl-blade)" stroke="#4a5560" stroke-width="0.8" stroke-linejoin="round"/>
+      <line x1="500" y1="152" x2="500" y2="226" stroke="#6b7682" stroke-opacity="0.6" stroke-width="1"/>
+      <rect x="476" y="141" width="48" height="7" rx="3" fill="url(#zl-gold)" stroke="#5a3a0c" stroke-width="0.8"/>
+      <rect x="496" y="124" width="8" height="18" rx="2" fill="#5b3a8a" stroke="#2c1a48" stroke-width="0.8"/>
+      <circle cx="500" cy="120" r="6.5" fill="url(#zl-gem)" stroke="url(#zl-gold)" stroke-width="2"/>
+    </g>
+    <path d="M 434 142 A 78 78 0 0 1 524 108" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#f3d892" fill-opacity="0.75"><polygon points="372,208 373.9,212.1 378,214 373.9,215.9 372,220 370.1,215.9 366,214 370.1,212.1"/><polygon points="622,115 623.6,118.4 627,120 623.6,121.6 622,125 620.4,121.6 617,120 620.4,118.4"/><polygon points="606,296 607.3,298.7 610,300 607.3,301.3 606,304 604.7,301.3 602,300 604.7,298.7"/></g>
   </g>
 </svg>
