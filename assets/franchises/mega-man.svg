@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Mega Man collector archive banner">
+  <defs>
+    <linearGradient id="bg-mega-man" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="55%" stop-color="#0d0f13"/>
+      <stop offset="100%" stop-color="#141822"/>
+    </linearGradient>
+    <pattern id="grid-mega-man" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-mega-man" cx="76%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#0099cb" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#f5b700" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-mega-man)"/>
+  <rect width="640" height="360" fill="url(#grid-mega-man)"/>
+  <rect x="0" y="0" width="214" height="4" fill="#c07e26"/>
+  <rect x="214" y="0" width="213" height="4" fill="#0099cb"/>
+  <rect x="427" y="0" width="213" height="4" fill="#d0001b"/>
+  <rect width="640" height="360" fill="url(#glow-mega-man)"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="36" y="42" width="126" height="26" rx="13" fill="#151820" stroke="#0099cb" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="99" y="59" text-anchor="middle" fill="#0099cb" font-size="11.5" font-weight="700" letter-spacing="1.4">DEBUT 1987</text>
+    <text x="36" y="108" fill="#9aa2b1" font-size="11" font-weight="700" letter-spacing="2.2">TIME CAPSULE · MILESTONE</text>
+    <text x="36" y="166" fill="#ffffff" font-size="34" font-weight="800" letter-spacing="-0.6">Mega Man</text>
+    <rect x="36" y="186" width="56" height="3" rx="1.5" fill="#0099cb"/>
+    <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">ROCKMAN · FAMICOM</text>
+    <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
+  </g>
+  <g transform="translate(490, 186)">
+    <rect x="-86" y="-116" width="172" height="232" rx="14" fill="#0d0f13" fill-opacity="0.88" stroke="#0099cb" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="-76" y="-106" width="152" height="26" rx="6" fill="#151820" stroke="#242833" stroke-width="1"/>
+    <rect x="-66" y="-97" width="76" height="8" rx="3" fill="#0099cb" fill-opacity="0.85"/>
+    <rect x="40" y="-97" width="26" height="8" rx="3" fill="#f5b700" fill-opacity="0.85"/>
+    <rect x="-76" y="-70" width="152" height="176" rx="8" fill="#090b0f" stroke="#242833" stroke-width="1.2"/>
+    <text x="0" y="36" text-anchor="middle" fill="#f5b700" font-size="56" font-weight="800">MM</text>
+  </g>
+</svg>

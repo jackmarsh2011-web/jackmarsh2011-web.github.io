@@ -9,6 +9,7 @@
 
 ## Collector Guides
 
+- [Shop the Archive: Vintage Cards, Telecards, VHS, Vinyl and Consoles](https://cardtimecapsule.com/shop/): Shop the Archive at Time Capsule: cards, telephone cards, VHS, magazines, soundtrack vinyl, books, figures and consoles featured on our franchise hubs and guides.
 - [Vintage Star Wars Cards and Collectibles: 1977 Topps, Kenner, VHS and Posters Guide](https://cardtimecapsule.com/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/): Collector guide to vintage Star Wars: the 1977 Topps trading cards in five border colours, the C-3PO #207 error, UK Topps editions, the 1980 and 1983 sets, Decipher's 1995 card game, the Kenner Early Bird package, the first 1982 VHS releases and the Style A poster, with condition and authenticity checks.
 - [Vintage Retro Game and VHS Collector Quick Reference: Sealed and First-Print Checks](https://cardtimecapsule.com/guides/vintage-retro-game-vhs-collector-guide/): A quick reference for sealed retro games and VHS tapes: factory seal types, reseal tells, first-print markers, Japanese retail vs rental marks, key eras, and public auction benchmarks from 2022 to 2026.
 - [Vintage Marvel Trading Cards Collector Guide: 1966 Donruss, 1990 Impel and Marvel Masterpieces](https://cardtimecapsule.com/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/): Collector guide to vintage Marvel trading cards: the 1966 Donruss Marvel Super Heroes set, 1990 to 1994 Marvel Universe, 1992 to 1996 Marvel Masterpieces, 1994 and 1995 Marvel Flair, the 1992 Impel X-Men set and the 1994 Japanese X-Men vending cards, with condition, authenticity and grading checks.
@@ -22,6 +23,7 @@
 
 ## Localized Collector Guides (JA / ES / FR)
 
+- [JA] [アーカイブ・ショップ：ヴィンテージカード、テレカ、VHS、レコード、ゲーム機](https://cardtimecapsule.com/ja/shop/)
 - [JA] [ヴィンテージ・スター・ウォーズのカードとコレクタブル: 1977年Topps、ケナー、VHS、ポスターガイド](https://cardtimecapsule.com/ja/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/)
 - [JA] [ヴィンテージ・レトロゲーム & VHS未開封・初版チェックガイド](https://cardtimecapsule.com/ja/guides/vintage-retro-game-vhs-collector-guide/)
 - [JA] [ヴィンテージ・マーベル・トレーディングカード コレクターガイド: 1966年ドンラス、1990年インペル、マーベル・マスターピース](https://cardtimecapsule.com/ja/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/)
@@ -32,6 +34,7 @@
 - [JA] [First Ever Dragon Ball Z VHS: Japanese and Western Release Guide](https://cardtimecapsule.com/ja/guides/first-ever-dragon-ball-z-vhs/)
 - [JA] [ドラゴンボール最初期カード & カードダス・プリズム真贋ガイド](https://cardtimecapsule.com/ja/guides/first-dragon-ball-cards-carddass-prism-guide/)
 - [JA] [1996年ポケモン最初期カード完全ガイド: カードダス vs 旧裏第1弾 vs トップサン](https://cardtimecapsule.com/ja/guides/1996-pokemon-first-cards-carddass-base-topsun/)
+- [ES] [La Tienda del Archivo: cartas vintage, tarjetas telefónicas, VHS, vinilos y consolas](https://cardtimecapsule.com/es/shop/)
 - [ES] [Cartas y Coleccionables Vintage de Star Wars: Guía de Topps 1977, Kenner, VHS y Pósters](https://cardtimecapsule.com/es/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/)
 - [ES] [Guía rápida de juegos retro y VHS vintage: precintos de fábrica y primeras ediciones](https://cardtimecapsule.com/es/guides/vintage-retro-game-vhs-collector-guide/)
 - [ES] [Guía del Coleccionista de Cartas Vintage de Marvel: Donruss 1966, Impel 1990 y Marvel Masterpieces](https://cardtimecapsule.com/es/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/)
@@ -42,6 +45,7 @@
 - [ES] [First Ever Dragon Ball Z VHS: Japanese and Western Release Guide](https://cardtimecapsule.com/es/guides/first-ever-dragon-ball-z-vhs/)
 - [ES] [Primeras cartas de Dragon Ball y guía para detectar prismas Carddass falsos](https://cardtimecapsule.com/es/guides/first-dragon-ball-cards-carddass-prism-guide/)
 - [ES] [Primeras cartas Pokémon de 1996: Carddass vs Base Set vs Topsun](https://cardtimecapsule.com/es/guides/1996-pokemon-first-cards-carddass-base-topsun/)
+- [FR] [La Boutique des Archives : cartes vintage, télécartes, VHS, vinyles et consoles](https://cardtimecapsule.com/fr/shop/)
 - [FR] [Cartes et Objets de Collection Vintage Star Wars : Guide Topps 1977, Kenner, VHS et Affiches](https://cardtimecapsule.com/fr/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/)
 - [FR] [Guide rapide jeux rétro et VHS vintage : scellés d'usine et premières éditions](https://cardtimecapsule.com/fr/guides/vintage-retro-game-vhs-collector-guide/)
 - [FR] [Guide du Collectionneur des Cartes Vintage Marvel : Donruss 1966, Impel 1990 et Marvel Masterpieces](https://cardtimecapsule.com/fr/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/)
@@ -55,37 +59,101 @@
 
 ## Franchise Hubs
 
+- [Atari Consoles, Computers & Brand History Hub](https://cardtimecapsule.com/franchises/atari/): Atari hardware hub for collectors: home Pong, VCS and 2600, 5200, 7800, Lynx, Jaguar, 8-bit and ST computers, accessories, Atari Age and records.
+- [Batman Collectibles Hub](https://cardtimecapsule.com/franchises/batman/): Batman comics, cards, VHS, LIFE magazine, games, soundtrack, posters and toys from 1939 onward.
 - [Dragon Ball Vintage Carddass & Collectibles Hub](https://cardtimecapsule.com/franchises/dragon-ball/): Collector hub for vintage Dragon Ball: 1986 Nagasakiya seals, Amada PP cards, 1988 to 1997 Carddass, Jumbo Carddass cinema giveaways, Jump prize cards, telecards, Famicom games, board games and the first VHS tapes.
+- [Final Fantasy Collectibles Hub](https://cardtimecapsule.com/franchises/final-fantasy/): Final Fantasy cards, VHS, Famitsu, games, soundtracks and figures, from the 1987 Famicom original onward.
+- [Harry Potter Collectibles Hub](https://cardtimecapsule.com/franchises/harry-potter/): Harry Potter cards, UK VHS, Time magazine, games, soundtrack and first edition records from 1997 onward.
 - [Marvel Vintage Trading Cards Collector Hub](https://cardtimecapsule.com/franchises/marvel/): Collector hub for vintage Marvel: 1966 Donruss cards, 1990s Impel and Marvel Masterpieces, 1970s Mego figures, 1984 Mattel Secret Wars, 1990s Toy Biz, stickers, board games, Japanese Spider-Man and European Marvel phone cards.
+- [Mega Man Collectibles Hub](https://cardtimecapsule.com/franchises/mega-man/): Rockman Carddass, telephone cards, VHS, Famitsu, games, posters and soundtracks from 1987 onward.
+- [Metal Gear Collectibles Hub](https://cardtimecapsule.com/franchises/metal-gear/): Metal Gear cards, telephone cards, games, Famitsu, posters and soundtracks from 1987 onward.
+- [Naruto Collectibles Hub](https://cardtimecapsule.com/franchises/naruto/): Naruto QUO cards, Weekly Shonen Jump, Japanese DVD, soundtracks, figures and exhibition goods.
+- [NEC PC Engine & TurboGrafx-16 Hardware Hub](https://cardtimecapsule.com/franchises/pc-engine/): PC Engine hardware hub for collectors: the 1987 original, CoreGrafx, SuperGrafx, GT, Duo and TurboGrafx models, accessories, magazines and records.
 - [Nintendo Hardware, Consoles & Brand Ephemera Hub](https://cardtimecapsule.com/franchises/nintendo/): Nintendo hardware and brand hub: 36 consoles and handhelds from 1977 to 2025, playing card history from 1889 hanafuda to Disney cards, Satellaview, Disk System kiosks, 1990 World Championships carts, Nintendo Power prizes, forgotten collectibles.
 - [One Piece Vintage Cards & Retro Collectibles Hub](https://cardtimecapsule.com/franchises/one-piece/): Collector hub for vintage One Piece: the 1996 Romance Dawn one-shots, 1998 Jump insert card, 1998 Ganzack pilot and its 1999 VHS, 1999 Carddass Hyper Battle, Jump Festa and cinema promos, 1999 telecards, early games, toys and home video.
 - [PlayStation Hardware, Consoles & Brand Ephemera Hub](https://cardtimecapsule.com/franchises/playstation/): Collector hub for PlayStation hardware: the 1994 launch, PSone, PlayStation 2, PSP, PS3, PS Vita, PS4 and PS5, limited edition consoles and accessories such as the Net Yaroze and PocketStation, the SCE Not For Sale telecard, the Top Secret promo VHS, official magazines, hardware records.
 - [Pokémon Vintage Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/pokemon/): Collector hub for vintage Pokémon: 1996 Bandai Carddass, Base Set and Topsun cards, CoroCoro promos, telephone cards, Pokémon Kids, Tomy figures, Pokémon Center Tokyo, Snap Station stickers, movie pamphlets, playing cards and the Pokémon Mini.
+- [Sega Consoles, Hardware & Brand History Hub](https://cardtimecapsule.com/franchises/sega/): Sega hardware hub for collectors: consoles and handhelds from the 1983 SG-1000 to the Dreamcast and Mega Drive Mini, accessories, magazines, records.
+- [Sonic the Hedgehog Collectibles Hub](https://cardtimecapsule.com/franchises/sonic/): Sonic telephone cards, VHS, SEGA Visions, games, soundtracks and figures from 1991 onward.
 - [Star Wars Vintage Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/star-wars/): Collector hub for vintage Star Wars: the 1977 Topps cards, the Kenner Early Bird package, 12-back figures, the Boba Fett mail-away, Palitoy UK cards, the first 1982 VHS, Betamax and LaserDisc releases, Japanese posters and the Style A poster.
+- [Street Fighter Collectibles Hub](https://cardtimecapsule.com/franchises/street-fighter/): Street Fighter II telecards, VHS, Gamest, arcade flyers, cabinets and soundtracks.
+- [Super Mario Collectibles Hub](https://cardtimecapsule.com/franchises/mario/): Mario cards, Japanese telecards, VHS, magazines, games, music and figures, from 1981 Donkey Kong menko to today.
+- [Teenage Mutant Ninja Turtles Collectibles Hub](https://cardtimecapsule.com/franchises/tmnt/): Turtles cards, Japanese PP cards, VHS, magazines, games, music and Playmates toys from 1984 onward.
+- [The Legend of Zelda Collectibles Hub](https://cardtimecapsule.com/franchises/zelda/): Zelda telecards, VHS, Famimaga, games, music and figures, from the 1986 Famicom Disk System onward.
+- [The Simpsons Collectibles Hub](https://cardtimecapsule.com/franchises/simpsons/): Simpsons trading cards, JAL telephone cards, VHS, magazines, games, music and toys from 1989 onward.
+- [Xbox Consoles, Limited Editions & Brand History Hub](https://cardtimecapsule.com/franchises/xbox/): Xbox hardware hub for collectors: original Xbox, 360, One and Series consoles, limited editions, controllers, Kinect, official magazines and records.
 - [Yu-Gi-Oh! Vintage Bandai & OCG Collector Hub](https://cardtimecapsule.com/franchises/yu-gi-oh/): Collector hub for vintage Yu-Gi-Oh!: Bandai's 1998 Carddass and promos, the Konami OCG from 4 February 1999, the theatrical Starter Box, stainless steel tournament prizes, Tokyo Dome 1999, magazine prizes, game bonus cards, telecards, Toei VHS and early toys.
+- [JA] [アタリ本体・コンピュータ・ブランド史特集](https://cardtimecapsule.com/ja/franchises/atari/)
+- [JA] [バットマン コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/batman/)
 - [JA] [ドラゴンボールのヴィンテージカードダスとコレクション特集](https://cardtimecapsule.com/ja/franchises/dragon-ball/)
+- [JA] [ファイナルファンタジー コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/final-fantasy/)
+- [JA] [ハリー・ポッター コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/harry-potter/)
 - [JA] [マーベルのヴィンテージ トレーディングカード特集](https://cardtimecapsule.com/ja/franchises/marvel/)
+- [JA] [ロックマン コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/mega-man/)
+- [JA] [メタルギア コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/metal-gear/)
+- [JA] [NARUTO コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/naruto/)
+- [JA] [PC Engine・TurboGrafx-16 ハード特集](https://cardtimecapsule.com/ja/franchises/pc-engine/)
 - [JA] [任天堂ハード・本体・ブランドアイテム特集](https://cardtimecapsule.com/ja/franchises/nintendo/)
 - [JA] [ONE PIECEのヴィンテージカードとレトロコレクション特集](https://cardtimecapsule.com/ja/franchises/one-piece/)
 - [JA] [PlayStationハード・本体・ブランドアイテム特集](https://cardtimecapsule.com/ja/franchises/playstation/)
 - [JA] [ポケモンのヴィンテージカードとコレクション特集](https://cardtimecapsule.com/ja/franchises/pokemon/)
+- [JA] [セガ本体・ハード・ブランド史特集](https://cardtimecapsule.com/ja/franchises/sega/)
+- [JA] [ソニック・ザ・ヘッジホッグ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/sonic/)
 - [JA] [スター・ウォーズのヴィンテージカードとコレクション特集](https://cardtimecapsule.com/ja/franchises/star-wars/)
+- [JA] [ストリートファイター コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/street-fighter/)
+- [JA] [スーパーマリオ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/mario/)
+- [JA] [ミュータント タートルズ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/tmnt/)
+- [JA] [ゼルダの伝説 コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/zelda/)
+- [JA] [ザ・シンプソンズ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/simpsons/)
+- [JA] [Xbox本体・限定版・ブランド史特集](https://cardtimecapsule.com/ja/franchises/xbox/)
 - [JA] [遊☆戯☆王 ヴィンテージ バンダイ版とOCGのコレクター特集](https://cardtimecapsule.com/ja/franchises/yu-gi-oh/)
+- [ES] [Centro Atari: consolas, ordenadores e historia de la marca](https://cardtimecapsule.com/es/franchises/atari/)
+- [ES] [Coleccionables de Batman](https://cardtimecapsule.com/es/franchises/batman/)
 - [ES] [Centro de Carddass vintage y coleccionables de Dragon Ball](https://cardtimecapsule.com/es/franchises/dragon-ball/)
+- [ES] [Coleccionables de Final Fantasy](https://cardtimecapsule.com/es/franchises/final-fantasy/)
+- [ES] [Coleccionables de Harry Potter](https://cardtimecapsule.com/es/franchises/harry-potter/)
 - [ES] [Centro de cartas coleccionables vintage de Marvel](https://cardtimecapsule.com/es/franchises/marvel/)
+- [ES] [Coleccionables de Mega Man](https://cardtimecapsule.com/es/franchises/mega-man/)
+- [ES] [Coleccionables de Metal Gear](https://cardtimecapsule.com/es/franchises/metal-gear/)
+- [ES] [Coleccionables de Naruto](https://cardtimecapsule.com/es/franchises/naruto/)
+- [ES] [Centro PC Engine y TurboGrafx-16: hardware NEC](https://cardtimecapsule.com/es/franchises/pc-engine/)
 - [ES] [Centro Nintendo: hardware, consolas y recuerdos de marca](https://cardtimecapsule.com/es/franchises/nintendo/)
 - [ES] [Centro de cartas vintage y coleccionables retro de One Piece](https://cardtimecapsule.com/es/franchises/one-piece/)
 - [ES] [Centro PlayStation: hardware, consolas y recuerdos de marca](https://cardtimecapsule.com/es/franchises/playstation/)
 - [ES] [Centro de cartas vintage y coleccionables de Pokémon](https://cardtimecapsule.com/es/franchises/pokemon/)
+- [ES] [Centro Sega: consolas, hardware e historia de la marca](https://cardtimecapsule.com/es/franchises/sega/)
+- [ES] [Coleccionables de Sonic the Hedgehog](https://cardtimecapsule.com/es/franchises/sonic/)
 - [ES] [Centro de cartas vintage y coleccionables de Star Wars](https://cardtimecapsule.com/es/franchises/star-wars/)
+- [ES] [Coleccionables de Street Fighter](https://cardtimecapsule.com/es/franchises/street-fighter/)
+- [ES] [Coleccionables de Super Mario](https://cardtimecapsule.com/es/franchises/mario/)
+- [ES] [Coleccionables de las Tortugas Ninja](https://cardtimecapsule.com/es/franchises/tmnt/)
+- [ES] [Coleccionables de The Legend of Zelda](https://cardtimecapsule.com/es/franchises/zelda/)
+- [ES] [Coleccionables de Los Simpson](https://cardtimecapsule.com/es/franchises/simpsons/)
+- [ES] [Centro Xbox: consolas, ediciones limitadas y marca](https://cardtimecapsule.com/es/franchises/xbox/)
 - [ES] [Centro para coleccionistas de Yu-Gi-Oh! vintage: Bandai y OCG](https://cardtimecapsule.com/es/franchises/yu-gi-oh/)
+- [FR] [Hub Atari : consoles, ordinateurs et histoire de la marque](https://cardtimecapsule.com/fr/franchises/atari/)
+- [FR] [Objets de collection Batman](https://cardtimecapsule.com/fr/franchises/batman/)
 - [FR] [Hub des Carddass vintage et objets de collection Dragon Ball](https://cardtimecapsule.com/fr/franchises/dragon-ball/)
+- [FR] [Objets de collection Final Fantasy](https://cardtimecapsule.com/fr/franchises/final-fantasy/)
+- [FR] [Objets de collection Harry Potter](https://cardtimecapsule.com/fr/franchises/harry-potter/)
 - [FR] [Hub des cartes à collectionner Marvel vintage](https://cardtimecapsule.com/fr/franchises/marvel/)
+- [FR] [Objets de collection Mega Man](https://cardtimecapsule.com/fr/franchises/mega-man/)
+- [FR] [Objets de collection Metal Gear](https://cardtimecapsule.com/fr/franchises/metal-gear/)
+- [FR] [Objets de collection Naruto](https://cardtimecapsule.com/fr/franchises/naruto/)
+- [FR] [Hub PC Engine et TurboGrafx-16 : matériel NEC](https://cardtimecapsule.com/fr/franchises/pc-engine/)
 - [FR] [Hub Nintendo : matériel, consoles et objets de la marque](https://cardtimecapsule.com/fr/franchises/nintendo/)
 - [FR] [Hub des cartes vintage et objets rétro One Piece](https://cardtimecapsule.com/fr/franchises/one-piece/)
 - [FR] [Hub PlayStation : matériel, consoles et objets de la marque](https://cardtimecapsule.com/fr/franchises/playstation/)
 - [FR] [Hub des cartes vintage et objets de collection Pokémon](https://cardtimecapsule.com/fr/franchises/pokemon/)
+- [FR] [Hub Sega : consoles, matériel et histoire de la marque](https://cardtimecapsule.com/fr/franchises/sega/)
+- [FR] [Objets de collection Sonic the Hedgehog](https://cardtimecapsule.com/fr/franchises/sonic/)
 - [FR] [Hub des cartes vintage et objets de collection Star Wars](https://cardtimecapsule.com/fr/franchises/star-wars/)
+- [FR] [Objets de collection Street Fighter](https://cardtimecapsule.com/fr/franchises/street-fighter/)
+- [FR] [Objets de collection Super Mario](https://cardtimecapsule.com/fr/franchises/mario/)
+- [FR] [Objets de collection Tortues Ninja](https://cardtimecapsule.com/fr/franchises/tmnt/)
+- [FR] [Objets de collection The Legend of Zelda](https://cardtimecapsule.com/fr/franchises/zelda/)
+- [FR] [Objets de collection Les Simpson](https://cardtimecapsule.com/fr/franchises/simpsons/)
+- [FR] [Hub Xbox : consoles, éditions limitées et marque](https://cardtimecapsule.com/fr/franchises/xbox/)
 - [FR] [Hub des collectionneurs Yu-Gi-Oh! vintage : Bandai et OCG](https://cardtimecapsule.com/fr/franchises/yu-gi-oh/)
 
 ## Fake Spotting & Authentication

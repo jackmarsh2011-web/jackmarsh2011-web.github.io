@@ -3040,6 +3040,37 @@ main { padding: 40px 0 72px; }
   .grade-tab-btn { padding: 8px 12px; font-size: 0.8rem; }
 }
 
+/* Phone header: X and YouTube sit on the brand row; solid sticky header */
+.site-header { background: #000; }
+.header-top .top-socials { display: none; }
+@media (max-width: 640px) {
+  .site-header .site-nav .nav-socials { display: none; }
+  .header-top .brand-link { margin-right: auto; }
+  .header-top .top-socials { display: inline-flex; gap: 2px; flex: none; }
+  .top-socials a { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; color: #e6e8ec; }
+  .top-socials svg { width: 14px; height: 14px; fill: currentColor; display: block; }
+  .header-top { gap: 6px; }
+}
+@media (max-width: 359px) { .header-top .brand-link span { display: none; } }
+main h2.trending-subhead { margin: 0 0 12px; font-size: 0.80rem; line-height: inherit; font-weight: 800; text-transform: uppercase; letter-spacing: 0.09em; color: var(--ink-muted); border: 0; padding: 0; }
+.page-404 { text-align: center; padding: 34px 0 44px; }
+.page-404 h1 { margin: 0 0 18px; }
+.page-404 section { margin: 0 0 22px; }
+.page-404 p { margin: 0 0 8px; }
+.page-404 a { display: inline-block; padding: 4px 10px; }
+
+.watch-photo{margin:10px 0}.watch-photo img{width:100%;height:220px;object-fit:contain;border-radius:8px}.watch-photo figcaption{font-size:.75rem;opacity:.75;margin-top:4px}
+.prose td:empty{display:none!important}@media(min-width:721px){.prose td:empty{display:table-cell!important}}
+.hub-answer{border-left:3px solid var(--gold);padding:2px 0 2px 12px;font-weight:700;margin:10px 0}
+.hub-sources,.fresh-note,.aff-note{font-size:.82rem;color:var(--ink-muted);margin:10px 0;overflow-wrap:anywhere}
+.row-ebay{display:block;font-size:.78rem;margin-top:4px}
+.home-search{display:flex;gap:8px;margin:6px 0 16px}.home-search input{flex:1;width:0;min-width:0;padding:10px;border-radius:8px;border:1px solid #444;background:#111;color:#fff}
+.home-hubs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.home-hubs a{display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;min-width:0;overflow-wrap:anywhere;hyphens:auto;border:1px solid #2a2a2a;border-radius:10px;padding:10px;gap:8px}
+.home-hubs img{width:100%;height:96px;object-fit:contain}
+@media(max-width:640px){.home-hubs{grid-template-columns:repeat(3,minmax(0,1fr))}.home-hubs img{height:76px}}
+.home-anniv{padding-left:18px}
+.watch-card h2.watch-title{font-size:1.05rem;line-height:1.3;margin:8px 0;border:0;padding:0;text-transform:none;letter-spacing:0}
+
 /* Row 2 compact SVG social icons (X + YouTube) */
 .site-nav .nav-socials {
   display: inline-flex;
@@ -3108,3 +3139,13 @@ main { padding: 40px 0 72px; }
   border: 1px solid rgba(229, 169, 76, 0.45);
   color: #f6cb7e;
 }
+
+.nav-drop { display: inline-flex; align-items: center; gap: 2px; }
+.nav-drop details { display: inline-block; }
+.nav-drop summary { list-style: none; cursor: pointer; color: var(--ink-muted); font-size: 0.8rem; padding: 2px 6px; }
+.nav-drop summary::-webkit-details-marker { display: none; }
+.nav-drop details[open] summary { color: var(--gold); }
+.nav-drop-panel { position: absolute; top: 100%; left: max(14px, calc(50% - 260px)); width: min(520px, calc(100% - 28px)); max-height: 70vh; overflow-y: auto; z-index: 60; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 14px; padding: 12px 16px; background: #05070a; border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 14px 30px rgba(0,0,0,0.6); }
+.site-nav .nav-drop-panel a { font-size: 0.86rem; padding: 6px 0; white-space: normal; }
+.nav-drop-panel .tri-stripe, .franchise-gallery .hub-divider { grid-column: 1 / -1; }
+.nav-drop-panel .tri-stripe { margin: 8px 0; }
