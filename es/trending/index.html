@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=1a9c08c5">
+  <link rel="stylesheet" href="/assets/style.css?v=b45e8b17">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Tendencias de la semana", "description": "Temas que están captando la atención de los coleccionistas y sus subastas activas relacionadas.", "url": "https://cardtimecapsule.com/es/trending/", "inLanguage": "es", "dateModified": "2026-12-21"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://cardtimecapsule.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Tendencias de la semana", "item": "https://cardtimecapsule.com/es/trending/"}]}</script>
 </head>
@@ -247,7 +247,18 @@
       <script>(function(){var f=document.getElementById("trending-brief-form-es");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("trending-brief-form-es-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"Ya estabas suscrito al boletín de Time Capsule.":"Ya estás en la lista. Pronto recibirás el próximo envío de Time Capsule.";f.reset();}else{s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";}}).catch(function(){if(s)s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";});});})();</script>
       </section>
     <p class="watch-disclosure-bottom">Aviso: Algunos enlaces externos a eBay y casas de subastas asociadas pueden generar una pequeña comisión de afiliado para Time Capsule sin coste extra para ti. La selección es independiente.</p>
-  </main>
+        <aside class="community-card" aria-labelledby="community-card-title">
+        <p class="community-eyebrow">SELECCIÓN Y DEBATE DE LA COMUNIDAD</p>
+        <h2 id="community-card-title">¿Qué archivamos o debatimos ahora?</h2>
+        <p class="community-copy">¿Conoces un primer lanzamiento olvidado, una variante rara que se nos escapó o una franquicia que quieras ver aquí? Toca una opción para sumarte o enviar una recomendación.</p>
+        <div class="community-pills">
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20me%20gustar%C3%ADa%20ver%20esta%20franquicia%3A%20" target="_blank" rel="noopener noreferrer">Sugerir una franquicia</a>
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20comparto%20una%20variante%20rara%20para%20%22Tendencias%20de%20la%20semana%22%3A%20" target="_blank" rel="noopener noreferrer">Compartir una variante rara</a>
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20abro%20debate%20sobre%20%22Tendencias%20de%20la%20semana%22%3A%20" target="_blank" rel="noopener noreferrer">Abrir un debate</a>
+        </div>
+        <p class="community-email">¿Prefieres el correo? Envía tu aviso a <a href="mailto:hello@cardtimecapsule.com?subject=Aviso%20de%20coleccionista%3A%20Tendencias%20de%20la%20semana">hello@cardtimecapsule.com</a></p>
+      </aside>
+      </main>
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
