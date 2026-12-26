@@ -30,8 +30,8 @@
   <!-- Left column: Time Capsule archive typography -->
   <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
     <!-- Era pill -->
-    <rect x="36" y="42" width="112" height="26" rx="13" fill="#151820" stroke="#2f9e44" stroke-opacity="0.65" stroke-width="1.2"/>
-    <text x="92" y="59" text-anchor="middle" fill="#69db7c" font-size="11.5" font-weight="700" letter-spacing="1.4">2001-2020</text>
+    <rect x="36" y="42" width="126" height="26" rx="13" fill="#151820" stroke="#2f9e44" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="99" y="59" text-anchor="middle" fill="#69db7c" font-size="11.5" font-weight="700" letter-spacing="1.4">DEBUT 2001</text>
 
     <!-- Archive micro-label -->
     <text x="36" y="108" fill="#9aa2b1" font-size="11" font-weight="700" letter-spacing="2.2">TIME CAPSULE · ARCHIVE HUB</text>
@@ -49,16 +49,18 @@
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
 
-  <g data-safe-shift="14" transform="translate(14 0)">
-  <!-- Right column: plain text wordmark badge (not an official logo) -->
-  <g transform="translate(492, 184)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
-    <rect x="-108" y="-78" width="216" height="156" rx="16" fill="#10131a" stroke="#2a3040" stroke-width="2"/>
-    <rect x="-92" y="-62" width="184" height="124" rx="10" fill="#161a24" stroke="#2f9e44" stroke-opacity="0.8" stroke-width="2"/>
-    <text x="0" y="12" text-anchor="middle" fill="#ffffff" font-size="48" font-weight="800" letter-spacing="3">XBOX</text>
-    <rect x="-28" y="30" width="56" height="3" rx="1.5" fill="#2f9e44"/>
+  <g transform="translate(0,-32.5)" data-emblem-lift="32.5"><g data-safe-shift="14" transform="translate(14 0)">
+  <g transform="translate(492, 184) scale(1.28)">
+    <circle cx="-28" cy="-4" r="40" fill="#2f9e44" fill-opacity="0.18"/>
+    <circle cx="-28" cy="-4" r="30" fill="#0d1a10" stroke="#69db7c" stroke-width="2.4"/>
+    <path d="M -46 -22 L -28 -4 L -10 -22 M -46 14 L -28 -4 L -10 14" fill="none" stroke="#69db7c" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 18 8 Q 14 -16 36 -22 L 62 -22 Q 86 -16 82 10 Q 78 34 58 36 L 40 36 Q 20 32 18 8 Z" fill="#0d0f13" stroke="#69db7c" stroke-width="1.8"/>
+    <circle cx="36" cy="2" r="6" fill="#2a3040" stroke="#9aa2b1" stroke-width="1"/>
+    <circle cx="66" cy="8" r="5" fill="#2f9e44"/>
+    <circle cx="58" cy="-4" r="4" fill="#f5b700"/>
+    <circle cx="72" cy="-2" r="4" fill="#d0001b"/>
   </g>
-
-  </g>
+  </g></g>
 
   <!-- Clean inner archival border -->
   <rect x="0.5" y="0.5" width="639" height="359" fill="none" stroke="#242833" stroke-width="1"/>

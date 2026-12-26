@@ -29,12 +29,7 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">GUNPLA · SD CARDDASS · TELECARDS</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(490, 186)">
-    <rect x="-86" y="-116" width="172" height="232" rx="14" fill="#0d0f13" fill-opacity="0.88" stroke="#3f7fd6" stroke-opacity="0.55" stroke-width="2"/>
-    <rect x="-76" y="-106" width="152" height="26" rx="6" fill="#151820" stroke="#242833" stroke-width="1"/>
-    <rect x="-66" y="-97" width="76" height="8" rx="3" fill="#3f7fd6" fill-opacity="0.85"/>
-    <rect x="40" y="-97" width="26" height="8" rx="3" fill="#e0b04a" fill-opacity="0.85"/>
-    <rect x="-76" y="-70" width="152" height="176" rx="8" fill="#090b0f" stroke="#242833" stroke-width="1.2"/>
+  <g transform="translate(0,-53.0)" data-emblem-lift="53.0"><g transform="translate(490, 186) scale(1.42)">
     <g transform="translate(0,18)"><polygon points="-30,-22 30,-22 32,8 20,34 -20,34 -32,8" fill="#e6e8ec" stroke="#3f7fd6" stroke-width="2.5" stroke-linejoin="round"/><polygon points="-30,-22 -6,-22 0,-52 -4,-24" fill="#e0b04a"/><polygon points="30,-22 6,-22 0,-52 4,-24" fill="#e0b04a"/><rect x="-8" y="-30" width="16" height="12" rx="2" fill="#3f7fd6"/><polygon points="-24,-10 -6,-6 -8,2 -25,-3" fill="#1f8a4c"/><polygon points="24,-10 6,-6 8,2 25,-3" fill="#1f8a4c"/><path d="M-10,16 L10,16 L8,26 L-8,26 Z" fill="#c9ced8"/><path d="M-6,18 L-6,24 M-2,18 L-2,24 M2,18 L2,24 M6,18 L6,24" stroke="#6b7280" stroke-width="1.2"/><polygon points="-32,8 -42,4 -40,22 -30,24" fill="#3f7fd6"/><polygon points="32,8 42,4 40,22 30,24" fill="#3f7fd6"/></g>
-  </g>
+  </g></g>
 </svg>

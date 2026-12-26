@@ -29,12 +29,14 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">TMNT · SINCE 1984</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(490, 186)">
-    <rect x="-86" y="-116" width="172" height="232" rx="14" fill="#0d0f13" fill-opacity="0.88" stroke="#0099cb" stroke-opacity="0.55" stroke-width="2"/>
-    <rect x="-76" y="-106" width="152" height="26" rx="6" fill="#151820" stroke="#242833" stroke-width="1"/>
-    <rect x="-66" y="-97" width="76" height="8" rx="3" fill="#0099cb" fill-opacity="0.85"/>
-    <rect x="40" y="-97" width="26" height="8" rx="3" fill="#f5b700" fill-opacity="0.85"/>
-    <rect x="-76" y="-70" width="152" height="176" rx="8" fill="#090b0f" stroke="#242833" stroke-width="1.2"/>
-    <text x="0" y="36" text-anchor="middle" fill="#f5b700" font-size="56" font-weight="800">T</text>
-  </g>
+  <g transform="translate(0,-65.0)" data-emblem-lift="65.0"><g transform="translate(490, 186) scale(1.42)">
+    <ellipse cx="0" cy="32" rx="54" ry="46" fill="#2f9e44" stroke="#69db7c" stroke-width="2.2"/>
+    <ellipse cx="0" cy="32" rx="34" ry="29" fill="#1f7a34" stroke="#8ce99a" stroke-width="1.4"/>
+    <path d="M 0 4 L 0 60 M -34 32 L 34 32 M -24 12 L 24 52 M 24 12 L -24 52" stroke="#8ce99a" stroke-opacity="0.75" stroke-width="1.4"/>
+    <path d="M -62 -30 Q 0 -52 62 -30 L 58 -8 Q 0 -28 -58 -8 Z" fill="#1e6fd9" stroke="#6fb0ff" stroke-width="1.4"/>
+    <path d="M -50 -16 Q -70 -2 -60 18" fill="none" stroke="#1e6fd9" stroke-width="6" stroke-linecap="round"/>
+    <path d="M -54 -8 Q -76 12 -58 28" fill="none" stroke="#1864ab" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="-16" cy="-20" rx="8" ry="5" fill="#090b0f"/>
+    <ellipse cx="16" cy="-20" rx="8" ry="5" fill="#090b0f"/>
+  </g></g>
 </svg>

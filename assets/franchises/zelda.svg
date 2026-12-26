@@ -54,7 +54,7 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">FAMICOM DISK · NES GOLD</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g>
+  <g transform="translate(0,-39.2)" data-emblem-lift="39.2"><g>
     <circle cx="500" cy="182" r="112" fill="none" stroke="#1f8f6a" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6"/>
     <circle cx="500" cy="182" r="100" fill="none" stroke="#c9a227" stroke-opacity="0.40" stroke-width="1.6"/>
     <circle cx="500" cy="186" r="90" fill="#000000" fill-opacity="0.45"/>
@@ -72,5 +72,5 @@
     </g>
     <path d="M 434 142 A 78 78 0 0 1 524 108" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="4" stroke-linecap="round"/>
     <g fill="#f3d892" fill-opacity="0.75"><polygon points="372,208 373.9,212.1 378,214 373.9,215.9 372,220 370.1,215.9 366,214 370.1,212.1"/><polygon points="622,115 623.6,118.4 627,120 623.6,121.6 622,125 620.4,121.6 617,120 620.4,118.4"/><polygon points="606,296 607.3,298.7 610,300 607.3,301.3 606,304 604.7,301.3 602,300 604.7,298.7"/></g>
-  </g>
+  </g></g>
 </svg>

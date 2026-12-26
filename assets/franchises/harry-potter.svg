@@ -29,12 +29,19 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">BOOKS · FILMS · CARDS</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(490, 186)">
-    <rect x="-86" y="-116" width="172" height="232" rx="14" fill="#0d0f13" fill-opacity="0.88" stroke="#0099cb" stroke-opacity="0.55" stroke-width="2"/>
-    <rect x="-76" y="-106" width="152" height="26" rx="6" fill="#151820" stroke="#242833" stroke-width="1"/>
-    <rect x="-66" y="-97" width="76" height="8" rx="3" fill="#0099cb" fill-opacity="0.85"/>
-    <rect x="40" y="-97" width="26" height="8" rx="3" fill="#f5b700" fill-opacity="0.85"/>
-    <rect x="-76" y="-70" width="152" height="176" rx="8" fill="#090b0f" stroke="#242833" stroke-width="1.2"/>
-    <text x="0" y="36" text-anchor="middle" fill="#f5b700" font-size="56" font-weight="800">HP</text>
-  </g>
+  <g transform="translate(0,-75.9)" data-emblem-lift="75.9"><g transform="translate(490, 186) scale(1.42)">
+    <path d="M 6 -54 L -12 -20 L 0 -20 L -14 14 L 16 -24 L 2 -24 L 14 -54 Z" fill="#f5b700" stroke="#ffe08a" stroke-width="1.2" stroke-linejoin="round"/>
+    <circle cx="-28" cy="34" r="22" fill="#10151c" stroke="#e4e7ee" stroke-width="3.2"/>
+    <circle cx="28" cy="34" r="22" fill="#10151c" stroke="#e4e7ee" stroke-width="3.2"/>
+    <path d="M -6 32 Q 0 24 6 32" fill="none" stroke="#e4e7ee" stroke-width="3" stroke-linecap="round"/>
+    <path d="M -50 30 L -64 24" fill="none" stroke="#e4e7ee" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 50 30 L 64 24" fill="none" stroke="#e4e7ee" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="-34" cy="28" r="5" fill="#ffffff" fill-opacity="0.28"/>
+    <circle cx="22" cy="28" r="5" fill="#ffffff" fill-opacity="0.28"/>
+    <g transform="rotate(-26 6 78)">
+      <rect x="-48" y="74" width="82" height="7" rx="3.5" fill="#c07e26"/>
+      <rect x="30" y="72" width="16" height="11" rx="2" fill="#8a5a1c"/>
+      <rect x="-54" y="73" width="10" height="9" rx="2" fill="#f5b700"/>
+    </g>
+  </g></g>
 </svg>

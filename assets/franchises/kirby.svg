@@ -29,12 +29,7 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">GAME BOY · CARDDASS · TELECARDS</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(490, 186)">
-    <rect x="-86" y="-116" width="172" height="232" rx="14" fill="#0d0f13" fill-opacity="0.88" stroke="#f5a3c7" stroke-opacity="0.55" stroke-width="2"/>
-    <rect x="-76" y="-106" width="152" height="26" rx="6" fill="#151820" stroke="#242833" stroke-width="1"/>
-    <rect x="-66" y="-97" width="76" height="8" rx="3" fill="#f5a3c7" fill-opacity="0.85"/>
-    <rect x="40" y="-97" width="26" height="8" rx="3" fill="#d6455d" fill-opacity="0.85"/>
-    <rect x="-76" y="-70" width="152" height="176" rx="8" fill="#090b0f" stroke="#242833" stroke-width="1.2"/>
+  <g transform="translate(0,-68.7)" data-emblem-lift="68.7"><g transform="translate(490, 186) scale(1.42)">
     <g transform="translate(0,18)"><ellipse cx="-22" cy="38" rx="16" ry="9" fill="#d6455d" transform="rotate(-15 -22 38)"/><ellipse cx="22" cy="38" rx="16" ry="9" fill="#d6455d" transform="rotate(15 22 38)"/><circle r="40" fill="#f5a3c7" stroke="#f7c6dc" stroke-width="2"/><ellipse cx="-11" cy="-8" rx="4.5" ry="9" fill="#1d3f8f"/><ellipse cx="11" cy="-8" rx="4.5" ry="9" fill="#1d3f8f"/><ellipse cx="-11" cy="-11" rx="2" ry="3.5" fill="#ffffff"/><ellipse cx="11" cy="-11" rx="2" ry="3.5" fill="#ffffff"/><ellipse cx="-22" cy="6" rx="6" ry="3.5" fill="#f06a9a" fill-opacity="0.8"/><ellipse cx="22" cy="6" rx="6" ry="3.5" fill="#f06a9a" fill-opacity="0.8"/><path d="M-5,6 Q0,12 5,6" fill="none" stroke="#7a2348" stroke-width="2" stroke-linecap="round"/></g>
-  </g>
+  </g></g>
 </svg>

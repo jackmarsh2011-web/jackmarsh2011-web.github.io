@@ -29,12 +29,7 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">MANGA · CARDDASS · TELECARDS</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(490, 186)">
-    <rect x="-86" y="-116" width="172" height="232" rx="14" fill="#0d0f13" fill-opacity="0.88" stroke="#9b6be0" stroke-opacity="0.55" stroke-width="2"/>
-    <rect x="-76" y="-106" width="152" height="26" rx="6" fill="#151820" stroke="#242833" stroke-width="1"/>
-    <rect x="-66" y="-97" width="76" height="8" rx="3" fill="#9b6be0" fill-opacity="0.85"/>
-    <rect x="40" y="-97" width="26" height="8" rx="3" fill="#7ed957" fill-opacity="0.85"/>
-    <rect x="-76" y="-70" width="152" height="176" rx="8" fill="#090b0f" stroke="#242833" stroke-width="1.2"/>
+  <g transform="translate(0,-60.2)" data-emblem-lift="60.2"><g transform="translate(490, 186) scale(1.42)">
     <g transform="translate(0,18)"><polygon points="0,-56 9,-30 26,-22 22,10 10,40 0,50 -10,40 -22,10 -26,-22 -9,-30" fill="#1a1226" stroke="#9b6be0" stroke-width="2.5" stroke-linejoin="round"/><polygon points="-18,-8 -4,-4 -6,2 -19,-3" fill="#7ed957"/><polygon points="18,-8 4,-4 6,2 19,-3" fill="#7ed957"/><path d="M-8,22 L8,22 M-6,30 L6,30" stroke="#9b6be0" stroke-width="2"/><path d="M0,-30 L0,-6" stroke="#9b6be0" stroke-opacity="0.6" stroke-width="1.5"/></g>
-  </g>
+  </g></g>
 </svg>

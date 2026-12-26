@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ネオジオ AESとMVS: コンバージョン、海賊版、ゴールドシステムの誤解 | Card Time Capsule</title>
+  <meta name="description" content="ネオジオのAESとMVSの違い、ゴールドシステムという米国パック、コンバージョンと海賊版基板の見分け方、電源とメモリーカードのチェック、後期ハードを解説。">
+  <link rel="canonical" href="https://cardtimecapsule.com/ja/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/">
+  <link rel="alternate" hreflang="en" href="https://cardtimecapsule.com/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/">
+  <link rel="alternate" hreflang="ja" href="https://cardtimecapsule.com/ja/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/">
+  <link rel="alternate" hreflang="es" href="https://cardtimecapsule.com/es/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/">
+  <link rel="alternate" hreflang="fr" href="https://cardtimecapsule.com/fr/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/">
+  <link rel="alternate" hreflang="x-default" href="https://cardtimecapsule.com/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/">
+  <meta property="og:site_name" content="Card Time Capsule">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ネオジオ AESとMVS: コンバージョン、海賊版、ゴールドシステムの誤解 | Card Time Capsule">
+  <meta property="og:description" content="ネオジオのAESとMVSの違い、ゴールドシステムという米国パック、コンバージョンと海賊版基板の見分け方、電源とメモリーカードのチェック、後期ハードを解説。">
+  <meta property="og:url" content="https://cardtimecapsule.com/ja/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/">
+  <meta property="og:image" content="https://cardtimecapsule.com/assets/og/guide-neo-geo-aes-mvs-conversions-bootlegs-guide.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://cardtimecapsule.com/assets/og/guide-neo-geo-aes-mvs-conversions-bootlegs-guide.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@cardtimecapsule">
+  <meta name="twitter:title" content="ネオジオ AESとMVS: コンバージョン、海賊版、ゴールドシステムの誤解 | Card Time Capsule">
+  <meta name="twitter:description" content="ネオジオのAESとMVSの違い、ゴールドシステムという米国パック、コンバージョンと海賊版基板の見分け方、電源とメモリーカードのチェック、後期ハードを解説。">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css?v=ff6ba391">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://cardtimecapsule.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ガイド", "item": "https://cardtimecapsule.com/ja/guides/"}, {"@type": "ListItem", "position": 3, "name": "ネオジオ AESとMVS: コンバージョン、海賊版、ゴールドシステムの誤解", "item": "https://cardtimecapsule.com/ja/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ネオジオ AESとMVS: コンバージョン、海賊版、ゴールドシステムの誤解", "description": "ネオジオのAESとMVSの違い、ゴールドシステムという米国パック、コンバージョンと海賊版基板の見分け方、電源とメモリーカードのチェック、後期ハードを解説。", "inLanguage": "ja", "author": {"@type": "Organization", "name": "Card Time Capsule", "url": "https://cardtimecapsule.com/"}, "publisher": {"@type": "Organization", "name": "Card Time Capsule", "url": "https://cardtimecapsule.com/", "logo": {"@type": "ImageObject", "url": "https://cardtimecapsule.com/assets/logo.png"}}, "datePublished": "2026-12-26", "dateModified": "2026-12-26", "mainEntityOfPage": "https://cardtimecapsule.com/ja/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/", "image": "https://cardtimecapsule.com/assets/og/guide-neo-geo-aes-mvs-conversions-bootlegs-guide.png"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "金色のネオジオAES本体はありましたか?", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。ゴールドシステムは標準の黒いAESが入った米国パックの名前です。"}}, {"@type": "Question", "name": "ネオジオのコンバージョンとは?", "acceptedAnswer": {"@type": "Answer", "text": "元のROMがMVSカートリッジのものに置き換えられたAESカートリッジです。"}}, {"@type": "Question", "name": "海賊版基板はどう見分けますか?", "acceptedAnswer": {"@type": "Answer", "text": "端子の色、NGH番号とチップの刻印、EPROM、チップのメーカーを確認します。"}}, {"@type": "Question", "name": "ネオジオはいつ発売されましたか?", "acceptedAnswer": {"@type": "Answer", "text": "日本でMVSが1990年4月16日、AESが1990年4月26日です。"}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand-link" href="/ja/"><img class="brand-logo" src="/assets/logo.png" alt="Card Time Capsule logo" width="32" height="32"><span>Time Capsule</span></a>
+        <span class="top-socials"><a href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://www.youtube.com/@cardtimecapsuletv" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></span>
+        <nav class="lang-inline" aria-label="Language"><a class="lang-link" href="/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/" lang="en">EN</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang-link is-active" href="/ja/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/" lang="ja" aria-current="true">日本語</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang-link" href="/es/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/" lang="es">ES</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang-link" href="/fr/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/" lang="fr">FR</a></nav>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <span class="nav-drop"><a href="/ja/franchises/">作品</a><details><summary aria-label="作品">&#9662;</summary><div class="nav-drop-panel"><a href="/ja/franchises/atari/">Atari</a><a href="/ja/franchises/nintendo/">Nintendo</a><a href="/ja/franchises/pc-engine/">PC Engine</a><a href="/ja/franchises/playstation/">PlayStation</a><a href="/ja/franchises/sega/">Sega</a><a href="/ja/franchises/xbox/">Xbox</a><span class="tri-stripe hub-divider" aria-hidden="true"></span><a href="/ja/franchises/back-to-the-future/">Back to the Future Collectibles Hub</a><a href="/ja/franchises/batman/">Batman</a><a href="/ja/franchises/cabbage-patch-kids/">Cabbage Patch Kids Collectibles Hub</a><a href="/ja/franchises/demon-slayer/">Demon Slayer Cards &amp; Collectibles Hub</a><a href="/ja/franchises/detective-conan/">Detective Conan Collectibles Hub</a><a href="/ja/franchises/digimon/">Digimon Collectibles Hub: Virtual Pets, Cards and Anime</a><a href="/ja/franchises/dragon-ball/">Dragon Ball</a><a href="/ja/franchises/evangelion/">Evangelion Cards &amp; Collectibles Hub</a><a href="/ja/franchises/final-fantasy/">Final Fantasy</a><a href="/ja/franchises/ghostbusters/">Ghostbusters Cards &amp; Collectibles Hub</a><a href="/ja/franchises/gundam/">Gundam Cards &amp; Collectibles Hub</a><a href="/ja/franchises/harry-potter/">Harry Potter</a><a href="/ja/franchises/jurassic-park/">Jurassic Park Cards &amp; Collectibles Hub</a><a href="/ja/franchises/kirby/">Kirby Collectibles Hub</a><a href="/ja/franchises/marvel/">Marvel</a><a href="/ja/franchises/mega-man/">Mega Man</a><a href="/ja/franchises/metal-gear/">Metal Gear</a><a href="/ja/franchises/naruto/">Naruto</a><a href="/ja/franchises/neo-geo/">Neo Geo Hardware Hub: AES, MVS, CD and Pocket</a><a href="/ja/franchises/one-piece/">One Piece</a><a href="/ja/franchises/pokemon/">Pokémon</a><a href="/ja/franchises/power-rangers/">Power Rangers and Zyuranger Collectibles Hub</a><a href="/ja/franchises/ranma/">Ranma 1/2 Collectibles Hub</a><a href="/ja/franchises/resident-evil/">Resident Evil &amp; Biohazard Collectibles Hub</a><a href="/ja/franchises/sailor-moon/">Sailor Moon Vintage Cards &amp; Collectibles Hub</a><a href="/ja/franchises/sonic/">Sonic the Hedgehog</a><a href="/ja/franchises/star-trek/">Star Trek Cards &amp; Collectibles Hub</a><a href="/ja/franchises/star-wars/">Star Wars</a><a href="/ja/franchises/street-fighter/">Street Fighter</a><a href="/ja/franchises/ghibli/">Studio Ghibli Collectibles Hub</a><a href="/ja/franchises/mario/">Super Mario</a><a href="/ja/franchises/tamagotchi/">Tamagotchi Collectibles Hub</a><a href="/ja/franchises/tmnt/">Teenage Mutant Ninja Turtles</a><a href="/ja/franchises/zelda/">The Legend of Zelda</a><a href="/ja/franchises/lord-of-the-rings/">The Lord of the Rings Collectibles Hub</a><a href="/ja/franchises/simpsons/">The Simpsons</a><a href="/ja/franchises/transformers/">Transformers G1 Cards &amp; Collectibles Hub</a><a href="/ja/franchises/yu-gi-oh/">Yu-Gi-Oh!</a></div></details></span>
+        <a href="/ja/guides/" aria-current="page">ガイド</a>
+        <a href="/ja/fake-spotting/">真贋</a>
+        <a href="/ja/calendar/">カレンダー</a>
+        <a href="/ja/grading/">グレーディング</a>
+        <a href="/ja/watch/">オークション</a>
+        <a href="/ja/trending/">注目</a>
+        <a href="/ja/shop/" data-nav="shop">ショップ</a>
+        <span class="nav-socials"><a class="nav-ext nav-icon" href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a class="nav-ext nav-icon" href="https://www.youtube.com/@cardtimecapsuletv" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></span>
+      </nav>
+    </div>
+    <div class="tri-stripe" aria-hidden="true"></div>
+  </header>
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/ja/">ホーム</a> / <a href="/ja/guides/">ガイド</a> / ネオジオ AESとMVS: コンバージョン、海賊版、ゴールドシステムの誤解</nav>
+    <article>
+      <header class="page-header">
+        <span class="card-tag">neo geo</span>
+        <h1>ネオジオ AESとMVS: コンバージョン、海賊版、ゴールドシステムの誤解</h1>
+        <p>ネオジオのAESとMVSの違い、ゴールドシステムという米国パック、コンバージョンと海賊版基板の見分け方、電源とメモリーカードのチェック、後期ハードを解説。</p>
+        <div class="page-meta"><span>公開日 2026-12-26</span><span>更新日 2026-12-26</span><span>執筆 Card Time Capsuleチーム</span></div>
+      </header>
+      <p class="guide-hub-link">関連ハブ： <a href="/ja/franchises/neo-geo/">Neo Geoのヴィンテージコレクション</a></p>
+<div class="prose">
+<p>ネオジオは、SNKのアーケード基板と家庭用ゲーム機を兼ねたシステムです。アーケードのMVSと家庭用のAESがあり、1990年4月に日本で発売されました。 金色のAES本体は存在しません。「ゴールドセット」は米国のセット販売の名前で、コンバージョンや海賊版基板がカートリッジの主な落とし穴です。</p>
+<div class="section-head"><h2 id="1-2">1つのシステム、2つの形式</h2><div class="section-accent"><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/aes-console-and-joystick.png" alt="ネオジオ AES 家庭用本体とジョイスティック" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">ネオジオ AES 家庭用本体とジョイスティック</span></figcaption></figure><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/mvs-arcade-cabinet.png" alt="ネオジオ MVS アーケード筐体" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">ネオジオ MVS アーケード筐体</span></figcaption></figure><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/aes-cartridge-football-frenzy-label.png" alt="ネオジオ AES カートリッジ カラー絵柄ラベル フットボールフレンジー" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">ネオジオ AES カートリッジ カラー絵柄ラベル フットボールフレンジー</span></figcaption></figure><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/mvs-cartridge-real-bout-fatal-fury-label.png" alt="ネオジオ MVS カートリッジ 背ラベル リアルバウト餓狼伝説" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">ネオジオ MVS カートリッジ 背ラベル リアルバウト餓狼伝説</span></figcaption></figure></div></div>
+<ul><li><strong>発表:</strong> SNKは1990年1月31日に大阪でネオジオを発表しました。</li><li><strong>発売:</strong> MVSは1990年4月16日、AESは1990年4月26日に日本で発売。</li><li><strong>レンタルから:</strong> AESは日本でホテル、バー、飲食店向けのレンタルシステムとして始まり、1991年7月1日に一般販売されました。</li><li><strong>MVS筐体:</strong> 1、2、4、6本のカートリッジを搭載でき、入れ替えてラインナップを変えられました。</li><li><strong>AESとMVSのカートリッジ:</strong> ケースと端子が異なり、変換器なしでは直接使えません。</li><li><strong>見た目の目安:</strong> AESカートリッジは上部にカラーの絵柄ラベル、一般的なMVSカートリッジは背にクリーム色の無地ラベルがあります。</li><li><strong>地域:</strong> 地域、言語、規制の動作を決めるのはカートリッジではなく、本体のBIOSです。</li></ul>
+<div class="section-head"><h2 id="section">ゴールドセットの誤解</h2><div class="section-accent"><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/gold-system-bundle-not-gold-console.png" alt="ネオジオ ゴールドセットの箱 中身は通常の黒いAES本体" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">ネオジオ ゴールドセットの箱 中身は通常の黒いAES本体</span></figcaption></figure></div></div>
+<ul><li><strong>金色の本体なし:</strong> 「ゴールドセット」は米国のセット販売の名前で、中の本体は通常の黒いAESです。</li><li><strong>ゴールドセット:</strong> 649.99ドル、ジョイスティック2本とソフト1本付き。</li><li><strong>シルバーセット:</strong> ジョイスティック1本、ソフトなし。</li><li><strong>カートリッジ:</strong> 米国では1本約200ドル以上。</li><li><strong>別物:</strong> ネオジオX ゴールドは2012年のTommoの別の機器です。</li></ul>
+<div class="section-head"><h2 id="section-2">コンバージョン、海賊版、偽ラベル</h2><div class="section-accent"><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/bootleg-mvs-pcb-king-of-fighters-99-pirate.png" alt="海賊版MVS基板 ザ・キング・オブ・ファイターズ&#x27;99 海賊版PCB" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">海賊版MVS基板 ザ・キング・オブ・ファイターズ&#x27;99 海賊版PCB</span></figcaption></figure></div></div>
+<ul><li><strong>コンバージョン:</strong> AESカートリッジの元のマスクROMを、MVSカートリッジのROMに置き換えたもの。EPROMを使う場合もあります。</li><li><strong>海賊版基板:</strong> 完全に非正規の基板で、コンバージョンとは別の問題です。</li><li><strong>端子:</strong> 正規の基板は金メッキの端子で、一部の海賊版は暗い銀色の端子です。</li><li><strong>チップの刻印:</strong> ゲームのNGH番号と一致しない3桁の数字だけが刻印されたチップは、確実に偽物です。</li><li><strong>EPROM:</strong> 窓付きEPROMは注意サインですが、SNKも改訂や修理で一部使ったため、証明にはなりません。基板がEPROMだらけなら悪いサインです。</li><li><strong>チップのメーカー:</strong> AMD、Atmel、Cypress、Hyundai、Macronixなどは海賊版と関連付けられます。</li><li><strong>その他のサイン:</strong> 小さな変換基板、削られたチップ、手はんだ。フラックスは修理の跡のこともあります。</li><li><strong>ケースの色:</strong> ケースの色だけでは海賊版とは判断できません。</li></ul>
+<div class="section-head"><h2 id="section-3">本体の購入時チェック</h2><div class="section-accent"><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/neo-geo-memory-card.png" alt="ネオジオ メモリーカード" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">ネオジオ メモリーカード</span></figcaption></figure></div></div>
+<ul><li><strong>シリアルシール:</strong> 本体の底面にありますが、ケースや基板の入れ替えが多いため、中の基板を証明しません。</li><li><strong>電源:</strong> 初期の基板は安定化5V、内部レギュレーター付きの後期基板は9Vが必要です。同じプラグが両方に合うため、電源を入れる前に基板を確認しましょう。</li><li><strong>メモリーカード:</strong> 初期のNEO-IC8は電池式のため、古いカードはセーブが消えることがあります。保存と読み込みを試しましょう。</li></ul>
+<div class="section-head"><h2 id="section-4">後のハード、雑誌、テレカ</h2><div class="section-accent"><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/neo-geo-cd-front-loader-1994.png" alt="ネオジオCD フロントローディング 日本 1994年" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">ネオジオCD フロントローディング 日本 1994年</span></figcaption></figure><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/neo-geo-cdz.png" alt="ネオジオCDZ" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">ネオジオCDZ</span></figcaption></figure><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/neo-geo-pocket-1998.png" alt="ネオジオポケット 1998年" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">ネオジオポケット 1998年</span></figcaption></figure><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/neo-geo-pocket-color-1999.png" alt="ネオジオポケットカラー 1999年" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">ネオジオポケットカラー 1999年</span></figcaption></figure><figure class="accent-row"><img src="/assets/neo-geo-aes-mvs-conversions-bootlegs-guide/samurai-spirits-telephone-card.png" alt="サムライスピリッツ テレホンカード 覇王丸" loading="lazy" decoding="async"><figcaption class="accent-text"><span class="accent-caption" aria-hidden="true">サムライスピリッツ テレホンカード 覇王丸</span></figcaption></figure></div></div>
+<ul><li><strong>ネオジオCD:</strong> 日本、1994年9月9日、49,800円。安いディスクの代わりに読み込みが長い。</li><li><strong>CDZ:</strong> 日本限定、読み込みが速い、1995年12月29日。</li><li><strong>携帯機:</strong> ネオジオポケットは日本で1998年10月28日、ネオジオポケットカラーは日本で1999年3月。</li><li><strong>ネオジオフリーク:</strong> SNK公認の月刊誌、芸文社、1995年5月から2000年11月。</li><li><strong>ネオジオクラブ:</strong> SNKの以前の広報誌、1994年までに18号。</li><li><strong>テレカ:</strong> サムライスピリッツのテレホンカードがあり、SNKのカードも含まれます。</li></ul>
+<p><a href="/ja/franchises/neo-geo/">ネオジオハブ</a>と<a href="/ja/guides/reproduction-nes-famicom-games-guide/">復刻ゲームの見分け方</a>もどうぞ。<a href="/ja/fake-spotting/">偽物の見分け方</a>と<a href="/ja/grading/">グレーディング</a>を確認し、<a href="/ja/guides/">ガイド</a>と<a href="/ja/shop/">アーカイブ・ショップ</a>へ。</p>
+      </div>
+      
+    
+<div class="slim-footer-stack" data-slim-footer="1">
+<section class="faq-section" id="frequently-asked-questions">
+        <h2>よくある質問</h2>
+        <div class="faq-item"><h3>金色のネオジオAES本体はありましたか?</h3><p>いいえ。ゴールドシステムは標準の黒いAESが入った米国パックの名前です。</p></div>
+        <div class="faq-item"><h3>ネオジオのコンバージョンとは?</h3><p>元のROMがMVSカートリッジのものに置き換えられたAESカートリッジです。</p></div>
+        <div class="faq-item"><h3>海賊版基板はどう見分けますか?</h3><p>端子の色、NGH番号とチップの刻印、EPROM、チップのメーカーを確認します。</p></div>
+        <div class="faq-item"><h3>ネオジオはいつ発売されましたか?</h3><p>日本でMVSが1990年4月16日、AESが1990年4月26日です。</p></div>
+      </section>
+<nav class="slim-foot-bar slim-return" aria-label="ガイド一覧"><span class="slim-foot-label">ガイド一覧</span><a class="slim-foot-link" href="/ja/guides/">ガイド一覧 &rarr;</a></nav>
+
+<nav class="slim-foot-bar slim-find" aria-label="このガイドのアイテムを探す"><span class="slim-foot-label">このガイドのアイテムを探す</span><a class="slim-foot-link slim-foot-ebay" href="https://www.ebay.com/sch/i.html?_nkw=neo+geo+mvs+cartridge&amp;mkcid=1&amp;mkevt=1&amp;toolid=80004&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339289034&amp;customid=cardtimecapsule" target="_blank" rel="sponsored nofollow noopener noreferrer">eBay：ネオジオ MVSカートリッジ &rarr;</a><a class="slim-foot-link" href="https://www.amazon.co.uk/s?k=neo+geo+aes+controller&amp;tag=cardtimecapsu-21" target="_blank" rel="sponsored nofollow noopener noreferrer">Amazon UK：ネオジオ AESコントローラー &rarr;</a><p class="slim-foot-note">Time CapsuleはAmazonアソシエイトおよびeBayパートナーとして、対象の購入から収益を得ます。お客様の追加負担はありません。</p></nav>
+
+<aside class="community-card" aria-labelledby="community-card-title">
+        <p class="community-eyebrow">コミュニティのおすすめと話題</p>
+        <h2 id="community-card-title">次に記録して、語り合いたいテーマは？</h2>
+        <p class="community-copy">忘れられた第一弾、見落としている版違い、次に取り上げてほしい作品はありますか？ボタンからコレクターの会話に参加するか、おすすめを送ってください。</p>
+        <div class="community-pills">
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20%E6%AC%A1%E3%81%AF%E3%81%93%E3%81%AE%E4%BD%9C%E5%93%81%E3%82%92%E5%8F%96%E3%82%8A%E4%B8%8A%E3%81%92%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%EF%BC%9A" target="_blank" rel="noopener noreferrer">作品を提案する</a>
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20%E3%80%8C%E3%83%8D%E3%82%AA%E3%82%B8%E3%82%AA%20AES%E3%81%A8MVS%3A%20%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%80%81%E6%B5%B7%E8%B3%8A%E7%89%88%E3%80%81%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E8%AA%A4%E8%A7%A3%E3%80%8D%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%8F%8D%E3%81%97%E3%81%84%E7%89%88%E9%81%95%E3%81%84%E3%82%92%E5%85%B1%E6%9C%89%E3%81%97%E3%81%BE%E3%81%99%EF%BC%9A" target="_blank" rel="noopener noreferrer">珍しい版違いを共有</a>
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20%E3%80%8C%E3%83%8D%E3%82%AA%E3%82%B8%E3%82%AA%20AES%E3%81%A8MVS%3A%20%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%80%81%E6%B5%B7%E8%B3%8A%E7%89%88%E3%80%81%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E8%AA%A4%E8%A7%A3%E3%80%8D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%AA%9E%E3%82%8A%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A" target="_blank" rel="noopener noreferrer">コレクター談義を始める</a>
+        </div>
+        <p class="community-email">メールでも情報を受け付けています： <a href="mailto:hello@cardtimecapsule.com?subject=%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%BC%E6%83%85%E5%A0%B1%EF%BC%9A%E3%83%8D%E3%82%AA%E3%82%B8%E3%82%AA%20AES%E3%81%A8MVS%3A%20%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%80%81%E6%B5%B7%E8%B3%8A%E7%89%88%E3%80%81%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E8%AA%A4%E8%A7%A3">hello@cardtimecapsule.com</a></p>
+      </aside>
+<section class="brief-box brief-slim" aria-labelledby="guide-brief-form-ja-heading">
+        <span class="brief-kicker">週刊ニュースレター</span>
+        <h2 id="guide-brief-form-ja-heading">週刊 Card Time Capsule ブリーフ</h2>
+        <p class="brief-desc">新しいコレクターガイド、日本版リリース史の発見、注目の公開オークション情報を週1回お届けします。</p>
+        <form id="guide-brief-form-ja" class="brief-form" action="https://subscribe.cardtimecapsule.com/api/subscribe" method="post">
+          <label class="sr-only" for="guide-brief-form-ja-email">Email</label>
+          <input id="guide-brief-form-ja-email" name="email" type="email" required autocomplete="email" placeholder="collector@example.com">
+          <input type="hidden" name="source_page" value="guide-neo-geo-aes-mvs-conversions-bootlegs-guide">
+          <input type="hidden" name="lang" value="ja">
+          <button type="submit">無料で登録</button>
+        </form>
+        <p class="brief-privacy"><a href="/privacy/">プライバシーポリシー</a>（英語）</p>
+<p class="brief-note">週1回の無料アーカイブ便。いつでも解除できます。</p>
+        <p id="guide-brief-form-ja-status" class="brief-status" role="status" aria-live="polite"></p>
+      <script>(function(){var f=document.getElementById("guide-brief-form-ja");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("guide-brief-form-ja-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"すでに Time Capsule ニュースレターにご登録済みです。":"登録が完了しました。次回の Time Capsule ニュースレターをお待ちください。";f.reset();}else{s.textContent="有効なメールアドレスを入力してもう一度お試しください。";}}).catch(function(){if(s)s.textContent="有効なメールアドレスを入力してもう一度お試しください。";});});})();</script>
+      </section>
+<aside class="discuss-box" aria-label="コレクター同士の情報交換">
+        <div>
+          <h2>版違いやコレクターの情報がありますか？</h2>
+          <p>会話に参加するか、DMでご連絡ください。</p>
+        </div>
+        <a class="btn btn-primary" href="https://x.com/cardtimecapsule" rel="noopener noreferrer">Xで話す (@cardtimecapsule)</a>
+      </aside>
+</div>
+</article>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="brand-logo" src="/assets/logo.png" alt="Card Time Capsule logo" width="28" height="28">
+        <span><strong>Card Time Capsule</strong> &middot; 忘れられた名作とコレクター・アーカイブ。</span>
+      </div>
+      <div class="footer-links footer-archive"><a href="/ja/franchises/">すべての作品ハブ</a><a href="/ja/guides/">コレクターガイド</a><a href="/ja/fake-spotting/">偽物の見分け方</a><a href="/ja/calendar/">記念日カレンダー</a><a href="/ja/shop/">アフィリエイトの厳選商品</a><a href="/ja/#about-heading">運営について</a><a href="mailto:hello@cardtimecapsule.com">お問い合わせ: hello@cardtimecapsule.com</a></div>
+      <div class="footer-links footer-legal"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy &amp; Cookies</a><a href="/terms/">Terms</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a> <span class="legal-lang-note">(English)</span></div>
+      <div class="footer-links">
+        <a href="https://x.com/cardtimecapsule" rel="noopener noreferrer">@cardtimecapsule</a>
+        <a href="https://www.youtube.com/@cardtimecapsuletv" rel="noopener noreferrer">@cardtimecapsuletv</a>
+        <a href="/ja/guides/collector-glossary-reference-hub/">用語集</a>
+        <a href="/privacy/">プライバシー</a>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-affiliate-disclosure">eBay Partner Networkや提携オークションハウスへのリンクから、追加料金なしでTime Capsuleに少額の報酬が入る場合があります。</p>
+    </div>
+  </footer>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "45cb6d6cb3ae497ba48a57a6d82d17b4"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
