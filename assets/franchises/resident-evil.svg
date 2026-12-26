@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Resident Evil collector archive banner">
+  <defs>
+    <linearGradient id="bg-resident-evil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="55%" stop-color="#0d0f13"/>
+      <stop offset="100%" stop-color="#141822"/>
+    </linearGradient>
+    <pattern id="grid-resident-evil" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-resident-evil" cx="76%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#c8323c" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#6b7280" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-resident-evil)"/>
+  <rect width="640" height="360" fill="url(#grid-resident-evil)"/>
+  <rect x="0" y="0" width="214" height="4" fill="#c07e26"/>
+  <rect x="214" y="0" width="213" height="4" fill="#0099cb"/>
+  <rect x="427" y="0" width="213" height="4" fill="#d0001b"/>
+  <rect width="640" height="360" fill="url(#glow-resident-evil)"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="36" y="42" width="126" height="26" rx="13" fill="#151820" stroke="#c8323c" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="99" y="59" text-anchor="middle" fill="#c8323c" font-size="11.5" font-weight="700" letter-spacing="1.4">DEBUT 1996</text>
+    <text x="36" y="108" fill="#9aa2b1" font-size="11" font-weight="700" letter-spacing="2.2">TIME CAPSULE · MILESTONE</text>
+    <text x="36" y="166" fill="#ffffff" font-size="36" font-weight="800" letter-spacing="-0.6">Resident Evil</text>
+    <rect x="36" y="186" width="56" height="3" rx="1.5" fill="#c8323c"/>
+    <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">PLAYSTATION · CARDDASS · TELECARDS</text>
+    <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
+  </g>
+  <g transform="translate(490, 186)">
+    <rect x="-86" y="-116" width="172" height="232" rx="14" fill="#0d0f13" fill-opacity="0.88" stroke="#c8323c" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="-76" y="-106" width="152" height="26" rx="6" fill="#151820" stroke="#242833" stroke-width="1"/>
+    <rect x="-66" y="-97" width="76" height="8" rx="3" fill="#c8323c" fill-opacity="0.85"/>
+    <rect x="40" y="-97" width="26" height="8" rx="3" fill="#6b7280" fill-opacity="0.85"/>
+    <rect x="-76" y="-70" width="152" height="176" rx="8" fill="#090b0f" stroke="#242833" stroke-width="1.2"/>
+    <g transform="translate(0,18)"><circle cx="34" cy="-36" r="11" fill="#d9dde6" fill-opacity="0.9"/><polygon points="-46,-8 0,-40 46,-8" fill="#1a1d26" stroke="#c8323c" stroke-width="2.2" stroke-linejoin="round"/><rect x="-38" y="-8" width="76" height="52" fill="#14161c" stroke="#c8323c" stroke-width="2.2"/><rect x="22" y="-36" width="9" height="20" fill="#1a1d26" stroke="#c8323c" stroke-width="1.8"/><rect x="-30" y="-2" width="12" height="14" rx="1" fill="#6b7280" fill-opacity="0.85"/><rect x="14" y="-2" width="12" height="14" rx="1" fill="#6b7280" fill-opacity="0.85"/><rect x="-30" y="18" width="12" height="14" rx="1" fill="#6b7280" fill-opacity="0.6"/><rect x="14" y="18" width="12" height="14" rx="1" fill="#6b7280" fill-opacity="0.35"/><path d="M-8,44 L-8,24 A8,8 0 0 1 8,24 L8,44 Z" fill="#050608" stroke="#c8323c" stroke-width="2"/><rect x="-48" y="44" width="96" height="4" rx="1" fill="#c8323c"/></g>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Gundam collector archive banner">
+  <defs>
+    <linearGradient id="bg-gundam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="55%" stop-color="#0d0f13"/>
+      <stop offset="100%" stop-color="#141822"/>
+    </linearGradient>
+    <pattern id="grid-gundam" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-gundam" cx="76%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#3f7fd6" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#e0b04a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-gundam)"/>
+  <rect width="640" height="360" fill="url(#grid-gundam)"/>
+  <rect x="0" y="0" width="214" height="4" fill="#c07e26"/>
+  <rect x="214" y="0" width="213" height="4" fill="#0099cb"/>
+  <rect x="427" y="0" width="213" height="4" fill="#d0001b"/>
+  <rect width="640" height="360" fill="url(#glow-gundam)"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="36" y="42" width="126" height="26" rx="13" fill="#151820" stroke="#3f7fd6" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="99" y="59" text-anchor="middle" fill="#3f7fd6" font-size="11.5" font-weight="700" letter-spacing="1.4">DEBUT 1979</text>
+    <text x="36" y="108" fill="#9aa2b1" font-size="11" font-weight="700" letter-spacing="2.2">TIME CAPSULE · MILESTONE</text>
+    <text x="36" y="166" fill="#ffffff" font-size="38" font-weight="800" letter-spacing="-0.6">Gundam</text>
+    <rect x="36" y="186" width="56" height="3" rx="1.5" fill="#3f7fd6"/>
+    <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">GUNPLA · SD CARDDASS · TELECARDS</text>
+    <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
+  </g>
+  <g transform="translate(490, 186)">
+    <rect x="-86" y="-116" width="172" height="232" rx="14" fill="#0d0f13" fill-opacity="0.88" stroke="#3f7fd6" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="-76" y="-106" width="152" height="26" rx="6" fill="#151820" stroke="#242833" stroke-width="1"/>
+    <rect x="-66" y="-97" width="76" height="8" rx="3" fill="#3f7fd6" fill-opacity="0.85"/>
+    <rect x="40" y="-97" width="26" height="8" rx="3" fill="#e0b04a" fill-opacity="0.85"/>
+    <rect x="-76" y="-70" width="152" height="176" rx="8" fill="#090b0f" stroke="#242833" stroke-width="1.2"/>
+    <g transform="translate(0,18)"><polygon points="-30,-22 30,-22 32,8 20,34 -20,34 -32,8" fill="#e6e8ec" stroke="#3f7fd6" stroke-width="2.5" stroke-linejoin="round"/><polygon points="-30,-22 -6,-22 0,-52 -4,-24" fill="#e0b04a"/><polygon points="30,-22 6,-22 0,-52 4,-24" fill="#e0b04a"/><rect x="-8" y="-30" width="16" height="12" rx="2" fill="#3f7fd6"/><polygon points="-24,-10 -6,-6 -8,2 -25,-3" fill="#1f8a4c"/><polygon points="24,-10 6,-6 8,2 25,-3" fill="#1f8a4c"/><path d="M-10,16 L10,16 L8,26 L-8,26 Z" fill="#c9ced8"/><path d="M-6,18 L-6,24 M-2,18 L-2,24 M2,18 L2,24 M6,18 L6,24" stroke="#6b7280" stroke-width="1.2"/><polygon points="-32,8 -42,4 -40,22 -30,24" fill="#3f7fd6"/><polygon points="32,8 42,4 40,22 30,24" fill="#3f7fd6"/></g>
+  </g>
+</svg>
