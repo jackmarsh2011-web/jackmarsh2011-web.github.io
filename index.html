@@ -30,7 +30,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=f6dc88c1">
+  <link rel="stylesheet" href="/assets/style.css?v=394b675f">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Card Time Capsule", "url": "https://cardtimecapsule.com/", "inLanguage": "en", "description": "UK collector archive of vintage trading cards, Japanese telephone cards, retro games, VHS and ephemera: first-print timelines and fake-spotting guides."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Card Time Capsule", "url": "https://cardtimecapsule.com/", "email": "hello@cardtimecapsule.com", "sameAs": ["https://x.com/cardtimecapsule", "https://www.youtube.com/@cardtimecapsuletv"], "logo": "https://cardtimecapsule.com/assets/logo.png"}</script>
 </head>
@@ -72,7 +72,64 @@
         </div>
       </div>
       </section>
-    <form class="home-search" action="/franchises/" method="get" role="search"><input type="search" name="q" aria-label="Search franchises" placeholder="Search first cards, telecards, VHS, franchises…"><button class="btn btn-primary" type="submit">Search</button></form>
+    <div class="home-search-wrap"><form class="home-search" action="/franchises/" method="get" role="search"><input type="search" autocomplete="off" name="q" aria-label="Search franchises" placeholder="Search franchises and collector guides (e.g. Charizard, CoroCoro, GunCon, fake)..."><button class="btn btn-primary" type="submit">Search</button></form><div id="home-search-results" class="home-search-results" role="region" aria-live="polite" hidden></div><script>(function(){
+var C={"lang": "en", "fLabel": "Franchise", "gLabel": "Guide", "empty": "No matching franchises or guides found.", "count": "{n} results", "one": "1 result", "clear": "Clear"};
+var form=document.querySelector('.home-search');if(!form)return;
+var inp=form.querySelector('input[type=search]');
+var box=document.getElementById('home-search-results');
+if(!inp||!box)return;
+var base=(form.getAttribute('action')||'').replace(/\/(?:(?:ja|es|fr)\/)?franchises\/?$/,'');
+var data=null,loading=null;
+function norm(s){return (s||'').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'');}
+function load(){
+  if(data)return Promise.resolve(data);
+  if(loading)return loading;
+  loading=fetch(base+'/search-index-'+C.lang+'.json')
+    .then(function(r){return r.json();})
+    .then(function(d){data=d||[];return data;})
+    .catch(function(){data=[];return data;});
+  return loading;
+}
+function render(q){
+  q=(q||'').trim();
+  if(!q){box.hidden=true;box.innerHTML='';return;}
+  load().then(function(items){
+    var terms=norm(q).split(/\s+/).filter(Boolean);
+    if(!terms.length){box.hidden=true;return;}
+    var scored=[];
+    for(var i=0;i<items.length;i++){
+      var it=items[i],nt=norm(it.t),nk=norm(it.k),hay=nt+' '+nk,ok=true,sc=0;
+      for(var j=0;j<terms.length;j++){
+        var tm=terms[j];
+        if(hay.indexOf(tm)===-1){ok=false;break;}
+        if(nt.indexOf(tm)!==-1)sc+=10;else sc+=3;
+      }
+      if(ok){if(it.y==='f')sc+=2;scored.push({s:sc,it:it});}
+    }
+    scored.sort(function(a,b){return b.s-a.s||a.it.t.localeCompare(b.it.t);});
+    var shown=scored.slice(0,12);
+    var cnt=scored.length===1?C.one:C.count.replace('{n}',String(scored.length));
+    var h='<div class="home-search-bar"><span>'+cnt+'</span><button type="button" class="home-search-clear">'+C.clear+'</button></div>';
+    if(!shown.length){
+      h+='<p class="home-search-empty">'+C.empty+'</p>';
+    }else{
+      h+='<ul class="home-search-list">';
+      for(var k=0;k<shown.length;k++){
+        var x=shown[k].it,isF=x.y==='f';
+        var safeT=x.t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+        h+='<li class="home-search-item"><a href="'+base+x.u+'"><span class="home-search-item-title">'+safeT+'</span><span class="home-search-badge '+(isF?'home-search-badge-f':'home-search-badge-g')+'">'+(isF?C.fLabel:C.gLabel)+'</span></a></li>';
+      }
+      h+='</ul>';
+    }
+    box.innerHTML=h;box.hidden=false;
+    var cb=box.querySelector('.home-search-clear');
+    if(cb)cb.addEventListener('click',function(){inp.value='';box.hidden=true;box.innerHTML='';inp.focus();});
+  });
+}
+inp.addEventListener('focus',function(){load();});
+inp.addEventListener('input',function(){render(inp.value);});
+form.addEventListener('submit',function(e){if((inp.value||'').trim()){e.preventDefault();render(inp.value);}});
+})();</script></div>
     <section class="section home-lean-guides" aria-labelledby="home-guides-heading"><div class="section-head"><h2 id="home-guides-heading"><a class="home-section-link" href="/guides/">Featured Guides</a></h2></div><div class="home-featured"><a class="guide-card" href="/guides/" data-search="1996 pokémon first cards: carddass vs base set vs topsun pokemon release dates for the first japanese pokémon cards: bandai carddass part 1 (september 1996), the japanese base set (20 october 1996) and topsun gum cards (1997), why collectors mix them up, dated psa 10 population figures and public auction sales. 1996-pokemon-first-cards-carddass-base-topsun"><span class="guide-card-media"><img src="/assets/photos/cutouts/pokemon-1996-jumbo-carddass-w.webp" alt="1996 Bandai Jumbo Carddass W cards" loading="lazy" decoding="async" width="603" height="860"></span><span class="guide-card-body"><span class="card-tag">pokemon</span><span class="guide-card-title">1996 Pokémon First Cards: Carddass vs Base Set vs Topsun</span><span class="guide-card-desc">Release dates for the first Japanese Pokémon cards: Bandai Carddass Part 1 (September 1996), the Japanese Base Set (20 October 1996) and Topsun gum cards (1997), why collectors mix them up, dated PSA 10 population figures and public auction sales.</span><span class="card-meta"><span>Updated 2026-12-26</span></span></span></a><a class="guide-card" href="/guides/" data-search="pokémon base set: 1st edition vs shadowless vs unlimited pokemon tell the english base set print runs apart with the stamp, the artwork shadow and the copyright line, plus japan&#x27;s no rarity first print. pokemon-base-set-1st-edition-shadowless-unlimited"><span class="guide-card-media"><img src="/assets/pokemon-base-set-1st-edition-shadowless-unlimited/charizard-1st-edition.webp" alt="1st Edition: stamp, no shadow, thin HP" loading="lazy" decoding="async" width="642" height="860"></span><span class="guide-card-body"><span class="card-tag">pokemon</span><span class="guide-card-title">Pokémon Base Set: 1st Edition vs Shadowless vs Unlimited</span><span class="guide-card-desc">Tell the English Base Set print runs apart with the stamp, the artwork shadow and the copyright line, plus Japan&#x27;s No Rarity first print.</span><span class="card-meta"><span>Updated 2026-12-26</span></span></span></a><a class="guide-card" href="/guides/" data-search="first dragon ball cards and the carddass prism fake-spotting guide dragon-ball the earliest dragon ball cards, from the 1986 nagasakiya seals to bandai carddass part 1 in 1988, how to tell an original carddass card from a reprint by its back, and how to spot fake prism cards. first-dragon-ball-cards-carddass-prism-guide"><span class="guide-card-media"><img src="/assets/photos/cutouts/r4-dragon-ball-carddass-part1-no4.webp" alt="Dragon Ball Carddass main series Part 1 (first released November 1988), No.4 Piccolo Daimao prism card" loading="lazy" decoding="async" width="860" height="542"></span><span class="guide-card-body"><span class="card-tag">dragon ball</span><span class="guide-card-title">First Dragon Ball Cards and the Carddass Prism Fake-Spotting Guide</span><span class="guide-card-desc">The earliest Dragon Ball cards, from the 1986 Nagasakiya seals to Bandai Carddass Part 1 in 1988, how to tell an original Carddass card from a reprint by its back, and how to spot fake prism cards.</span><span class="card-meta"><span>Updated 2026-12-26</span></span></span></a></div></section>
     <section class="section home-lean-hubs" aria-labelledby="home-hubs-heading"><div class="section-head"><h2 id="home-hubs-heading"><a class="home-section-link" href="/franchises/">Franchise Hubs</a></h2></div><div class="home-feature-one"><a class="home-feature-hub" href="/franchises/"><img src="/assets/franchises/marvel.svg" alt="Marvel Vintage Cards &amp; Collectibles" loading="lazy" decoding="async" width="640" height="360"></a></div></section>
     <section class="section home-lean-anniv" aria-labelledby="home-anniv-heading"><div class="section-head"><h2 id="home-anniv-heading"><a class="home-section-link" href="/calendar/">Next anniversaries</a></h2></div><ul class="home-anniv"><li>28 December 2026: Sailor Moon Manga Debut</li><li>15 February 2027: Demon Slayer Manga Debut</li><li>19 February 2027: Star Wars (1977) 50th Re-Release</li></ul></section>
@@ -218,5 +275,6 @@
     </div>
   </footer>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "45cb6d6cb3ae497ba48a57a6d82d17b4"}'></script><!-- End Cloudflare Web Analytics -->
+<script>(function(){try{var dl=(document.documentElement.lang||"").toLowerCase();if(!dl.startsWith("en"))return;var p=location.pathname||"";if(/(?:^|\/)(?:ja|es|fr)(?:\/|$)/.test(p))return;var tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";var us={"America/New_York":1,"America/Chicago":1,"America/Denver":1,"America/Los_Angeles":1,"America/Phoenix":1,"America/Anchorage":1,"Pacific/Honolulu":1,"America/Detroit":1,"America/Boise":1,"America/Juneau":1,"America/Sitka":1,"America/Metlakatla":1,"America/Yakutat":1,"America/Nome":1,"America/Adak":1,"US/Eastern":1,"US/Central":1,"US/Mountain":1,"US/Pacific":1,"US/Arizona":1,"US/Alaska":1,"US/Hawaii":1};if(!us[tz]&&!/^America\/(Indiana|Kentucky|North_Dakota)\//.test(tz))return;var as=document.querySelectorAll('a[href*="ebay.co.uk"]');for(var i=0;i<as.length;i++){try{var u=new URL(as[i].href);if(u.hostname==="www.ebay.co.uk"||u.hostname==="ebay.co.uk"){u.hostname="www.ebay.com";as[i].href=u.toString();}}catch(_){}}}catch(_){}})();</script>
 </body>
 </html>

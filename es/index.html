@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=f6dc88c1">
+  <link rel="stylesheet" href="/assets/style.css?v=394b675f">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Card Time Capsule", "url": "https://cardtimecapsule.com/es/", "inLanguage": "es", "description": "Archivo global de coleccionismo vintage: cartas, telecards japonesas, juegos y consolas retro, VHS, vinilos, revistas y pósters de franquicias que van de Pokémon y Dragon Ball a Star Wars, Marvel y Disney."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Card Time Capsule", "url": "https://cardtimecapsule.com/", "email": "hello@cardtimecapsule.com", "sameAs": ["https://x.com/cardtimecapsule", "https://www.youtube.com/@cardtimecapsuletv"], "logo": "https://cardtimecapsule.com/assets/logo.png"}</script>
 </head>
@@ -71,7 +71,64 @@
         </div>
       </div>
       </section>
-    <form class="home-search" action="/es/franchises/" method="get" role="search"><input type="search" name="q" aria-label="Buscar franquicias" placeholder="Busca primeras cartas, telecards, VHS, franquicias…"><button class="btn btn-primary" type="submit">Buscar</button></form>
+    <div class="home-search-wrap"><form class="home-search" action="/es/franchises/" method="get" role="search"><input type="search" autocomplete="off" name="q" aria-label="Buscar franquicias" placeholder="Buscar franquicias y guías (ej. Charizard, CoroCoro, GunCon, falsificaciones)..."><button class="btn btn-primary" type="submit">Buscar</button></form><div id="home-search-results" class="home-search-results" role="region" aria-live="polite" hidden></div><script>(function(){
+var C={"lang": "es", "fLabel": "Franquicia", "gLabel": "Guía", "empty": "No se encontraron franquicias ni guías.", "count": "{n} resultados", "one": "1 resultado", "clear": "Limpiar"};
+var form=document.querySelector('.home-search');if(!form)return;
+var inp=form.querySelector('input[type=search]');
+var box=document.getElementById('home-search-results');
+if(!inp||!box)return;
+var base=(form.getAttribute('action')||'').replace(/\/(?:(?:ja|es|fr)\/)?franchises\/?$/,'');
+var data=null,loading=null;
+function norm(s){return (s||'').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'');}
+function load(){
+  if(data)return Promise.resolve(data);
+  if(loading)return loading;
+  loading=fetch(base+'/search-index-'+C.lang+'.json')
+    .then(function(r){return r.json();})
+    .then(function(d){data=d||[];return data;})
+    .catch(function(){data=[];return data;});
+  return loading;
+}
+function render(q){
+  q=(q||'').trim();
+  if(!q){box.hidden=true;box.innerHTML='';return;}
+  load().then(function(items){
+    var terms=norm(q).split(/\s+/).filter(Boolean);
+    if(!terms.length){box.hidden=true;return;}
+    var scored=[];
+    for(var i=0;i<items.length;i++){
+      var it=items[i],nt=norm(it.t),nk=norm(it.k),hay=nt+' '+nk,ok=true,sc=0;
+      for(var j=0;j<terms.length;j++){
+        var tm=terms[j];
+        if(hay.indexOf(tm)===-1){ok=false;break;}
+        if(nt.indexOf(tm)!==-1)sc+=10;else sc+=3;
+      }
+      if(ok){if(it.y==='f')sc+=2;scored.push({s:sc,it:it});}
+    }
+    scored.sort(function(a,b){return b.s-a.s||a.it.t.localeCompare(b.it.t);});
+    var shown=scored.slice(0,12);
+    var cnt=scored.length===1?C.one:C.count.replace('{n}',String(scored.length));
+    var h='<div class="home-search-bar"><span>'+cnt+'</span><button type="button" class="home-search-clear">'+C.clear+'</button></div>';
+    if(!shown.length){
+      h+='<p class="home-search-empty">'+C.empty+'</p>';
+    }else{
+      h+='<ul class="home-search-list">';
+      for(var k=0;k<shown.length;k++){
+        var x=shown[k].it,isF=x.y==='f';
+        var safeT=x.t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+        h+='<li class="home-search-item"><a href="'+base+x.u+'"><span class="home-search-item-title">'+safeT+'</span><span class="home-search-badge '+(isF?'home-search-badge-f':'home-search-badge-g')+'">'+(isF?C.fLabel:C.gLabel)+'</span></a></li>';
+      }
+      h+='</ul>';
+    }
+    box.innerHTML=h;box.hidden=false;
+    var cb=box.querySelector('.home-search-clear');
+    if(cb)cb.addEventListener('click',function(){inp.value='';box.hidden=true;box.innerHTML='';inp.focus();});
+  });
+}
+inp.addEventListener('focus',function(){load();});
+inp.addEventListener('input',function(){render(inp.value);});
+form.addEventListener('submit',function(e){if((inp.value||'').trim()){e.preventDefault();render(inp.value);}});
+})();</script></div>
     <section class="section home-lean-guides" aria-labelledby="home-guides-heading"><div class="section-head"><h2 id="home-guides-heading"><a class="home-section-link" href="/es/guides/">Guías destacadas</a></h2></div><div class="home-featured"><a class="guide-card" href="/es/guides/" data-search="primeras cartas pokémon de 1996: carddass vs base set vs topsun pokemon fechas exactas de las primeras cartas japonesas de pokémon: bandai carddass parte 1 (septiembre 1996), base set japonés (20 octubre 1996) y topsun (1997), diferencias clave y ventas públicas en subasta. 1996-pokemon-first-cards-carddass-base-topsun"><span class="guide-card-media"><img src="/assets/photos/cutouts/pokemon-1996-jumbo-carddass-w.webp" alt="1996 Bandai Jumbo Carddass W cards" loading="lazy" decoding="async" width="603" height="860"></span><span class="guide-card-body"><span class="card-tag">pokemon</span><span class="guide-card-title">Primeras cartas Pokémon de 1996: Carddass vs Base Set vs Topsun</span><span class="guide-card-desc">Fechas exactas de las primeras cartas japonesas de Pokémon: Bandai Carddass Parte 1 (septiembre 1996), Base Set japonés (20 octubre 1996) y Topsun (1997), diferencias clave y ventas públicas en subasta.</span><span class="card-meta"><span>Actualizado 2026-12-26</span></span></span></a><a class="guide-card" href="/es/guides/" data-search="pokémon set básico: 1st edition, shadowless y unlimited pokemon distingue las tiradas inglesas del set básico por el sello, la sombra de la ilustración y el copyright, además del no rarity japonés. pokemon-base-set-1st-edition-shadowless-unlimited"><span class="guide-card-media"><img src="/assets/pokemon-base-set-1st-edition-shadowless-unlimited/charizard-1st-edition.webp" alt="1st Edition: sello, sin sombra, PS finos" loading="lazy" decoding="async" width="642" height="860"></span><span class="guide-card-body"><span class="card-tag">pokemon</span><span class="guide-card-title">Pokémon Set Básico: 1st Edition, Shadowless y Unlimited</span><span class="guide-card-desc">Distingue las tiradas inglesas del Set Básico por el sello, la sombra de la ilustración y el copyright, además del No Rarity japonés.</span><span class="card-meta"><span>Actualizado 2026-12-26</span></span></span></a><a class="guide-card" href="/es/guides/" data-search="primeras cartas de dragon ball y guía para detectar prismas carddass falsos dragon-ball desde los cromos nagasakiya de 1986 hasta bandai carddass parte 1 en noviembre de 1988: cómo diferenciar una primera edición de una reimpresión por el dorso y cómo detectar prismas falsos. first-dragon-ball-cards-carddass-prism-guide"><span class="guide-card-media"><img src="/assets/photos/cutouts/r4-dragon-ball-carddass-part1-no4.webp" alt="Dragon Ball Carddass main series Part 1 (first released November 1988), No.4 Piccolo Daimao prism card" loading="lazy" decoding="async" width="860" height="542"></span><span class="guide-card-body"><span class="card-tag">dragon ball</span><span class="guide-card-title">Primeras cartas de Dragon Ball y guía para detectar prismas Carddass falsos</span><span class="guide-card-desc">Desde los cromos Nagasakiya de 1986 hasta Bandai Carddass Parte 1 en noviembre de 1988: cómo diferenciar una primera edición de una reimpresión por el dorso y cómo detectar prismas falsos.</span><span class="card-meta"><span>Actualizado 2026-12-26</span></span></span></a></div></section>
     <section class="section home-lean-hubs" aria-labelledby="home-hubs-heading"><div class="section-head"><h2 id="home-hubs-heading"><a class="home-section-link" href="/es/franchises/">Centros de franquicia</a></h2></div><div class="home-feature-one"><a class="home-feature-hub" href="/es/franchises/"><img src="/assets/franchises/marvel.svg" alt="Centro de cartas coleccionables vintage de Marvel" loading="lazy" decoding="async" width="640" height="360"></a></div></section>
     <section class="section home-lean-anniv" aria-labelledby="home-anniv-heading"><div class="section-head"><h2 id="home-anniv-heading"><a class="home-section-link" href="/es/calendar/">Próximos aniversarios</a></h2></div><ul class="home-anniv"><li>28 de diciembre de 2026: Debut del manga Sailor Moon</li><li>15 de febrero de 2027: Debut del manga Demon Slayer</li><li>19 de febrero de 2027: Star Wars (1977) Reestreno 50.º</li></ul></section>
