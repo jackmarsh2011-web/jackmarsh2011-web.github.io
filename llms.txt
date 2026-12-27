@@ -10,8 +10,10 @@
 ## Collector Guides
 
 - [Zelda Collector Guide: Famicom Disk System, Bandai Keshi Cards, Famimaga, Topps Scratch Cards, VHS and DVD](https://cardtimecapsule.com/guides/zelda-first-cards-vhs-dvd-guide/): Collector guide to The Legend of Zelda: the 1986 Famicom Disk System release, Bandai keshi and scratch cards, the February 1986 Famimaga feature, 1989 Topps scratch cards, the cartoon, first VHS and DVD, the Ocarina telecard and soundtrack.
+- [Yu-Gi-Oh! Telephone Cards and V Jump Promos](https://cardtimecapsule.com/guides/yu-gi-oh-telephone-cards-v-jump-promos-guide/): Yu-Gi-Oh! telephone cards, including the 1999 Jump Novel lottery prize printed as an OCG card, and the 1999 V Jump promos: the August 1999 Special Present sets and the V Jump Festa 1999 Secret Rare Blue-Eyes White Dragon.
 - [Yu-Gi-Oh! Collector Guide: Manga, Toei Anime, First Film, VHS and the First Video Games](https://cardtimecapsule.com/guides/yu-gi-oh-anime-games-home-video-guide/): Collector guide to Yu-Gi-Oh! beyond the cards: the 1996 manga, the 1998 Toei anime, the 1999 Toei film and pamphlet, Japanese VHS, the first English home videos, Monster Capsule and the Game Boy Duel Monsters game.
 - [Yu-Gi-Oh! 1st Edition vs Unlimited and Spotting Fakes](https://cardtimecapsule.com/guides/yu-gi-oh-1st-edition-vs-unlimited-fakes/): Read the 1st Edition text, the Eye of Anubis hologram, LOB set codes and the card back to tell Yu-Gi-Oh! printings and fakes apart.
+- [Yu Yu Hakusho Carddass and Telecards Guide: Backs, TELEPHONE CARD 50 Markings and Edition Checks](https://cardtimecapsule.com/guides/yu-yu-hakusho-carddass-telecards-collectibles-guide/): How to identify vintage Yu Yu Hakusho collectibles: Bandai Carddass anime cards and their backs, the TELEPHONE CARD 50 not-for-sale card, Jump 1990 No. 51, later kanzenban and bunkobon editions, Japanese VHS, and Japan-only or Brazilian 1990s game releases.
 - [Xbox Collector Guide: Duke and Controller S, Skeleton, Crystal and Halo Editions, Series X25](https://cardtimecapsule.com/guides/xbox-translucent-consoles-controllers-guide/): Collector guide to Xbox hardware: the 2001 launch, the Duke and Controller S, the Japanese Skeleton launch edition, Crystal and Halo special editions, Official Xbox Magazine, Halo cards, the Series X25 and re-shell checks.
 - [Vintage Star Wars Cards and Collectibles: 1977 Topps, Kenner, VHS and Posters Guide](https://cardtimecapsule.com/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/): Collector guide to vintage Star Wars: the 1977 Topps trading cards in five border colours, the C-3PO #207 error, UK Topps editions, the 1980 and 1983 sets, Decipher's 1995 card game, the Kenner Early Bird package, the first 1982 VHS releases and the Style A poster, with condition and authenticity checks.
 - [Vintage Marvel Trading Cards Collector Guide: 1966 Donruss, 1990 Impel and Marvel Masterpieces](https://cardtimecapsule.com/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/): Collector guide to vintage Marvel trading cards: the 1966 Donruss Marvel Super Heroes set, 1990 to 1994 Marvel Universe, 1992 to 1996 Marvel Masterpieces, 1994 and 1995 Marvel Flair, the 1992 Impel X-Men set and the 1994 Japanese X-Men vending cards, with condition, authenticity and grading checks.
@@ -24,51 +26,74 @@
 - [Star Wars Regional Variants Guide: UK Palitoy, Marvel UK Weekly, Japanese Chirashi, Telecards and Ohrai Posters](https://cardtimecapsule.com/guides/star-wars-regional-variants-uk-japan-guide/): Companion guide to Star Wars regional variants: the UK release, Palitoy 12-back cardbacks and recards, Marvel UK Star Wars Weekly, the FKS sticker album, Japanese chirashi, the CBS Fox telecard, lobby card printings and Noriyoshi Ohrai posters.
 - [Star Trek Leaf 1967 Cards: Original vs Reprint vs Pirated Set](https://cardtimecapsule.com/guides/star-trek-leaf-1967-cards-original-vs-reprint/): The first Star Trek trading cards, Leaf 1967, and how to tell originals from the 1981 reprint and the 1989 pirated European set, plus A&BC 1969 and Topps 1976.
 - [Sonic Collector Guide: Mega Drive Telecards, Panini and Topps Cards, Magazine Covers and First VHS](https://cardtimecapsule.com/guides/sonic-telecards-cards-vhs-collector-guide/): Collector guide to Sonic the Hedgehog: the 1991 game, Sonic Mega Drive telecards, Panini Sega Super Play 1992, Topps 1993, early magazine covers, Archie comics, the first VHS and variant checks.
+- [Slam Dunk Carddass, Telecards and Collectibles Guide: Backs, Markings and Edition Checks](https://cardtimecapsule.com/guides/slam-dunk-carddass-telecards-collectibles-guide/): How to identify vintage Slam Dunk collectibles: Bandai From TV animation SLAM DUNK Carddass cards with 1994/1995 backs, the Weekly Jump telephone card, the QUO 500 card, Jump 1990 No. 42, later kanzenban and shinsoban editions, and the Japan-only 1994 and 1995 home games.
 - [Simpsons Collector Guide: 1990 Topps Cards, TV Guide Cover, JAL Telecards, VHS and Sing the Blues](https://cardtimecapsule.com/guides/simpsons-first-cards-vhs-collectibles-guide/): Collector guide to early Simpsons collectibles: the Tracey Ullman shorts, the 1989 series premiere, 1990 Topps cards, the Diamond sticker album, TV Guide covers, JAL telephone cards, UK and US VHS, the first DVD and the Sing the Blues album.
 - [Sega in Japan Collector Guide: Telecards, Sega Harmony Cards and Limited Consoles](https://cardtimecapsule.com/guides/sega-japan-telecards-limited-consoles-guide/): Collector guide to Sega in Japan: Sonic Mega Drive telecards, the Sakura Wars 3 magazine telecard, Sega Harmony cards, Beep! MegaDrive, and Japan-only consoles such as the Coca-Cola Game Gear, Skeleton Saturn and Hello Kitty Dreamcast.
+- [Saint Seiya Carddass, Telecards and Saint Cloth: Collector Guide](https://cardtimecapsule.com/guides/saint-seiya-carddass-telecards-saint-cloth-guide/): How to collect and check vintage Saint Seiya items: Bandai's first Carddass series of 1988, Amada PP prism cards, the 1987 Weekly Shonen Jump telecard, the 1992 Saint Paradise card back, 1987 Saint Cloth figures and French Chevaliers du Zodiaque packaging.
 - [Sailor Moon Telecards, VHS and Early Toys](https://cardtimecapsule.com/guides/sailor-moon-telecards-vhs-toys-guide/): Sailor Moon movic telephone cards, Toei VHS and LaserDisc, the English dub VHS, the 1992 Moon Stick and the first games, alongside the Sailor Moon cards guide.
 - [Sailor Moon Cards: Carddass, Amada PP and English Sets](https://cardtimecapsule.com/guides/sailor-moon-cards-guide/): Guide to 1990s Sailor Moon cards: Bandai Carddass parts, Amada pull packs, furoku and telecards, English sets and the official reprints to check.
 - [Real vs Fake Cabbage Patch Kids: Signatures, Head Stamps and Tags](https://cardtimecapsule.com/guides/real-vs-fake-cabbage-patch-kids-guide/): How to check a Coleco Cabbage Patch Kid by signature colour, head stamp, body tag and papers, plus Little People origins, Tsukuda Japan and Garbage Pail Kids.
 - [Ranma 1/2 Carddass 1991 and Telephone Cards](https://cardtimecapsule.com/guides/ranma-carddass-1991-telephone-cards-guide/): Ranma 1/2 Carddass Part 1 of 1991, yellow and purple backs, prism checks, the 1989 NTT Manga Phone Card, modern QUO cards and debut firsts.
 - [Power Rangers Cards: Zyuranger 1992 and Collect-A-Card 1994](https://cardtimecapsule.com/guides/power-rangers-zyuranger-1992-collect-a-card-guide/): The first Ranger cards, Japan's 1992 Zyuranger Carddass and Tohato cards, Collect-A-Card 1994 variants, Fleer movie cards, bootleg toys and reissues.
+- [Pokémon Telephone Cards: Unused vs Used, Denominations and Verified Sales](https://cardtimecapsule.com/guides/pokemon-telephone-cards-unused-vs-used-denominations-sales-guide/): How to tell an unused Pokémon telephone card from a used one, what 50 and 105 units mean, and the dated public sales of Pokémon telecards, with each sale labelled as an auction or a fixed-price Buy Now.
 - [Pokémon Telephone Cards: Complete Vintage Collector Guide](https://cardtimecapsule.com/guides/pokemon-telephone-cards/): Collector guide to vintage Japanese Pokémon telephone cards from 1996 to the early 2000s: magazine prize cards, Pokémon Center openings, movie and ANA cards, key eras, how to tell unused from used, fake tells and public sales records.
 - [Pokémon Base Set: 1st Edition vs Shadowless vs Unlimited](https://cardtimecapsule.com/guides/pokemon-base-set-1st-edition-shadowless-unlimited/): Tell the English Base Set print runs apart with the stamp, the artwork shadow and the copyright line, plus Japan's No Rarity first print.
 - [PlayStation Hardware Collector Guide: Launch Model, DualShock, PS one, Magazines and Disc Checks](https://cardtimecapsule.com/guides/playstation-hardware-controllers-collector-guide/): Collector guide to PlayStation hardware: the 1994 Japanese launch model, Ridge Racer, memory cards, DualShock, PS one, Net Yaroze, demo disc magazines, the PSP and how to spot burned or counterfeit discs.
+- [Peach-hime and Mario VHS: First Mario on Video](https://cardtimecapsule.com/guides/peach-hime-mario-vhs-first-mario-video-guide/): The 1986 VAP VHS of Super Mario Bros.: Peach-hime Kyushutsu Dai Sakusen!, the first Mario film on video, with the 20 July 1986 cinema release, the VAP and Dolby markings on the sleeve, and checks for collectors.
 - [PC Engine Collector Guide: Hardware Variants, CD-ROM2, Region Rules and Unlicensed HuCards](https://cardtimecapsule.com/guides/pc-engine-hardware-hucard-collector-guide/): Collector guide to the PC Engine: the 1987 launch, CD-ROM2 first, the CoreGrafx, SuperGrafx, GT and Duo models, Japanese and North American region rules, unlicensed HuCards and shipment figures.
 - [Original Tamagotchi Guide: 1996-1998 Models and Fakes](https://cardtimecapsule.com/guides/original-tamagotchi-guide/): Identify original Tamagotchis: P1 and P2, Japanese, US and European packaging, Angel, Morino and Ocean, plus clone warning signs.
+- [One Piece Telephone Cards and QUO Cards: Jump Festa 2000 and Early Promos](https://cardtimecapsule.com/guides/one-piece-telephone-cards-quo-jump-festa-2000-guide/): One Piece telephone cards from Jump Novel, Jump Super Comics Fair '99 and Jump Festa 2000, the early Weekly Jump trio card, and One Piece QUO cards, with checks that separate telecards from QUO cards.
+- [One Piece Hyper Battle Reprints (RS-/RC-) vs 1999 Originals](https://cardtimecapsule.com/guides/one-piece-hyper-battle-reprints-rs-rc-guide/): How to tell 2001 One Piece Carddass Hyper Battle Treasure Pack reprints from 1999 First Stage originals, using the top-right RC, RS, RH or RFP code, the September 2001 release and the 84-card reprint set.
 - [One Piece Collectibles Guide: 1998 Jump Insert, Ganzack VHS, Jump Festa Telecard, QUO Card and First DVD](https://cardtimecapsule.com/guides/one-piece-telecards-quo-home-video-guide/): Companion guide to One Piece collectibles: the 1998 Jump foldout insert, the Ganzack not-for-sale VHS, Hyper Battle promos, the Jump Festa 2000 telephone card, the Jump 50th QUO card, the first DVD and Strong World Volume 0.
 - [Nintendo Hardware Collector Guide: Hanafuda to Switch, Magazines and Game Boy Cart Checks](https://cardtimecapsule.com/guides/nintendo-hardware-magazines-collector-guide/): Collector guide to Nintendo hardware: 1889 hanafuda, the Ultra Hand, Famicom and NES variants, Game Boy, Satellaview, Nintendo Power, Switch sales records and Game Boy cartridge checks.
 - [Neo Geo AES vs MVS: Conversions, Bootlegs and the Gold System Myth](https://cardtimecapsule.com/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/): Neo Geo AES and MVS differences, conversion and bootleg board checks, the Gold System bundle myth, console power checks, later hardware and Neo Geo Freak.
+- [Nausicaa 1984: Poster, Pamphlet and VHS Firsts](https://cardtimecapsule.com/guides/nausicaa-1984-poster-vhs-firsts-guide/): Nausicaa of the Valley of the Wind from the February 1982 Animage manga launch to the 11 March 1984 cinema release, the pre-Ghibli Toei and Tokuma Shoten cinema pamphlet, and the VHS of 21 March 1984, with poster format checks and later Japanese DVD and Blu-ray dates.
 - [Naruto Collector Guide: First Manga, Jump Festa Promo Cards, 2002 Bandai Card Game and QUO Cards](https://cardtimecapsule.com/guides/naruto-first-cards-manga-guide/): Collector guide to Naruto: the 1997 pilot, Weekly Shonen Jump 1999 No. 43, volume 1, the anime, Japanese VHS and DVD, Jump illustration promo cards, the 2002 Bandai Naruto card game, QUO cards and fake checks.
 - [Metal Gear Collectibles Guide: 1987 Famicom Card, MGS Telecards, Konami Cards and Premium Package](https://cardtimecapsule.com/guides/metal-gear-cards-telecards-collectibles-guide/): Collector guide to Metal Gear collectibles: the 1987 MSX2 and Famicom releases, the Famicom pack-in card, Metal Gear Solid telephone cards, 1998 Konami trading cards, Famitsu, the Premium Package dog tags and the soundtrack CD.
 - [Mega Man Rockman Cards Guide: 1992 Carddass, Rockman X, Telecards and Prism Checks](https://cardtimecapsule.com/guides/mega-man-rockman-carddass-telecards-guide/): Collector guide to Rockman cards: the January 1992 Bandai Carddass series, Part 1 prisms, the Part 2 display card, Rockman X Carddass, Rockman X telecards, Kellogg's Japan cards and prism checks.
+- [Masters of the Universe 1982 Mattel Figures and Cards: Collector Guide](https://cardtimecapsule.com/guides/masters-of-the-universe-1982-mattel-figures-cards-guide/): How to collect and check vintage Masters of the Universe items: 1982 Mattel figures, accessories and country-of-origin stamps, resealed card backs, the Power Sword mini-comic and reprints, Panini and Topps cards, and Savage He-Man provenance.
 - [Marvel Cards Identification Guide: 1966 Donruss, 1990 Impel, 1992 Masterpieces and Reprint Traps](https://cardtimecapsule.com/guides/marvel-cards-identification-reprint-traps-guide/): Photo identification guide to key Marvel cards: 1966 Donruss fronts and Write Your Own balloons, 1990 Impel holograms, 1992 Masterpieces promos, prototypes and Lost Marvel cards, the 2024 92 Platinum lookalike and unauthorised prism stickers.
 - [Mario Collector Guide: Donkey Kong Menko, First Comic, Peach-hime VHS, Topps Scratch Cards and Telecards](https://cardtimecapsule.com/guides/mario-first-cards-menko-vhs-guide/): Collector guide to early Mario collectibles: the Amada Donkey Kong menko dated 1981, the 1982 Donkey Kong Jr. menko, Topps stickers and scratch cards, the first Mario comic, the 1986 Peach-hime film and VHS, Nintendo Power and Nagatanien telecards.
+- [Magic: The Gathering Alpha, Beta, Unlimited and Power Nine Guide](https://cardtimecapsule.com/guides/magic-the-gathering-alpha-beta-unlimited-power-nine-guide/): Collector guide to Magic: The Gathering Limited Edition Alpha, Beta and Unlimited, the Power Nine, Alpha corner checks, Summer Magic, Revised and Chronicles reprints, and counterfeit tests such as the green dot, rosette and blue core checks.
 - [Lord of the Rings Cards: MECCG 1995, Decipher and Topps 2001](https://cardtimecapsule.com/guides/lord-of-the-rings-cards-meccg-decipher-topps-guide/): The first Lord of the Rings card game, ICE's MECCG The Wizards of December 1995, Limited vs Unlimited borders, Decipher and Topps 2001, and proxy checks.
 - [Knight Gundam No.1: 1989 Original vs Gold Reprint](https://cardtimecapsule.com/guides/knight-gundam-no1-original-vs-reprint/): Tell the 1989 SD Gundam Gaiden Knight Gundam prism from the January 2021 gold reprint and other official reissues, front and back.
 - [Kirby First Cards: Nintendo Power 1992 and Carddass 1993](https://cardtimecapsule.com/guides/kirby-first-cards-nintendo-power-carddass-guide/): The earliest known Kirby card, Nintendo Power's Super Power Club No.1 of October 1992, Bandai's 1993 Carddass, the first Kirby VHS and the E3 2002 e-Reader prize card.
+- [Kirby e-Reader Prize Card and the $10,600 Sale](https://cardtimecapsule.com/guides/kirby-ereader-prize-card-e3-2002-guide/): The Kirby e-Reader prize card handed out in blind promo packs at E3 2002, its no-prize, second-prize and first-prize variants, the surviving first-prize card sold on eBay for 10,600 dollars in July 2021, and why a front photo cannot prove the prize tier.
 - [Jurassic Park Cards: Topps 1993 Series 1, Gold and Kenner Inserts](https://cardtimecapsule.com/guides/jurassic-park-topps-1993-cards-guide/): Topps Jurassic Park 1993 Series 1, Series 2 and the separate Gold set, Kenner toy insert cards, Merlin stickers, The Lost World 1997, phone cards and fake checks.
 - [Japanese Telecards Guide: How to Tell If a Telecard Is Unused, and How to Spot Fakes](https://cardtimecapsule.com/guides/japanese-telecards-unused-fake-guide/): How to tell if a Japanese telephone card (telecard) is unused, what 50 and 105 units mean, how to read the back code, and the tells that separate genuine NTT cards from altered, reprinted or fake ones.
+- [Japanese Pokémon Promo Cards: CoroCoro, ANA and Pokémon Center Exclusives](https://cardtimecapsule.com/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/): How to identify early Japanese Pokémon promo cards: the October 1996 CoroCoro Pikachu and Jigglypuff, later CoroCoro prints, the 1998 and 1999 ANA cards, and Pokémon Center items that are telephone cards rather than TCG promos.
+- [Japanese OCG Rarities and Eye of Anubis Fakes](https://cardtimecapsule.com/guides/japanese-yu-gi-oh-ocg-rarities-eye-of-anubis-guide/): Japanese Yu-Gi-Oh! OCG rarity timeline from Vol.1 Ultra Rares in February 1999 to Secret Rares in Vol.3 and Parallel cards in Vol.5, plus when the Eye of Anubis hologram arrived and how to check fakes.
 - [Japanese Collector Card Eras: Menko to Carddass](https://cardtimecapsule.com/guides/japanese-card-eras-menko-to-carddass/): A dated tour of Japanese cards: menko, dagashiya bromides, Calbee snack cards, telephone cards, Bandai Carddass, Amada PP and prepaid cards.
 - [How to Spot Reproduction NES and Famicom Games](https://cardtimecapsule.com/guides/reproduction-nes-famicom-games-guide/): Check labels, product codes, screws, shells and circuit boards to separate genuine NES and Famicom cartridges from repros and bootlegs.
 - [How to Spot a Fake Base Set Charizard](https://cardtimecapsule.com/guides/how-to-spot-fake-base-set-charizard/): Seven checks for a 1999 Base Set Charizard 4/102: holo window, text, card back, size, print dots, edge line and added 1st Edition stamps.
+- [Hello Kitty First Purse, Telecards and Famicom: Collector Guide](https://cardtimecapsule.com/guides/hello-kitty-first-purse-telecards-famicom-guide/): How to collect and check vintage Hello Kitty and Sanrio items: the 1975 puchi purse, Ichigo Shimbun No. 103, Japanese Hello Kitty telephone cards, Sanrio Carnival and Hello Kitty World on Famicom, Sanrio Video VHS, the Sanrio Record EP, and bow, face and copyright checks for fakes.
 - [Harry Potter Trading Card Game (2001-2002) Guide](https://cardtimecapsule.com/guides/harry-potter-trading-card-game-guide/): The five Wizards of the Coast sets from Base Set to Chamber of Secrets, rarity symbols, holo portraits, promos, Japanese releases and listing traps.
+- [Harry Potter Artbox Autographs and Landmark Sales](https://cardtimecapsule.com/guides/harry-potter-artbox-autographs-landmark-sales-guide/): Harry Potter Artbox autograph cards from the 2004 Prisoner of Azkaban set and its Update, the printed authenticity statement, and the $100,040 Goldin auction sale of the triple-autograph card on 9 September 2026.
 - [Ghostbusters Cards and Stickers: Diamond 1986 to Topps 1989](https://cardtimecapsule.com/guides/ghostbusters-cards-stickers-telecard-guide/): Ghostbusters stickers from 1986, the first mainstream cards in 1989 Topps Ghostbusters II, the prop TIME cover, the Japanese telecard and Kenner Classics reissues.
+- [Garbage Pail Kids Original Series 1 (1985): Collector Guide](https://cardtimecapsule.com/guides/garbage-pail-kids-original-series-1-1985-guide/): How to collect and check 1985 Garbage Pail Kids Original Series 1 stickers: Adam Bomb 8a, Nasty Nick 1a, the 25 cent wax pack, glossy and matte printings, checklist backs, licensed Flashback and Chrome reprints, and regional editions such as The Garbage Gang, Bukimi Kun and Les Crados.
 - [First Vintage One Piece Cards: 1999 Bandai Carddass Hyper Battle Guide](https://cardtimecapsule.com/guides/first-vintage-one-piece-cards-1999-hyper-battle/): Guide to the first vintage One Piece cards: the 1998 Weekly Jump character card insert, Bandai's Carddass Hyper Battle First Stage of November 1999, the Oda name copyright error, early promos such as C-J1, and condition and grading notes.
+- [First One Piece VHS and DVD: Ganzack to piece.1](https://cardtimecapsule.com/guides/one-piece-first-vhs-dvd-ganzack-piece-1-guide/): The first One Piece home video, the not-for-sale Ganzack VHS given through Weekly Shonen Jump in 1999, and the first One Piece VHS piece.1 and DVD piece.01, both released on 21 February 2001, with checks for collectors.
 - [First Harry Potter Cards Guide: Mattel Games, UNO, Panini Stickers, Chocolate Frogs and Artbox](https://cardtimecapsule.com/guides/first-harry-potter-cards-mattel-panini-guide/): Guide to the earliest Harry Potter cards outside the Wizards of the Coast game: the 1999 Topps prototypes, Grolier 2000, Mattel Mystery at Hogwarts and UNO, Panini stickers, Chocolate Frog cards, movie cards, Artbox autographs and Japanese prepaid cards.
 - [First Ever Dragon Ball Z VHS: Japanese and Western Release Guide](https://cardtimecapsule.com/guides/first-ever-dragon-ball-z-vhs/): What was the first Dragon Ball Z VHS? The first Japanese release was Toei Video's VHS of the first DBZ movie on 9 February 1990, and the first US release was Dragon Ball Z: Arrival on 19 August 1997. Timeline, retail vs rental marks, seal and first-print checks.
 - [First Dragon Ball Cards and the Carddass Prism Fake-Spotting Guide](https://cardtimecapsule.com/guides/first-dragon-ball-cards-carddass-prism-guide/): The earliest Dragon Ball cards, from the 1986 Nagasakiya seals to Bandai Carddass Part 1 in 1988, how to tell an original Carddass card from a reprint by its back, and how to spot fake prism cards.
 - [Final Fantasy Cards and Telecards Guide: Amano Telecards, FFV Card Collection, Carddass and Coca-Cola Cards](https://cardtimecapsule.com/guides/final-fantasy-cards-telecards-guide/): Collector guide to early Final Fantasy cards: Yoshitaka Amano telephone cards, the 1992 Final Fantasy V Card Collection, FFVI Carddass, FFVII Carddass Masters and the 2000 Coca-Cola Art Museum clear cards, with back-first checks.
 - [Evangelion Carddass Masters: 1996 Original vs 2021 Reprint](https://cardtimecapsule.com/guides/evangelion-carddass-masters-1996-vs-2021-reprint/): How to tell 1996 Evangelion Carddass Masters cards from the 2021 reproduction set, plus the vending Carddass line, telephone cards and fake checks.
 - [Early Gundam Cards: 1979 Menko and Yamakatsu to SD Carddass 1988](https://cardtimecapsule.com/guides/early-gundam-cards-menko-yamakatsu-sd-carddass-guide/): Gundam cards before and at the start of SD Carddass: 1979-era menko and Yamakatsu cards, the first 300 yen Gunpla, 1981 film items, telecards and reprint traps.
+- [Dragon Ball Telephone and Prepaid Cards: NTT, Jump and Promo Issues](https://cardtimecapsule.com/guides/dragon-ball-telephone-prepaid-cards-ntt-jump-guide/): Dragon Ball telephone cards from the 1985 Weekly Jump prize offer to the Pirates Club, Weekly Jump anniversary and Akira Toriyama Exhibition cards, plus how to tell telecards from QUO and Tosho prepaid cards.
+- [Dragon Ball Jumbo Carddass and Memorial Sets: Reprint Traps](https://cardtimecapsule.com/guides/dragon-ball-jumbo-carddass-memorial-sets-reprint-traps-guide/): Dragon Ball Jumbo Carddass lines from 1991 to 1996, the two different No.500 Memorial items, the LIMITED5000 prism mark on the 1992 Jumbo memorial set, and back-first checks that separate original-era cards from reprints.
 - [Dragon Ball Carddass Prism Types, Jumbo Cards and Telephone Cards Guide](https://cardtimecapsule.com/guides/dragon-ball-prism-types-telecards-guide/): Companion guide to Dragon Ball Carddass: standard, double, reverse, hidden, gold and metal prisms, Jumbo and Super Jumbo cards, the No.500 Memorial cards, Dragon Ball telephone cards and a short reprint checklist.
 - [Digimon Cards: Hyper Colosseum Bo-1 and Early Carddass](https://cardtimecapsule.com/guides/digimon-cards-hyper-colosseum-bo1-carddass-guide/): Digimon Bo-1 MetalGreymon from June 1999, earlier Carddass vending cards, promos, the 1999 telecard, Butter-Fly, and fake and reprint checks.
 - [Detective Conan Carddass 1996: Part 1, Part 2 Prisms and Backs](https://cardtimecapsule.com/guides/detective-conan-carddass-1996-guide/): Detective Conan Carddass 1996 Part 1 and Part 2 prism cards, how to read the back, movic film telephone cards, and reprint traps for Volume 1 and pamphlets.
 - [Demon Slayer Cards: 2018 Jump Exhibition, Wafer, QUO and Union Arena](https://cardtimecapsule.com/guides/demon-slayer-first-cards-quo-union-arena-guide/): The earliest documented Demon Slayer card, the 2018 Jump Exhibition 3-42, plus wafer and stained glass cards, QUO cards instead of telecards, and Union Arena.
+- [Cowboy Bebop Carddass Masters, Telecards and Vinyl Guide](https://cardtimecapsule.com/guides/cowboy-bebop-carddass-telecards-vinyl-guide/): Collector guide to 1999 Bandai Cowboy Bebop Carddass Masters cards, Japanese telecards illustrated by Toshihiro Kawamoto, the 1998 Victor soundtrack CD and Milan vinyl editions, with bootleg CD checks and edition labels.
+- [Collect-A-Card 1994 Power Rangers Variants: Hobby, Retail and Walmart](https://cardtimecapsule.com/guides/power-rangers-collect-a-card-1994-hobby-retail-walmart-variants-guide/): How to tell the hobby, retail and Walmart versions of Collect-A-Card's 1994 Mighty Morphin Power Rangers cards apart by border colour and inserts, across Series 1 and Series 2, and why these parallel editions are variants rather than fakes.
+- [Coca-Cola Art Museum 2000: The 1997 Myth](https://cardtimecapsule.com/guides/final-fantasy-coca-cola-art-museum-2000-guide/): The 18 clear Coca-Cola Final Fantasy Art Museum cards attached to 1.5-litre Coca-Cola bottles in Japan in 2000, why listings that date them to 1997 are wrong, and checks for the Coca-Cola logo, Square copyright and clear stock.
+- [Chrono Trigger 1995 Prism Cards, Telecards and Cartridges: Collector Guide](https://cardtimecapsule.com/guides/chrono-trigger-1995-v-jump-prism-cards-telecards-guide/): How to collect and check Chrono Trigger items: the 1995 Super Famicom pre-order prism cards, Japanese telecards, reproduction SNES cartridges, the PAL region trap, the Japan-only PlayStation port and the V Jump Festival 1994 preview tape.
 - [Biohazard Telephone Cards: Famitsu Gold and Platinum 1998](https://cardtimecapsule.com/guides/biohazard-telephone-cards-famitsu-gold-platinum-guide/): The 1998 Biohazard 2 Famitsu gold and platinum telephone cards, the 1998 chromium cards, the SonMay soundtrack bootleg and wrong-era checks.
 - [Batman Collectibles Guide: Detective Comics 27, 1966 Topps Cards, Menko and 1989 Film Items](https://cardtimecapsule.com/guides/batman-1966-1989-collectibles-guide/): Collector guide to Batman: Detective Comics 27 and its reprints, the five 1966 Topps sets, US, Canadian and UK Black Bat printings, Japanese menko, the 1966 LIFE cover, and 1989 film telecards, Calbee cards, VHS and the Prince soundtrack.
 - [Back to the Future Cards: Kellogg's 1985 and Topps Part II 1989](https://cardtimecapsule.com/guides/back-to-the-future-cards-kelloggs-topps-guide/): The earliest documented Back to the Future cards, Kellogg's Canada 1985, Panini stickers, Topps Part II 1989, CIC-Victor telecards and custom card checks.
 - [Atari Collector Guide: 2600 Console Variants, Cartridge Labels and Reissues](https://cardtimecapsule.com/guides/atari-2600-consoles-cartridges-collector-guide/): Collector guide to Atari: the 1977 VCS and its six-switch, four-switch and Jr. variants, Sears Tele-Games exclusives, cartridge label eras, the 7800, Lynx, Jaguar and modern reissues.
+- [Akira Cards, Telecards and VHS: Collector Guide](https://cardtimecapsule.com/guides/akira-first-cards-telecards-vhs-guide/): How to collect and check vintage Akira items: the 1987 Kaneda bike telephone card, the separate 1988 fan club hologram telecard, Epoch's 2002 Collection Cards Film Edition, the US Streamline and Orion VHS, the Criterion LaserDisc, and production cel checks.
 - [1996 Pokémon First Cards: Carddass vs Base Set vs Topsun](https://cardtimecapsule.com/guides/1996-pokemon-first-cards-carddass-base-topsun/): Release dates for the first Japanese Pokémon cards: Bandai Carddass Part 1 (September 1996), the Japanese Base Set (20 October 1996) and Topsun gum cards (1997), why collectors mix them up, dated PSA 10 population figures and public auction sales.
 - [Shop the Archive: Vintage Cards, Telecards, VHS, Vinyl and Consoles](https://cardtimecapsule.com/shop/): Shop the Archive at Time Capsule: cards, telephone cards, VHS, magazines, soundtrack vinyl, books, figures and consoles featured on our franchise hubs and guides.
 - [Vintage Retro Game and VHS Collector Quick Reference: Sealed and First-Print Checks](https://cardtimecapsule.com/guides/vintage-retro-game-vhs-collector-guide/): A quick reference for sealed retro games and VHS tapes: factory seal types, reseal tells, first-print markers, Japanese retail vs rental marks, key eras, and public auction benchmarks from 2022 to 2026.
@@ -77,8 +102,10 @@
 ## Localized Collector Guides (JA / ES / FR)
 
 - [JA] [ゼルダコレクターガイド：ファミコンディスクシステム、バンダイのケシゴム、ファミマガ、トップス社製スクラッチカード、VHSとDVD](https://cardtimecapsule.com/ja/guides/zelda-first-cards-vhs-dvd-guide/)
+- [JA] [遊戯王のテレホンカードとVジャンプのプロモ](https://cardtimecapsule.com/ja/guides/yu-gi-oh-telephone-cards-v-jump-promos-guide/)
 - [JA] [遊戯王コレクターズガイド：漫画、東映アニメ、最初の映画、VHS、最初のゲーム](https://cardtimecapsule.com/ja/guides/yu-gi-oh-anime-games-home-video-guide/)
 - [JA] [遊戯王 1st EditionとUnlimitedの違いと偽物の見分け方](https://cardtimecapsule.com/ja/guides/yu-gi-oh-1st-edition-vs-unlimited-fakes/)
+- [JA] [幽☆遊☆白書のカードダス・テレカガイド：裏面、TELEPHONE CARD 50の表記、版のチェック](https://cardtimecapsule.com/ja/guides/yu-yu-hakusho-carddass-telecards-collectibles-guide/)
 - [JA] [Xboxコレクターズガイド：DukeとController S、スケルトン、クリスタル、Haloエディション、Series X25](https://cardtimecapsule.com/ja/guides/xbox-translucent-consoles-controllers-guide/)
 - [JA] [ヴィンテージ・スター・ウォーズのカードとコレクタブル: 1977年Topps、ケナー、VHS、ポスターガイド](https://cardtimecapsule.com/ja/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/)
 - [JA] [ヴィンテージ・マーベル・トレーディングカード コレクターガイド: 1966年ドンラス、1990年インペル、マーベル・マスターピース](https://cardtimecapsule.com/ja/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/)
@@ -91,58 +118,83 @@
 - [JA] [スター・ウォーズ地域版ガイド：英国Palitoy、マーベルUKの週刊誌、日本のチラシ、テレカ、生頼範義のポスター](https://cardtimecapsule.com/ja/guides/star-wars-regional-variants-uk-japan-guide/)
 - [JA] [スタートレック Leaf 1967年カード: 当時物、復刻、海賊版の見分け方](https://cardtimecapsule.com/ja/guides/star-trek-leaf-1967-cards-original-vs-reprint/)
 - [JA] [ソニック コレクターズガイド：メガドライブのテレカ、パニーニとToppsのカード、雑誌の表紙、最初のVHS](https://cardtimecapsule.com/ja/guides/sonic-telecards-cards-vhs-collector-guide/)
+- [JA] [スラムダンクのカードダス・テレカ・コレクションガイド：裏面、表記、版のチェック](https://cardtimecapsule.com/ja/guides/slam-dunk-carddass-telecards-collectibles-guide/)
 - [JA] [シンプソンズ・コレクターズガイド：1990年Toppsカード、TV Guide表紙、JALテレカ、VHS、Sing the Blues](https://cardtimecapsule.com/ja/guides/simpsons-first-cards-vhs-collectibles-guide/)
 - [JA] [日本のセガ コレクターズガイド：テレカ、セガハーモニーカード、限定本体](https://cardtimecapsule.com/ja/guides/sega-japan-telecards-limited-consoles-guide/)
+- [JA] [聖闘士星矢のカードダス、テレカ、聖衣：コレクターガイド](https://cardtimecapsule.com/ja/guides/saint-seiya-carddass-telecards-saint-cloth-guide/)
 - [JA] [セーラームーンのテレカ、VHS、初期玩具](https://cardtimecapsule.com/ja/guides/sailor-moon-telecards-vhs-toys-guide/)
 - [JA] [セーラームーンのカード: カードダス、アマダPP、英語版](https://cardtimecapsule.com/ja/guides/sailor-moon-cards-guide/)
 - [JA] [キャベツ人形の本物と偽物: サイン、頭部刻印、タグ](https://cardtimecapsule.com/ja/guides/real-vs-fake-cabbage-patch-kids-guide/)
 - [JA] [らんま1/2 カードダス 1991年とテレホンカード](https://cardtimecapsule.com/ja/guides/ranma-carddass-1991-telephone-cards-guide/)
 - [JA] [パワーレンジャーのカード: 1992年ジュウレンジャーと1994年Collect-A-Card](https://cardtimecapsule.com/ja/guides/power-rangers-zyuranger-1992-collect-a-card-guide/)
+- [JA] [ポケモン テレホンカード：未使用と使用済み、度数、確認済みの落札・販売記録](https://cardtimecapsule.com/ja/guides/pokemon-telephone-cards-unused-vs-used-denominations-sales-guide/)
 - [JA] [ポケモンのテレホンカード：ヴィンテージ コレクター完全ガイド](https://cardtimecapsule.com/ja/guides/pokemon-telephone-cards/)
 - [JA] [ポケモンBase Set: 1st Edition・Shadowless・Unlimitedの違い](https://cardtimecapsule.com/ja/guides/pokemon-base-set-1st-edition-shadowless-unlimited/)
 - [JA] [プレイステーション ハードのコレクターズガイド：初期型、デュアルショック、PS one、雑誌、ディスクのチェック](https://cardtimecapsule.com/ja/guides/playstation-hardware-controllers-collector-guide/)
+- [JA] [ピーチ姫とマリオのVHS：ビデオになった最初のマリオ](https://cardtimecapsule.com/ja/guides/peach-hime-mario-vhs-first-mario-video-guide/)
 - [JA] [PCエンジン コレクターズガイド：ハードの種類、CD-ROM2、リージョンの決まり、非公認HuCARD](https://cardtimecapsule.com/ja/guides/pc-engine-hardware-hucard-collector-guide/)
 - [JA] [初代たまごっちガイド: 1996-1998年の機種と偽物](https://cardtimecapsule.com/ja/guides/original-tamagotchi-guide/)
+- [JA] [ワンピースのテレホンカードとQUOカード：ジャンプフェスタ2000と初期プロモ](https://cardtimecapsule.com/ja/guides/one-piece-telephone-cards-quo-jump-festa-2000-guide/)
+- [JA] [ワンピース ハイパーバトルの再版（RS-/RC-）と1999年のオリジナル](https://cardtimecapsule.com/ja/guides/one-piece-hyper-battle-reprints-rs-rc-guide/)
 - [JA] [ワンピース コレクティブルガイド：1998年ジャンプ付録、ガンザックVHS、ジャンプフェスタのテレカ、QUOカード、最初のDVD](https://cardtimecapsule.com/ja/guides/one-piece-telecards-quo-home-video-guide/)
 - [JA] [任天堂ハードのコレクターズガイド：花札からSwitchまで、雑誌、ゲームボーイカートリッジのチェック](https://cardtimecapsule.com/ja/guides/nintendo-hardware-magazines-collector-guide/)
 - [JA] [ネオジオ AESとMVS: コンバージョン、海賊版、ゴールドシステムの誤解](https://cardtimecapsule.com/ja/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/)
+- [JA] [ナウシカ1984年：ポスター、劇場パンフレット、VHSの最初の記録](https://cardtimecapsule.com/ja/guides/nausicaa-1984-poster-vhs-firsts-guide/)
 - [JA] [NARUTOコレクターズガイド：最初の漫画、ジャンプフェスタのプロモカード、2002年バンダイカードゲーム、QUOカード](https://cardtimecapsule.com/ja/guides/naruto-first-cards-manga-guide/)
 - [JA] [メタルギア コレクティブルガイド: 1987年ファミコンカード、MGSテレカ、コナミカード、プレミアムパッケージ](https://cardtimecapsule.com/ja/guides/metal-gear-cards-telecards-collectibles-guide/)
 - [JA] [ロックマンカードガイド：1992年カードダス、ロックマンX、テレカ、プリズムチェック](https://cardtimecapsule.com/ja/guides/mega-man-rockman-carddass-telecards-guide/)
+- [JA] [マスターズ・オブ・ザ・ユニバース 1982年マテルのフィギュアとカード：コレクターガイド](https://cardtimecapsule.com/ja/guides/masters-of-the-universe-1982-mattel-figures-cards-guide/)
 - [JA] [マーベルカード識別ガイド: 1966年Donruss、1990年Impel、1992年Masterpiecesとリプリントの落とし穴](https://cardtimecapsule.com/ja/guides/marvel-cards-identification-reprint-traps-guide/)
 - [JA] [マリオ コレクターガイド: ドンキーコングめんこ, 初のコミック, ピーチ姫VHS, Toppsスクラッチカード, テレカ](https://cardtimecapsule.com/ja/guides/mario-first-cards-menko-vhs-guide/)
+- [JA] [マジック：ザ・ギャザリング アルファ・ベータ・アンリミテッド・パワー9ガイド](https://cardtimecapsule.com/ja/guides/magic-the-gathering-alpha-beta-unlimited-power-nine-guide/)
 - [JA] [ロード・オブ・ザ・リングのカード: MECCG 1995、Decipher、Topps 2001](https://cardtimecapsule.com/ja/guides/lord-of-the-rings-cards-meccg-decipher-topps-guide/)
 - [JA] [騎士ガンダムNo.1: 1989年版と金の復刻版の違い](https://cardtimecapsule.com/ja/guides/knight-gundam-no1-original-vs-reprint/)
 - [JA] [カービィ最初のカード: 1992年Nintendo Powerと1993年カードダス](https://cardtimecapsule.com/ja/guides/kirby-first-cards-nintendo-power-carddass-guide/)
+- [JA] [カービィのカードeリーダー賞品カードと10,600ドルの落札](https://cardtimecapsule.com/ja/guides/kirby-ereader-prize-card-e3-2002-guide/)
 - [JA] [ジュラシック・パークのカード: Topps 1993年シリーズ1、ゴールド、ケナーの封入カード](https://cardtimecapsule.com/ja/guides/jurassic-park-topps-1993-cards-guide/)
 - [JA] [日本のテレホンカード未使用判別・偽物見分け方ガイド](https://cardtimecapsule.com/ja/guides/japanese-telecards-unused-fake-guide/)
+- [JA] [日本語版ポケモンのプロモカード: コロコロ、ANA、ポケモンセンター限定](https://cardtimecapsule.com/ja/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/)
+- [JA] [日本語版OCGのレアリティとアヌビスの目の偽物](https://cardtimecapsule.com/ja/guides/japanese-yu-gi-oh-ocg-rarities-eye-of-anubis-guide/)
 - [JA] [日本のコレクションカード史: めんこからカードダスまで](https://cardtimecapsule.com/ja/guides/japanese-card-eras-menko-to-carddass/)
 - [JA] [NES・ファミコンの複製カセットの見分け方](https://cardtimecapsule.com/ja/guides/reproduction-nes-famicom-games-guide/)
 - [JA] [旧裏リザードン(英語版Base Set)の偽物の見分け方](https://cardtimecapsule.com/ja/guides/how-to-spot-fake-base-set-charizard/)
+- [JA] [ハローキティの最初のプチパース、テレカ、ファミコン：コレクターガイド](https://cardtimecapsule.com/ja/guides/hello-kitty-first-purse-telecards-famicom-guide/)
 - [JA] [ハリー・ポッター トレーディングカードゲーム(2001-2002年)](https://cardtimecapsule.com/ja/guides/harry-potter-trading-card-game-guide/)
+- [JA] [ハリー・ポッターのArtbox直筆サインカードと注目の販売記録](https://cardtimecapsule.com/ja/guides/harry-potter-artbox-autographs-landmark-sales-guide/)
 - [JA] [ゴーストバスターズのカードとシール: 1986年Diamondから1989年Toppsまで](https://cardtimecapsule.com/ja/guides/ghostbusters-cards-stickers-telecard-guide/)
+- [JA] [ガーベッジペイルキッズ オリジナルシリーズ1（1985年）：コレクターガイド](https://cardtimecapsule.com/ja/guides/garbage-pail-kids-original-series-1-1985-guide/)
 - [JA] [最初のヴィンテージ ワンピースカード：1999年バンダイ カードダス ハイパーバトル ガイド](https://cardtimecapsule.com/ja/guides/first-vintage-one-piece-cards-1999-hyper-battle/)
+- [JA] [最初のワンピースVHSとDVD：倒せ! 海賊ギャンザックからpiece.1まで](https://cardtimecapsule.com/ja/guides/one-piece-first-vhs-dvd-ganzack-piece-1-guide/)
 - [JA] [最初期のハリー・ポッターカードガイド：Mattelゲーム、UNO、Paniniステッカー、蛙チョコ、Artbox](https://cardtimecapsule.com/ja/guides/first-harry-potter-cards-mattel-panini-guide/)
 - [JA] [史上初のドラゴンボールZ VHS：日本と海外の発売ガイド](https://cardtimecapsule.com/ja/guides/first-ever-dragon-ball-z-vhs/)
 - [JA] [ドラゴンボール最初期カード & カードダス・プリズム真贋ガイド](https://cardtimecapsule.com/ja/guides/first-dragon-ball-cards-carddass-prism-guide/)
 - [JA] [ファイナルファンタジー カード・テレカガイド：天野喜孝テレカ、FFVカードコレクション、カードダス、コカ・コーラカード](https://cardtimecapsule.com/ja/guides/final-fantasy-cards-telecards-guide/)
 - [JA] [エヴァンゲリオン カードダスマスターズ: 1996年当時物と2021年復刻の違い](https://cardtimecapsule.com/ja/guides/evangelion-carddass-masters-1996-vs-2021-reprint/)
 - [JA] [初期ガンダムカード: 1979年のめんこ・やま勝から1988年SDガンダムカードダスまで](https://cardtimecapsule.com/ja/guides/early-gundam-cards-menko-yamakatsu-sd-carddass-guide/)
+- [JA] [ドラゴンボールのテレホンカードとプリペイドカード：NTT、ジャンプ、プロモ](https://cardtimecapsule.com/ja/guides/dragon-ball-telephone-prepaid-cards-ntt-jump-guide/)
+- [JA] [ドラゴンボール ジャンボカードダスとメモリアルセット：復刻の罠](https://cardtimecapsule.com/ja/guides/dragon-ball-jumbo-carddass-memorial-sets-reprint-traps-guide/)
 - [JA] [ドラゴンボール カードダスのプリズム種類、ジャンボカード、テレホンカードのガイド](https://cardtimecapsule.com/ja/guides/dragon-ball-prism-types-telecards-guide/)
 - [JA] [デジモンのカード: ハイパーコロシアム Bo-1と初期カードダス](https://cardtimecapsule.com/ja/guides/digimon-cards-hyper-colosseum-bo1-carddass-guide/)
 - [JA] [名探偵コナン カードダス 1996年: 第1弾、第2弾プリズムと裏面](https://cardtimecapsule.com/ja/guides/detective-conan-carddass-1996-guide/)
 - [JA] [鬼滅の刃のカード: 2018年ジャンプ展、ウエハース、QUOカード、ユニオンアリーナ](https://cardtimecapsule.com/ja/guides/demon-slayer-first-cards-quo-union-arena-guide/)
+- [JA] [カウボーイビバップ カードダスマスターズ・テレカ・レコードガイド](https://cardtimecapsule.com/ja/guides/cowboy-bebop-carddass-telecards-vinyl-guide/)
+- [JA] [Collect-A-Card 1994 パワーレンジャーのバリエーション：ホビー、リテール、ウォルマート](https://cardtimecapsule.com/ja/guides/power-rangers-collect-a-card-1994-hobby-retail-walmart-variants-guide/)
+- [JA] [コカ・コーラ アートミュージアム2000年：1997年説の誤解](https://cardtimecapsule.com/ja/guides/final-fantasy-coca-cola-art-museum-2000-guide/)
+- [JA] [クロノ・トリガー 1995年プリズムカード、テレカ、カートリッジ：コレクターガイド](https://cardtimecapsule.com/ja/guides/chrono-trigger-1995-v-jump-prism-cards-telecards-guide/)
 - [JA] [バイオハザードのテレホンカード: 1998年ファミ通ゴールドとプラチナ](https://cardtimecapsule.com/ja/guides/biohazard-telephone-cards-famitsu-gold-platinum-guide/)
 - [JA] [バットマン・コレクターズガイド：Detective Comics 27、1966年Toppsカード、面子、1989年映画グッズ](https://cardtimecapsule.com/ja/guides/batman-1966-1989-collectibles-guide/)
 - [JA] [バック・トゥ・ザ・フューチャーのカード: 1985年ケロッグと1989年Topps パート2](https://cardtimecapsule.com/ja/guides/back-to-the-future-cards-kelloggs-topps-guide/)
 - [JA] [Atariコレクターガイド: 2600本体バリエーション、カートリッジラベル、復刻版](https://cardtimecapsule.com/ja/guides/atari-2600-consoles-cartridges-collector-guide/)
+- [JA] [アキラのカード、テレカ、VHS：コレクターガイド](https://cardtimecapsule.com/ja/guides/akira-first-cards-telecards-vhs-guide/)
 - [JA] [1996年ポケモン最初期カード完全ガイド: カードダス vs 旧裏第1弾 vs トップサン](https://cardtimecapsule.com/ja/guides/1996-pokemon-first-cards-carddass-base-topsun/)
 - [JA] [アーカイブ・ショップ：ヴィンテージカード、テレカ、VHS、レコード、ゲーム機](https://cardtimecapsule.com/ja/shop/)
 - [JA] [ヴィンテージ・レトロゲーム & VHS未開封・初版チェックガイド](https://cardtimecapsule.com/ja/guides/vintage-retro-game-vhs-collector-guide/)
 - [JA] [Time Capsule コレクター用語集・リファレンスハブ](https://cardtimecapsule.com/ja/guides/collector-glossary-reference-hub/)
 - [ES] [Guía para coleccionistas de Zelda: Famicom Disk System, cromos Keshi de Bandai, Famimaga, tarjetas «rasca y gana» de Topps, VHS y DVD](https://cardtimecapsule.com/es/guides/zelda-first-cards-vhs-dvd-guide/)
+- [ES] [Tarjetas telefónicas de Yu-Gi-Oh! y promociones de V Jump](https://cardtimecapsule.com/es/guides/yu-gi-oh-telephone-cards-v-jump-promos-guide/)
 - [ES] [Guía de coleccionista de Yu-Gi-Oh!: manga, anime de Toei, primera película, VHS y primeros videojuegos](https://cardtimecapsule.com/es/guides/yu-gi-oh-anime-games-home-video-guide/)
 - [ES] [Yu-Gi-Oh!: 1st Edition, Unlimited y cómo ver falsas](https://cardtimecapsule.com/es/guides/yu-gi-oh-1st-edition-vs-unlimited-fakes/)
+- [ES] [Guía de Carddass y tarjetas telefónicas de Yu Yu Hakusho: dorsos, marcas TELEPHONE CARD 50 y comprobaciones de edición](https://cardtimecapsule.com/es/guides/yu-yu-hakusho-carddass-telecards-collectibles-guide/)
 - [ES] [Guía de coleccionista de Xbox: Duke y Controller S, ediciones Skeleton, Crystal y Halo, Series X25](https://cardtimecapsule.com/es/guides/xbox-translucent-consoles-controllers-guide/)
 - [ES] [Cartas y Coleccionables Vintage de Star Wars: Guía de Topps 1977, Kenner, VHS y Pósters](https://cardtimecapsule.com/es/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/)
 - [ES] [Guía del Coleccionista de Cartas Vintage de Marvel: Donruss 1966, Impel 1990 y Marvel Masterpieces](https://cardtimecapsule.com/es/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/)
@@ -155,58 +207,83 @@
 - [ES] [Guía de variantes regionales de Star Wars: Palitoy del Reino Unido, Marvel UK Weekly, chirashi japoneses, telecards y pósters de Ohrai](https://cardtimecapsule.com/es/guides/star-wars-regional-variants-uk-japan-guide/)
 - [ES] [Cartas Star Trek Leaf 1967: original vs reedición vs set pirata](https://cardtimecapsule.com/es/guides/star-trek-leaf-1967-cards-original-vs-reprint/)
 - [ES] [Guía de coleccionista de Sonic: telecards de Mega Drive, cartas Panini y Topps, portadas de revistas y primer VHS](https://cardtimecapsule.com/es/guides/sonic-telecards-cards-vhs-collector-guide/)
+- [ES] [Guía de Carddass, tarjetas telefónicas y coleccionables de Slam Dunk: dorsos, marcas y comprobaciones de edición](https://cardtimecapsule.com/es/guides/slam-dunk-carddass-telecards-collectibles-guide/)
 - [ES] [Guía de coleccionista de Los Simpson: cartas Topps 1990, portada de TV Guide, telecards de JAL, VHS y Sing the Blues](https://cardtimecapsule.com/es/guides/simpsons-first-cards-vhs-collectibles-guide/)
 - [ES] [Guía de coleccionista de Sega en Japón: telecards, cartas Sega Harmony y consolas limitadas](https://cardtimecapsule.com/es/guides/sega-japan-telecards-limited-consoles-guide/)
+- [ES] [Carddass, tarjetas telefónicas y Saint Cloth de Saint Seiya: guía para coleccionistas](https://cardtimecapsule.com/es/guides/saint-seiya-carddass-telecards-saint-cloth-guide/)
 - [ES] [Telecards, VHS y primeros juguetes de Sailor Moon](https://cardtimecapsule.com/es/guides/sailor-moon-telecards-vhs-toys-guide/)
 - [ES] [Cartas de Sailor Moon: Carddass, Amada PP y en inglés](https://cardtimecapsule.com/es/guides/sailor-moon-cards-guide/)
 - [ES] [Cabbage Patch Kids auténticos vs falsos: firmas, sellos de cabeza y etiquetas](https://cardtimecapsule.com/es/guides/real-vs-fake-cabbage-patch-kids-guide/)
 - [ES] [Ranma 1/2 Carddass 1991 y tarjetas telefónicas](https://cardtimecapsule.com/es/guides/ranma-carddass-1991-telephone-cards-guide/)
 - [ES] [Cartas de Power Rangers: Zyuranger 1992 y Collect-A-Card 1994](https://cardtimecapsule.com/es/guides/power-rangers-zyuranger-1992-collect-a-card-guide/)
+- [ES] [Tarjetas telefónicas de Pokémon: sin usar frente a usadas, denominaciones y ventas verificadas](https://cardtimecapsule.com/es/guides/pokemon-telephone-cards-unused-vs-used-denominations-sales-guide/)
 - [ES] [Tarjetas telefónicas de Pokémon: guía completa de coleccionista vintage](https://cardtimecapsule.com/es/guides/pokemon-telephone-cards/)
 - [ES] [Pokémon Set Básico: 1st Edition, Shadowless y Unlimited](https://cardtimecapsule.com/es/guides/pokemon-base-set-1st-edition-shadowless-unlimited/)
 - [ES] [Guía de coleccionista del hardware de PlayStation: modelo de lanzamiento, DualShock, PS one, revistas y comprobaciones de discos](https://cardtimecapsule.com/es/guides/playstation-hardware-controllers-collector-guide/)
+- [ES] [VHS de Peach-hime y Mario: el primer Mario en vídeo](https://cardtimecapsule.com/es/guides/peach-hime-mario-vhs-first-mario-video-guide/)
 - [ES] [Guía de coleccionista de PC Engine: variantes de hardware, CD-ROM2, reglas de región y HuCards sin licencia](https://cardtimecapsule.com/es/guides/pc-engine-hardware-hucard-collector-guide/)
 - [ES] [Tamagotchi original: modelos de 1996-1998 y clones](https://cardtimecapsule.com/es/guides/original-tamagotchi-guide/)
+- [ES] [Tarjetas telefónicas y tarjetas QUO de One Piece: Jump Festa 2000 y primeras promociones](https://cardtimecapsule.com/es/guides/one-piece-telephone-cards-quo-jump-festa-2000-guide/)
+- [ES] [Reimpresiones Hyper Battle de One Piece (RS-/RC-) frente a originales de 1999](https://cardtimecapsule.com/es/guides/one-piece-hyper-battle-reprints-rs-rc-guide/)
 - [ES] [Guía de coleccionables de One Piece: encarte de Jump de 1998, VHS de Ganzack, telecard de Jump Festa, tarjeta QUO y primer DVD](https://cardtimecapsule.com/es/guides/one-piece-telecards-quo-home-video-guide/)
 - [ES] [Guía de coleccionista del hardware de Nintendo: del hanafuda a Switch, revistas y comprobaciones de cartuchos de Game Boy](https://cardtimecapsule.com/es/guides/nintendo-hardware-magazines-collector-guide/)
 - [ES] [Neo Geo AES vs MVS: conversiones, piratería y el mito del Gold System](https://cardtimecapsule.com/es/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/)
+- [ES] [Nausicaa 1984: primeras ediciones en póster, folleto de cine y VHS](https://cardtimecapsule.com/es/guides/nausicaa-1984-poster-vhs-firsts-guide/)
 - [ES] [Guía de coleccionista de Naruto: primer manga, cartas promo de Jump Festa, juego de cartas Bandai de 2002 y tarjetas QUO](https://cardtimecapsule.com/es/guides/naruto-first-cards-manga-guide/)
 - [ES] [Guía de coleccionables de Metal Gear: carta de Famicom de 1987, telecards de MGS, cartas de Konami y Premium Package](https://cardtimecapsule.com/es/guides/metal-gear-cards-telecards-collectibles-guide/)
 - [ES] [Guía de cartas Mega Man Rockman: Carddass de 1992, Rockman X, telecards y comprobaciones de prismas](https://cardtimecapsule.com/es/guides/mega-man-rockman-carddass-telecards-guide/)
+- [ES] [Figuras y cartas de Mattel de 1982 de Masters of the Universe: guía para coleccionistas](https://cardtimecapsule.com/es/guides/masters-of-the-universe-1982-mattel-figures-cards-guide/)
 - [ES] [Guía de identificación de cartas Marvel: Donruss 1966, Impel 1990, Masterpieces 1992 y trampas de reeditadas](https://cardtimecapsule.com/es/guides/marvel-cards-identification-reprint-traps-guide/)
 - [ES] [Guía de coleccionista de Mario: menko de Donkey Kong, primer cómic, VHS de Peach-hime, tarjetas rasca de Topps y telecards](https://cardtimecapsule.com/es/guides/mario-first-cards-menko-vhs-guide/)
+- [ES] [Guía de Alpha, Beta, Unlimited y Power Nine de Magic: The Gathering](https://cardtimecapsule.com/es/guides/magic-the-gathering-alpha-beta-unlimited-power-nine-guide/)
 - [ES] [Cartas de El Señor de los Anillos: MECCG 1995, Decipher y Topps 2001](https://cardtimecapsule.com/es/guides/lord-of-the-rings-cards-meccg-decipher-topps-guide/)
 - [ES] [Knight Gundam n.º 1: original de 1989 o reimpresión](https://cardtimecapsule.com/es/guides/knight-gundam-no1-original-vs-reprint/)
 - [ES] [Primeras cartas de Kirby: Nintendo Power 1992 y Carddass 1993](https://cardtimecapsule.com/es/guides/kirby-first-cards-nintendo-power-carddass-guide/)
+- [ES] [Carta premio e-Reader de Kirby y la venta de 10.600 dólares](https://cardtimecapsule.com/es/guides/kirby-ereader-prize-card-e3-2002-guide/)
 - [ES] [Cartas de Jurassic Park: Topps 1993 Serie 1, Gold e inserts de Kenner](https://cardtimecapsule.com/es/guides/jurassic-park-topps-1993-cards-guide/)
 - [ES] [Guía de telecards japonesas: cómo saber si están sin usar y detectar falsificaciones](https://cardtimecapsule.com/es/guides/japanese-telecards-unused-fake-guide/)
+- [ES] [Cartas promo japonesas de Pokémon: CoroCoro, ANA y exclusivas de Pokémon Center](https://cardtimecapsule.com/es/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/)
+- [ES] [Rarezas del OCG japonés de Yu-Gi-Oh! y falsos con el Ojo de Anubis](https://cardtimecapsule.com/es/guides/japanese-yu-gi-oh-ocg-rarities-eye-of-anubis-guide/)
 - [ES] [Las eras de las cartas japonesas: de menko a Carddass](https://cardtimecapsule.com/es/guides/japanese-card-eras-menko-to-carddass/)
 - [ES] [Cómo detectar juegos repro de NES y Famicom](https://cardtimecapsule.com/es/guides/reproduction-nes-famicom-games-guide/)
 - [ES] [Cómo detectar un Charizard falso del Set Básico](https://cardtimecapsule.com/es/guides/how-to-spot-fake-base-set-charizard/)
+- [ES] [Primer monedero, tarjetas telefónicas y Famicom de Hello Kitty: guía del coleccionista](https://cardtimecapsule.com/es/guides/hello-kitty-first-purse-telecards-famicom-guide/)
 - [ES] [Juego de cartas de Harry Potter (2001-2002): guía](https://cardtimecapsule.com/es/guides/harry-potter-trading-card-game-guide/)
+- [ES] [Autógrafos Artbox de Harry Potter y ventas destacadas](https://cardtimecapsule.com/es/guides/harry-potter-artbox-autographs-landmark-sales-guide/)
 - [ES] [Cartas y cromos de Los Cazafantasmas: de Diamond 1986 a Topps 1989](https://cardtimecapsule.com/es/guides/ghostbusters-cards-stickers-telecard-guide/)
+- [ES] [Garbage Pail Kids Original Series 1 (1985): guía del coleccionista](https://cardtimecapsule.com/es/guides/garbage-pail-kids-original-series-1-1985-guide/)
 - [ES] [Primeras cartas vintage de One Piece: guía de Bandai Carddass Hyper Battle de 1999](https://cardtimecapsule.com/es/guides/first-vintage-one-piece-cards-1999-hyper-battle/)
+- [ES] [Primer VHS y DVD de One Piece: de Ganzack a piece.1](https://cardtimecapsule.com/es/guides/one-piece-first-vhs-dvd-ganzack-piece-1-guide/)
 - [ES] [Guía de las primeras cartas de Harry Potter: Mattel Games, UNO, estampas Panini, Ranas de Chocolate y Artbox](https://cardtimecapsule.com/es/guides/first-harry-potter-cards-mattel-panini-guide/)
 - [ES] [El primer VHS de Dragon Ball Z: guía de lanzamientos japoneses y occidentales](https://cardtimecapsule.com/es/guides/first-ever-dragon-ball-z-vhs/)
 - [ES] [Primeras cartas de Dragon Ball y guía para detectar prismas Carddass falsos](https://cardtimecapsule.com/es/guides/first-dragon-ball-cards-carddass-prism-guide/)
 - [ES] [Guía de cartas y telecards de Final Fantasy: telecards de Amano, FFV Card Collection, Carddass y cartas de Coca-Cola](https://cardtimecapsule.com/es/guides/final-fantasy-cards-telecards-guide/)
 - [ES] [Evangelion Carddass Masters: original de 1996 vs reedición de 2021](https://cardtimecapsule.com/es/guides/evangelion-carddass-masters-1996-vs-2021-reprint/)
 - [ES] [Primeras cartas de Gundam: menko y Yamakatsu de 1979 hasta SD Carddass 1988](https://cardtimecapsule.com/es/guides/early-gundam-cards-menko-yamakatsu-sd-carddass-guide/)
+- [ES] [Tarjetas telefónicas y prepago de Dragon Ball: NTT, Jump y ediciones promocionales](https://cardtimecapsule.com/es/guides/dragon-ball-telephone-prepaid-cards-ntt-jump-guide/)
+- [ES] [Jumbo Carddass y sets Memorial de Dragon Ball: trampas de reedición](https://cardtimecapsule.com/es/guides/dragon-ball-jumbo-carddass-memorial-sets-reprint-traps-guide/)
 - [ES] [Guía de tipos de prisma Carddass de Dragon Ball, cartas Jumbo y tarjetas telefónicas](https://cardtimecapsule.com/es/guides/dragon-ball-prism-types-telecards-guide/)
 - [ES] [Cartas de Digimon: Hyper Colosseum Bo-1 y primeros Carddass](https://cardtimecapsule.com/es/guides/digimon-cards-hyper-colosseum-bo1-carddass-guide/)
 - [ES] [Detective Conan Carddass 1996: Parte 1, prismas de la Parte 2 y dorsos](https://cardtimecapsule.com/es/guides/detective-conan-carddass-1996-guide/)
 - [ES] [Cartas de Demon Slayer: Jump Exhibition 2018, wafer, QUO y Union Arena](https://cardtimecapsule.com/es/guides/demon-slayer-first-cards-quo-union-arena-guide/)
+- [ES] [Guía de Carddass Masters, tarjetas telefónicas y vinilos de Cowboy Bebop](https://cardtimecapsule.com/es/guides/cowboy-bebop-carddass-telecards-vinyl-guide/)
+- [ES] [Variantes de Collect-A-Card 1994 de Power Rangers: hobby, retail y Walmart](https://cardtimecapsule.com/es/guides/power-rangers-collect-a-card-1994-hobby-retail-walmart-variants-guide/)
+- [ES] [Coca-Cola Art Museum 2000: el mito de 1997](https://cardtimecapsule.com/es/guides/final-fantasy-coca-cola-art-museum-2000-guide/)
+- [ES] [Cartas prism, tarjetas telefónicas y cartuchos de Chrono Trigger de 1995: guía para coleccionistas](https://cardtimecapsule.com/es/guides/chrono-trigger-1995-v-jump-prism-cards-telecards-guide/)
 - [ES] [Tarjetas telefónicas de Biohazard: Famitsu oro y platino 1998](https://cardtimecapsule.com/es/guides/biohazard-telephone-cards-famitsu-gold-platinum-guide/)
 - [ES] [Guía de artículos de colección de Batman: Detective Comics 27, cromos Topps de 1966, Menko y artículos de la película de 1989](https://cardtimecapsule.com/es/guides/batman-1966-1989-collectibles-guide/)
 - [ES] [Cartas de Regreso al futuro: Kellogg's 1985 y Topps Parte II 1989](https://cardtimecapsule.com/es/guides/back-to-the-future-cards-kelloggs-topps-guide/)
 - [ES] [Guía para coleccionistas de Atari: variantes de la consola 2600, etiquetas de los cartuchos y reediciones](https://cardtimecapsule.com/es/guides/atari-2600-consoles-cartridges-collector-guide/)
+- [ES] [Cartas, tarjetas telefónicas y VHS de Akira: guía para coleccionistas](https://cardtimecapsule.com/es/guides/akira-first-cards-telecards-vhs-guide/)
 - [ES] [Primeras cartas Pokémon de 1996: Carddass vs Base Set vs Topsun](https://cardtimecapsule.com/es/guides/1996-pokemon-first-cards-carddass-base-topsun/)
 - [ES] [La Tienda del Archivo: cartas vintage, tarjetas telefónicas, VHS, vinilos y consolas](https://cardtimecapsule.com/es/shop/)
 - [ES] [Guía rápida de juegos retro y VHS vintage: precintos de fábrica y primeras ediciones](https://cardtimecapsule.com/es/guides/vintage-retro-game-vhs-collector-guide/)
 - [ES] [Glosario y centro de referencia para coleccionistas Time Capsule](https://cardtimecapsule.com/es/guides/collector-glossary-reference-hub/)
 - [FR] [Guide du collectionneur Zelda : Famicom Disk System, cartes Bandai Keshi, Famimaga, cartes à gratter Topps, VHS et DVD](https://cardtimecapsule.com/fr/guides/zelda-first-cards-vhs-dvd-guide/)
+- [FR] [Cartes téléphoniques Yu-Gi-Oh! et promos V Jump](https://cardtimecapsule.com/fr/guides/yu-gi-oh-telephone-cards-v-jump-promos-guide/)
 - [FR] [Guide collector Yu-Gi-Oh! : manga, anime Toei, premier film, VHS et premiers jeux vidéo](https://cardtimecapsule.com/fr/guides/yu-gi-oh-anime-games-home-video-guide/)
 - [FR] [Yu-Gi-Oh! : 1st Edition, Unlimited et repérer les faux](https://cardtimecapsule.com/fr/guides/yu-gi-oh-1st-edition-vs-unlimited-fakes/)
+- [FR] [Guide Carddass et télécartes Yu Yu Hakusho : dos, marques TELEPHONE CARD 50 et contrôles d'édition](https://cardtimecapsule.com/fr/guides/yu-yu-hakusho-carddass-telecards-collectibles-guide/)
 - [FR] [Guide collectionneur Xbox : Duke et Controller S, éditions Skeleton, Crystal et Halo, Series X25](https://cardtimecapsule.com/fr/guides/xbox-translucent-consoles-controllers-guide/)
 - [FR] [Cartes et Objets de Collection Vintage Star Wars : Guide Topps 1977, Kenner, VHS et Affiches](https://cardtimecapsule.com/fr/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/)
 - [FR] [Guide du Collectionneur des Cartes Vintage Marvel : Donruss 1966, Impel 1990 et Marvel Masterpieces](https://cardtimecapsule.com/fr/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/)
@@ -219,51 +296,74 @@
 - [FR] [Guide des variantes régionales Star Wars : Palitoy au Royaume-Uni, Marvel UK Weekly, chirashi japonais, télécartes et affiches Ohrai](https://cardtimecapsule.com/fr/guides/star-wars-regional-variants-uk-japan-guide/)
 - [FR] [Cartes Star Trek Leaf 1967 : original vs réimpression vs set piraté](https://cardtimecapsule.com/fr/guides/star-trek-leaf-1967-cards-original-vs-reprint/)
 - [FR] [Guide collectionneur Sonic : télécartes Mega Drive, cartes Panini et Topps, couvertures de magazines et première VHS](https://cardtimecapsule.com/fr/guides/sonic-telecards-cards-vhs-collector-guide/)
+- [FR] [Guide Carddass, télécartes et objets de collection Slam Dunk : dos, marques et contrôles d'édition](https://cardtimecapsule.com/fr/guides/slam-dunk-carddass-telecards-collectibles-guide/)
 - [FR] [Guide collector Les Simpson : cartes Topps 1990, couverture de TV Guide, télécartes JAL, VHS et Sing the Blues](https://cardtimecapsule.com/fr/guides/simpsons-first-cards-vhs-collectibles-guide/)
 - [FR] [Guide collectionneur Sega au Japon : télécartes, cartes Sega Harmony et consoles limitées](https://cardtimecapsule.com/fr/guides/sega-japan-telecards-limited-consoles-guide/)
+- [FR] [Carddass, télécartes et Saint Cloth de Saint Seiya : guide du collectionneur](https://cardtimecapsule.com/fr/guides/saint-seiya-carddass-telecards-saint-cloth-guide/)
 - [FR] [Télécartes, VHS et premiers jouets Sailor Moon](https://cardtimecapsule.com/fr/guides/sailor-moon-telecards-vhs-toys-guide/)
 - [FR] [Cartes Sailor Moon : Carddass, Amada PP et anglaises](https://cardtimecapsule.com/fr/guides/sailor-moon-cards-guide/)
 - [FR] [Cabbage Patch Kids vrais vs faux : signatures, marquages de tête et étiquettes](https://cardtimecapsule.com/fr/guides/real-vs-fake-cabbage-patch-kids-guide/)
 - [FR] [Ranma 1/2 Carddass 1991 et cartes téléphoniques](https://cardtimecapsule.com/fr/guides/ranma-carddass-1991-telephone-cards-guide/)
 - [FR] [Cartes Power Rangers : Zyuranger 1992 et Collect-A-Card 1994](https://cardtimecapsule.com/fr/guides/power-rangers-zyuranger-1992-collect-a-card-guide/)
+- [FR] [Cartes téléphoniques Pokémon : neuves ou utilisées, valeurs et ventes vérifiées](https://cardtimecapsule.com/fr/guides/pokemon-telephone-cards-unused-vs-used-denominations-sales-guide/)
 - [FR] [Cartes téléphoniques Pokémon : guide complet du collectionneur vintage](https://cardtimecapsule.com/fr/guides/pokemon-telephone-cards/)
 - [FR] [Pokémon Set de Base : 1st Edition, Shadowless, Unlimited](https://cardtimecapsule.com/fr/guides/pokemon-base-set-1st-edition-shadowless-unlimited/)
 - [FR] [Guide collectionneur du matériel PlayStation : modèle de lancement, DualShock, PS one, magazines et contrôles des disques](https://cardtimecapsule.com/fr/guides/playstation-hardware-controllers-collector-guide/)
+- [FR] [VHS Peach-hime et Mario : le premier Mario en vidéo](https://cardtimecapsule.com/fr/guides/peach-hime-mario-vhs-first-mario-video-guide/)
 - [FR] [Guide collectionneur PC Engine : variantes matérielles, CD-ROM2, règles de région et HuCards non licenciées](https://cardtimecapsule.com/fr/guides/pc-engine-hardware-hucard-collector-guide/)
 - [FR] [Tamagotchi d'origine : modèles 1996-1998 et clones](https://cardtimecapsule.com/fr/guides/original-tamagotchi-guide/)
+- [FR] [Cartes téléphoniques et cartes QUO One Piece : Jump Festa 2000 et premières promos](https://cardtimecapsule.com/fr/guides/one-piece-telephone-cards-quo-jump-festa-2000-guide/)
+- [FR] [Réimpressions Hyper Battle One Piece (RS-/RC-) contre originaux de 1999](https://cardtimecapsule.com/fr/guides/one-piece-hyper-battle-reprints-rs-rc-guide/)
 - [FR] [Guide des objets de collection One Piece : encart Jump 1998, VHS Ganzack, télécarte Jump Festa, carte QUO et premier DVD](https://cardtimecapsule.com/fr/guides/one-piece-telecards-quo-home-video-guide/)
 - [FR] [Guide collectionneur du matériel Nintendo : du hanafuda à la Switch, magazines et contrôles des cartouches Game Boy](https://cardtimecapsule.com/fr/guides/nintendo-hardware-magazines-collector-guide/)
 - [FR] [Neo Geo AES vs MVS : conversions, piratages et le mythe du Gold System](https://cardtimecapsule.com/fr/guides/neo-geo-aes-mvs-conversions-bootlegs-guide/)
+- [FR] [Nausicaa 1984 : premières éditions en affiche, programme de cinéma et VHS](https://cardtimecapsule.com/fr/guides/nausicaa-1984-poster-vhs-firsts-guide/)
 - [FR] [Guide collectionneur Naruto : premier manga, cartes promo Jump Festa, jeu de cartes Bandai 2002 et cartes QUO](https://cardtimecapsule.com/fr/guides/naruto-first-cards-manga-guide/)
 - [FR] [Guide des objets de collection Metal Gear : carte Famicom 1987, télécartes MGS, cartes Konami et Premium Package](https://cardtimecapsule.com/fr/guides/metal-gear-cards-telecards-collectibles-guide/)
 - [FR] [Guide des cartes Mega Man Rockman : Carddass 1992, Rockman X, télécartes et contrôles des prismes](https://cardtimecapsule.com/fr/guides/mega-man-rockman-carddass-telecards-guide/)
+- [FR] [Figurines et cartes Mattel de 1982 de Masters of the Universe : guide du collectionneur](https://cardtimecapsule.com/fr/guides/masters-of-the-universe-1982-mattel-figures-cards-guide/)
 - [FR] [Guide d'identification des cartes Marvel : Donruss 1966, Impel 1990, Masterpieces 1992 et pièges des rééditions](https://cardtimecapsule.com/fr/guides/marvel-cards-identification-reprint-traps-guide/)
 - [FR] [Guide collector Mario : menko Donkey Kong, première BD, VHS Peach-hime, cartes à gratter Topps et télécartes](https://cardtimecapsule.com/fr/guides/mario-first-cards-menko-vhs-guide/)
+- [FR] [Guide Alpha, Beta, Unlimited et Power Nine de Magic: The Gathering](https://cardtimecapsule.com/fr/guides/magic-the-gathering-alpha-beta-unlimited-power-nine-guide/)
 - [FR] [Cartes du Seigneur des Anneaux : MECCG 1995, Decipher et Topps 2001](https://cardtimecapsule.com/fr/guides/lord-of-the-rings-cards-meccg-decipher-topps-guide/)
 - [FR] [Knight Gundam n° 1 : original 1989 ou réédition dorée](https://cardtimecapsule.com/fr/guides/knight-gundam-no1-original-vs-reprint/)
 - [FR] [Premières cartes Kirby : Nintendo Power 1992 et Carddass 1993](https://cardtimecapsule.com/fr/guides/kirby-first-cards-nintendo-power-carddass-guide/)
+- [FR] [Carte prix e-Reader Kirby et la vente à 10 600 dollars](https://cardtimecapsule.com/fr/guides/kirby-ereader-prize-card-e3-2002-guide/)
 - [FR] [Cartes Jurassic Park : Topps 1993 Série 1, Gold et inserts Kenner](https://cardtimecapsule.com/fr/guides/jurassic-park-topps-1993-cards-guide/)
 - [FR] [Guide des télécartes japonaises : vérifier l'état neuf et repérer les faux](https://cardtimecapsule.com/fr/guides/japanese-telecards-unused-fake-guide/)
+- [FR] [Cartes promo japonaises Pokémon : CoroCoro, ANA et exclusivités Pokémon Center](https://cardtimecapsule.com/fr/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/)
+- [FR] [Raretés de l'OCG japonais Yu-Gi-Oh! et faux à l'Œil d'Anubis](https://cardtimecapsule.com/fr/guides/japanese-yu-gi-oh-ocg-rarities-eye-of-anubis-guide/)
 - [FR] [Les âges de la carte japonaise : du menko au Carddass](https://cardtimecapsule.com/fr/guides/japanese-card-eras-menko-to-carddass/)
 - [FR] [Repérer les jeux repro NES et Famicom](https://cardtimecapsule.com/fr/guides/reproduction-nes-famicom-games-guide/)
 - [FR] [Repérer un faux Dracaufeu du Set de Base](https://cardtimecapsule.com/fr/guides/how-to-spot-fake-base-set-charizard/)
+- [FR] [Premier porte-monnaie, télécartes et Famicom Hello Kitty : guide du collectionneur](https://cardtimecapsule.com/fr/guides/hello-kitty-first-purse-telecards-famicom-guide/)
 - [FR] [Jeu de cartes Harry Potter (2001-2002) : le guide](https://cardtimecapsule.com/fr/guides/harry-potter-trading-card-game-guide/)
+- [FR] [Autographes Artbox Harry Potter et ventes marquantes](https://cardtimecapsule.com/fr/guides/harry-potter-artbox-autographs-landmark-sales-guide/)
 - [FR] [Cartes et autocollants Ghostbusters : de Diamond 1986 à Topps 1989](https://cardtimecapsule.com/fr/guides/ghostbusters-cards-stickers-telecard-guide/)
+- [FR] [Garbage Pail Kids Original Series 1 (1985) : guide du collectionneur](https://cardtimecapsule.com/fr/guides/garbage-pail-kids-original-series-1-1985-guide/)
 - [FR] [Premières cartes vintage One Piece : guide Bandai Carddass Hyper Battle 1999](https://cardtimecapsule.com/fr/guides/first-vintage-one-piece-cards-1999-hyper-battle/)
+- [FR] [Première VHS et premier DVD One Piece : de Ganzack à piece.1](https://cardtimecapsule.com/fr/guides/one-piece-first-vhs-dvd-ganzack-piece-1-guide/)
 - [FR] [Guide des premières cartes Harry Potter: jeux Mattel, UNO, stickers Panini, Chocogrenouilles et Artbox](https://cardtimecapsule.com/fr/guides/first-harry-potter-cards-mattel-panini-guide/)
 - [FR] [La toute première VHS Dragon Ball Z : guide des sorties japonaises et occidentales](https://cardtimecapsule.com/fr/guides/first-ever-dragon-ball-z-vhs/)
 - [FR] [Premières cartes Dragon Ball et guide anti-faux des prismes Carddass](https://cardtimecapsule.com/fr/guides/first-dragon-ball-cards-carddass-prism-guide/)
 - [FR] [Guide des cartes et télécartes Final Fantasy: télécartes Amano, Card Collection FFV, Carddass et cartes Coca-Cola](https://cardtimecapsule.com/fr/guides/final-fantasy-cards-telecards-guide/)
 - [FR] [Evangelion Carddass Masters : original de 1996 vs réédition de 2021](https://cardtimecapsule.com/fr/guides/evangelion-carddass-masters-1996-vs-2021-reprint/)
 - [FR] [Premières cartes Gundam : menko et Yamakatsu de 1979 au SD Carddass 1988](https://cardtimecapsule.com/fr/guides/early-gundam-cards-menko-yamakatsu-sd-carddass-guide/)
+- [FR] [Cartes téléphoniques et prépayées Dragon Ball : NTT, Jump et éditions promo](https://cardtimecapsule.com/fr/guides/dragon-ball-telephone-prepaid-cards-ntt-jump-guide/)
+- [FR] [Jumbo Carddass et sets Memorial Dragon Ball : pièges de réédition](https://cardtimecapsule.com/fr/guides/dragon-ball-jumbo-carddass-memorial-sets-reprint-traps-guide/)
 - [FR] [Guide des prisms Dragon Ball Carddass, cartes Jumbo et cartes téléphoniques](https://cardtimecapsule.com/fr/guides/dragon-ball-prism-types-telecards-guide/)
 - [FR] [Cartes Digimon : Hyper Colosseum Bo-1 et premiers Carddass](https://cardtimecapsule.com/fr/guides/digimon-cards-hyper-colosseum-bo1-carddass-guide/)
 - [FR] [Detective Conan Carddass 1996 : Partie 1, prismes de la Partie 2 et dos](https://cardtimecapsule.com/fr/guides/detective-conan-carddass-1996-guide/)
 - [FR] [Cartes Demon Slayer : Jump Exhibition 2018, wafer, QUO et Union Arena](https://cardtimecapsule.com/fr/guides/demon-slayer-first-cards-quo-union-arena-guide/)
+- [FR] [Guide Carddass Masters, télécartes et vinyles Cowboy Bebop](https://cardtimecapsule.com/fr/guides/cowboy-bebop-carddass-telecards-vinyl-guide/)
+- [FR] [Variantes Collect-A-Card 1994 Power Rangers : hobby, retail et Walmart](https://cardtimecapsule.com/fr/guides/power-rangers-collect-a-card-1994-hobby-retail-walmart-variants-guide/)
+- [FR] [Coca-Cola Art Museum 2000 : le mythe de 1997](https://cardtimecapsule.com/fr/guides/final-fantasy-coca-cola-art-museum-2000-guide/)
+- [FR] [Cartes prism, télécartes et cartouches Chrono Trigger de 1995 : guide du collectionneur](https://cardtimecapsule.com/fr/guides/chrono-trigger-1995-v-jump-prism-cards-telecards-guide/)
 - [FR] [Cartes téléphoniques Biohazard : Famitsu dorée et platine 1998](https://cardtimecapsule.com/fr/guides/biohazard-telephone-cards-famitsu-gold-platinum-guide/)
 - [FR] [Guide des objets de collection Batman : Detective Comics 27, cartes Topps 1966, menko et objets du film 1989](https://cardtimecapsule.com/fr/guides/batman-1966-1989-collectibles-guide/)
 - [FR] [Cartes Retour vers le futur : Kellogg's 1985 et Topps Part II 1989](https://cardtimecapsule.com/fr/guides/back-to-the-future-cards-kelloggs-topps-guide/)
 - [FR] [Guide du collectionneur Atari : variantes de la console 2600, étiquettes des cartouches et rééditions](https://cardtimecapsule.com/fr/guides/atari-2600-consoles-cartridges-collector-guide/)
+- [FR] [Cartes, télécartes et VHS d'Akira : guide du collectionneur](https://cardtimecapsule.com/fr/guides/akira-first-cards-telecards-vhs-guide/)
 - [FR] [Premières cartes Pokémon de 1996 : Carddass vs Base Set vs Topsun](https://cardtimecapsule.com/fr/guides/1996-pokemon-first-cards-carddass-base-topsun/)
 - [FR] [La Boutique des Archives : cartes vintage, télécartes, VHS, vinyles et consoles](https://cardtimecapsule.com/fr/shop/)
 - [FR] [Guide rapide jeux rétro et VHS vintage : scellés d'usine et premières éditions](https://cardtimecapsule.com/fr/guides/vintage-retro-game-vhs-collector-guide/)
@@ -271,22 +371,29 @@
 
 ## Franchise Hubs
 
+- [Akira Collectibles Hub: Manga, Telecards, VHS and LaserDisc](https://cardtimecapsule.com/franchises/akira/): Collector hub for vintage Akira by Katsuhiro Otomo: the 1982 Young Magazine debut, the September 1984 first volume, the 1988 film, Epic Comics, the 1987 telecard, US VHS, the Criterion LaserDisc, Famicom, Symphonic Suite LP and AKIRA CLUB.
 - [Atari Consoles, Computers & Brand History Hub](https://cardtimecapsule.com/franchises/atari/): Atari hardware hub for collectors: home Pong, VCS and 2600, 5200, 7800, Lynx, Jaguar, 8-bit and ST computers, accessories, Atari Age and records.
 - [Back to the Future Collectibles Hub](https://cardtimecapsule.com/franchises/back-to-the-future/): Back to the Future from 1985: Japanese telephone cards, Topps cards, the first VHS, soundtrack, DeLorean collectibles and records.
 - [Batman Collectibles Hub](https://cardtimecapsule.com/franchises/batman/): Batman comics, cards, VHS, LIFE magazine, games, soundtrack, posters and toys from 1939 onward.
 - [Cabbage Patch Kids Collectibles Hub](https://cardtimecapsule.com/franchises/cabbage-patch-kids/): Cabbage Patch Kids from 1978: Little People dolls, Coleco and Tsukuda boxes, MSX game, VHS, LP, story cassette and records.
+- [Chrono Trigger Collector Hub: Prism Cards, Telecards, Boxes and Soundtrack](https://cardtimecapsule.com/franchises/chrono-trigger/): Collector hub for Chrono Trigger by Square: the 11 March 1995 Super Famicom debut, the 1995 pre-order prism cards, Japanese telecards, the V Jump Festival 1994 tape, the 3CD soundtrack, the Japan-only PlayStation port and the 2009 European DS release.
+- [Cowboy Bebop Collector Hub: Carddass Masters, Telecards, Home Video and Vinyl](https://cardtimecapsule.com/franchises/cowboy-bebop/): Collector hub for Cowboy Bebop: the 1997 Shooting Star manga, the 1998 TV Tokyo and Wowow broadcasts, Bandai Carddass Masters cards, Japanese telecards, Session #0 home video, the Japan-only PlayStation games, Yoko Kanno soundtracks and vinyl.
 - [Demon Slayer Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/demon-slayer/): Collector hub for Demon Slayer: the 2016 Jump debut, wafer cards, QUO cards, the anime, Gurenge, Mugen Train and the box office records.
 - [Detective Conan Collectibles Hub](https://cardtimecapsule.com/franchises/detective-conan/): Detective Conan from 1994: Shonen Sunday, 1996 Carddass, telephone cards, VHS, Game Boy, film pamphlet and box office records.
 - [Digimon Collectibles Hub: Virtual Pets, Cards and Anime](https://cardtimecapsule.com/franchises/digimon/): Digimon from the 1997 Digital Monster virtual pet: cards, Digivices, VHS, V Jump, the 1999 film, Butter-Fly and records.
 - [Dragon Ball Vintage Carddass & Collectibles Hub](https://cardtimecapsule.com/franchises/dragon-ball/): Collector hub for vintage Dragon Ball: 1986 Nagasakiya seals, Amada PP cards, 1988 to 1997 Carddass, Jumbo Carddass cinema giveaways, Jump prize cards, telecards, Famicom games, board games and the first VHS tapes.
 - [Evangelion Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/evangelion/): Collector hub for Neon Genesis Evangelion: the 1994 manga debut, 1995 VHS, 1996 Saturn game and Carddass, film telephone cards, Newtype covers and animation cel auction results.
 - [Final Fantasy Collectibles Hub](https://cardtimecapsule.com/franchises/final-fantasy/): Final Fantasy cards, VHS, Famitsu, games, soundtracks and figures, from the 1987 Famicom original onward.
+- [Garbage Pail Kids Collectibles Hub: Series 1 Stickers, Regional Sets, Movie and Cartoon](https://cardtimecapsule.com/franchises/garbage-pail-kids/): Collector hub for Garbage Pail Kids by Topps: the 1985 Original Series 1 stickers, Adam Bomb and Nasty Nick, The Garbage Gang in Australia and New Zealand, Bukimi Kun in Japan, Les Crados in France, the 1987 movie VHS, the cartoon that never aired in the US, the IDW comic and auction records.
 - [Ghostbusters Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/ghostbusters/): Collector hub for Ghostbusters: the 1984 film and chart hit, Activision game, 1985 VHS, Kenner Real Ghostbusters toys, 1989 Topps cards and Japanese telephone cards.
 - [Gundam Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/gundam/): Collector hub for Gundam: the 1979 TV debut, 1980 Gunpla, SD Gundam Carddass and Knight Gundam, telephone and QUO cards, VHS, Famicom games and sales records.
 - [Harry Potter Collectibles Hub](https://cardtimecapsule.com/franchises/harry-potter/): Harry Potter cards, UK VHS, Time magazine, games, soundtrack and first edition records from 1997 onward.
+- [Hello Kitty Collectibles Hub: First Purse, Ichigo Shimbun, Telecards and Famicom](https://cardtimecapsule.com/franchises/hello-kitty/): Collector hub for Hello Kitty by Sanrio: the 1974 creation by Yuko Shimizu, the March 1975 vinyl puchi purse, Ichigo Shimbun first appearance and first cover, the 1976 US debut, Japanese telephone cards, Sanrio Carnival and Hello Kitty World on Famicom, Sanrio Video VHS, the Sanrio Record EP and luxury records.
 - [Jurassic Park Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/jurassic-park/): Collector hub for Jurassic Park: the 1993 film, Topps cards, Kenner toys, VHS and DVD, John Williams soundtrack, games, the Hankyu prepaid card and box office records.
 - [Kirby Collectibles Hub](https://cardtimecapsule.com/franchises/kirby/): Kirby from 1992: Game Boy box, 1993 Carddass, telephone card, anime VHS, store poster, pencil board and records.
+- [Magic: The Gathering Collector Hub: Alpha, Beta, Early Expansions and Records](https://cardtimecapsule.com/franchises/magic-the-gathering/): Collector hub for Magic: The Gathering: Limited Edition Alpha on 5 August 1993, Beta, Arabian Nights, Antiquities, Legends, Revised, The Duelist issue 1, the Arena novel, the MicroProse PC game, the Reserved List and Black Lotus sale records.
 - [Marvel Vintage Trading Cards Collector Hub](https://cardtimecapsule.com/franchises/marvel/): Collector hub for vintage Marvel: 1966 Donruss cards, 1990s Impel and Marvel Masterpieces, 1970s Mego figures, 1984 Mattel Secret Wars, 1990s Toy Biz, stickers, board games, Japanese Spider-Man and European Marvel phone cards.
+- [Masters of the Universe Collector Hub: He-Man Figures, Mini-Comics, Cards and VHS](https://cardtimecapsule.com/franchises/masters-of-the-universe/): Collector hub for Masters of the Universe and He-Man: Mattel's 1982 5.5-inch figures, the Power Sword mini-comic, DC Comics Presents 47, the 1983 Filmation cartoon, Panini and Topps cards, the Intellivision game, Secret of the Sword and the 1987 film.
 - [Mega Man Collectibles Hub](https://cardtimecapsule.com/franchises/mega-man/): Rockman Carddass, telephone cards, VHS, Famitsu, games, posters and soundtracks from 1987 onward.
 - [Metal Gear Collectibles Hub](https://cardtimecapsule.com/franchises/metal-gear/): Metal Gear cards, telephone cards, games, Famitsu, posters and soundtracks from 1987 onward.
 - [Naruto Collectibles Hub](https://cardtimecapsule.com/franchises/naruto/): Naruto QUO cards, Weekly Shonen Jump, Japanese DVD, soundtracks, figures and exhibition goods.
@@ -300,7 +407,9 @@
 - [Ranma 1/2 Collectibles Hub](https://cardtimecapsule.com/franchises/ranma/): Ranma 1/2 from 1987: Shonen Sunday, telephone cards, Carddass, VHS, PC Engine and Super Famicom games, film and soundtrack.
 - [Resident Evil & Biohazard Collectibles Hub](https://cardtimecapsule.com/franchises/resident-evil/): Collector hub for Resident Evil: the 1996 PlayStation debut, Japanese telephone cards, 1997 Carddass and 1998 chromium cards, promo VHS, film releases and sales records.
 - [Sailor Moon Vintage Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/sailor-moon/): Collector hub for Sailor Moon at 35: the Nakayoshi debut, 1992 Carddass and PP cards, Movic telephone cards, Game Boy and Super Famicom games, VHS, DVD, musicals and Moonlight Densetsu.
+- [Saint Seiya Collectibles Hub: Carddass, Telecards, Saint Cloth and VHS](https://cardtimecapsule.com/franchises/saint-seiya/): Collector hub for vintage Saint Seiya by Masami Kurumada: the December 1985 Jump debut, the 1986 TV anime, Bandai's first Carddass series in 1988, Amada PP cards, the 1987 Jump telecard, Saint Cloth figures, Famicom, VHS and the Hit Song Collection LP.
 - [Sega Consoles, Hardware & Brand History Hub](https://cardtimecapsule.com/franchises/sega/): Sega hardware hub for collectors: consoles and handhelds from the 1983 SG-1000 to the Dreamcast and Mega Drive Mini, accessories, magazines, records.
+- [Slam Dunk Vintage Collectibles Hub: Jump 1990, Carddass, Telecards and Japan-Only Games](https://cardtimecapsule.com/franchises/slam-dunk/): Collector hub for vintage Slam Dunk by Takehiko Inoue: the 1990 Weekly Shonen Jump debut, tankobon Vol. 1, Bandai Carddass cards, the Weekly Jump telephone card, festival-film VHS and pamphlets, Japan-only Super Famicom, Game Boy and Mega Drive games, and the BAAD opening single.
 - [Sonic the Hedgehog Collectibles Hub](https://cardtimecapsule.com/franchises/sonic/): Sonic telephone cards, VHS, SEGA Visions, games, soundtracks and figures from 1991 onward.
 - [Star Trek Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/star-trek/): Collector hub for Star Trek: the 1967 Leaf cards, TV Guide cover, A&BC and Topps sets, Mego figures, early VHS and Betamax, telephone cards and the film era.
 - [Star Wars Vintage Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/star-wars/): Collector hub for vintage Star Wars: the 1977 Topps cards, the Kenner Early Bird package, 12-back figures, the Boba Fett mail-away, Palitoy UK cards, the first 1982 VHS, Betamax and LaserDisc releases, Japanese posters and the Style A poster.
@@ -314,23 +423,31 @@
 - [The Simpsons Collectibles Hub](https://cardtimecapsule.com/franchises/simpsons/): Simpsons trading cards, JAL telephone cards, VHS, magazines, games, music and toys from 1989 onward.
 - [Transformers G1 Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/transformers/): Collector hub for Generation 1 Transformers: 1984 toys and comics, 1985 Action Cards, Takara telephone cards, the Famicom game, the 1986 movie and franchise records.
 - [Xbox Consoles, Limited Editions & Brand History Hub](https://cardtimecapsule.com/franchises/xbox/): Xbox hardware hub for collectors: original Xbox, 360, One and Series consoles, limited editions, controllers, Kinect, official magazines and records.
+- [Yu Yu Hakusho Vintage Collectibles Hub: Jump 1990, Carddass, Telecards and Japan-Only Games](https://cardtimecapsule.com/franchises/yu-yu-hakusho/): Collector hub for vintage Yu Yu Hakusho by Yoshihiro Togashi: the 1990 Weekly Shonen Jump debut, tankobon Vol. 1, Bandai Carddass cards, the TELEPHONE CARD 50 not-for-sale card, Japanese VHS, the 1994 film pamphlet, Japan-only PC Engine, Super Famicom and Game Boy games, and Treasure's Mega Drive fighter.
 - [Yu-Gi-Oh! Vintage Bandai & OCG Collector Hub](https://cardtimecapsule.com/franchises/yu-gi-oh/): Collector hub for vintage Yu-Gi-Oh!: Bandai's 1998 Carddass and promos, the Konami OCG from 4 February 1999, the theatrical Starter Box, stainless steel tournament prizes, Tokyo Dome 1999, magazine prizes, game bonus cards, telecards, Toei VHS and early toys.
+- [JA] [アキラ コレクタブルハブ：漫画、テレカ、VHS、レーザーディスク](https://cardtimecapsule.com/ja/franchises/akira/)
 - [JA] [アタリ本体・コンピュータ・ブランド史特集](https://cardtimecapsule.com/ja/franchises/atari/)
 - [JA] [バック・トゥ・ザ・フューチャー コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/back-to-the-future/)
 - [JA] [バットマン コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/batman/)
 - [JA] [キャベツ畑人形 コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/cabbage-patch-kids/)
+- [JA] [クロノ・トリガー コレクタブルハブ：プリズムカード、テレカ、箱、サウンドトラック](https://cardtimecapsule.com/ja/franchises/chrono-trigger/)
+- [JA] [カウボーイビバップ コレクターハブ：カードダスマスターズ、テレカ、映像ソフト、レコード](https://cardtimecapsule.com/ja/franchises/cowboy-bebop/)
 - [JA] [鬼滅の刃 カードとコレクション特集](https://cardtimecapsule.com/ja/franchises/demon-slayer/)
 - [JA] [名探偵コナン コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/detective-conan/)
 - [JA] [デジモン コレクタブルまとめ：育成ゲーム、カード、アニメ](https://cardtimecapsule.com/ja/franchises/digimon/)
 - [JA] [ドラゴンボールのヴィンテージカードダスとコレクション特集](https://cardtimecapsule.com/ja/franchises/dragon-ball/)
 - [JA] [新世紀エヴァンゲリオン カードとコレクション特集](https://cardtimecapsule.com/ja/franchises/evangelion/)
 - [JA] [ファイナルファンタジー コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/final-fantasy/)
+- [JA] [ガーベッジペイルキッズ コレクタブルハブ：シリーズ1ステッカー、海外版、映画、アニメ](https://cardtimecapsule.com/ja/franchises/garbage-pail-kids/)
 - [JA] [ゴーストバスターズ カードとコレクション特集](https://cardtimecapsule.com/ja/franchises/ghostbusters/)
 - [JA] [機動戦士ガンダム カードとコレクション特集](https://cardtimecapsule.com/ja/franchises/gundam/)
 - [JA] [ハリー・ポッター コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/harry-potter/)
+- [JA] [ハローキティ コレクタブルハブ：最初のプチパース、いちご新聞、テレカ、ファミコン](https://cardtimecapsule.com/ja/franchises/hello-kitty/)
 - [JA] [ジュラシック・パーク カードとコレクション特集](https://cardtimecapsule.com/ja/franchises/jurassic-park/)
 - [JA] [星のカービィ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/kirby/)
+- [JA] [マジック：ザ・ギャザリング コレクターハブ：アルファ、ベータ、初期エキスパンションと記録](https://cardtimecapsule.com/ja/franchises/magic-the-gathering/)
 - [JA] [マーベルのヴィンテージ トレーディングカード特集](https://cardtimecapsule.com/ja/franchises/marvel/)
+- [JA] [マスターズ・オブ・ザ・ユニバース コレクタブルハブ：ヒーマンのフィギュア、ミニコミック、カード、VHS](https://cardtimecapsule.com/ja/franchises/masters-of-the-universe/)
 - [JA] [ロックマン コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/mega-man/)
 - [JA] [メタルギア コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/metal-gear/)
 - [JA] [NARUTO コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/naruto/)
@@ -344,7 +461,9 @@
 - [JA] [らんま1/2 コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/ranma/)
 - [JA] [バイオハザード コレクション特集](https://cardtimecapsule.com/ja/franchises/resident-evil/)
 - [JA] [美少女戦士セーラームーン ヴィンテージカードとコレクション特集](https://cardtimecapsule.com/ja/franchises/sailor-moon/)
+- [JA] [聖闘士星矢 コレクタブルハブ：カードダス、テレカ、聖衣、VHS](https://cardtimecapsule.com/ja/franchises/saint-seiya/)
 - [JA] [セガ本体・ハード・ブランド史特集](https://cardtimecapsule.com/ja/franchises/sega/)
+- [JA] [スラムダンクのヴィンテージコレクション特集：1990年ジャンプ、カードダス、テレカ、日本限定ゲーム](https://cardtimecapsule.com/ja/franchises/slam-dunk/)
 - [JA] [ソニック・ザ・ヘッジホッグ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/sonic/)
 - [JA] [スタートレック カードとコレクション特集](https://cardtimecapsule.com/ja/franchises/star-trek/)
 - [JA] [スター・ウォーズのヴィンテージカードとコレクション特集](https://cardtimecapsule.com/ja/franchises/star-wars/)
@@ -358,23 +477,31 @@
 - [JA] [ザ・シンプソンズ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/simpsons/)
 - [JA] [トランスフォーマー G1 カードとコレクション特集](https://cardtimecapsule.com/ja/franchises/transformers/)
 - [JA] [Xbox本体・限定版・ブランド史特集](https://cardtimecapsule.com/ja/franchises/xbox/)
+- [JA] [幽☆遊☆白書のヴィンテージコレクション特集：1990年ジャンプ、カードダス、テレカ、日本限定ゲーム](https://cardtimecapsule.com/ja/franchises/yu-yu-hakusho/)
 - [JA] [遊☆戯☆王 ヴィンテージ バンダイ版とOCGのコレクター特集](https://cardtimecapsule.com/ja/franchises/yu-gi-oh/)
+- [ES] [Hub de coleccionables de Akira: manga, tarjetas telefónicas, VHS y LaserDisc](https://cardtimecapsule.com/es/franchises/akira/)
 - [ES] [Centro Atari: consolas, ordenadores e historia de la marca](https://cardtimecapsule.com/es/franchises/atari/)
 - [ES] [Coleccionables de Regreso al futuro](https://cardtimecapsule.com/es/franchises/back-to-the-future/)
 - [ES] [Coleccionables de Batman](https://cardtimecapsule.com/es/franchises/batman/)
 - [ES] [Coleccionables de Cabbage Patch Kids](https://cardtimecapsule.com/es/franchises/cabbage-patch-kids/)
+- [ES] [Hub de coleccionables de Chrono Trigger: cartas prism, tarjetas telefónicas, cajas y banda sonora](https://cardtimecapsule.com/es/franchises/chrono-trigger/)
+- [ES] [Centro de coleccionismo de Cowboy Bebop: Carddass Masters, tarjetas telefónicas, vídeo y vinilos](https://cardtimecapsule.com/es/franchises/cowboy-bebop/)
 - [ES] [Demon Slayer: cartas y coleccionables](https://cardtimecapsule.com/es/franchises/demon-slayer/)
 - [ES] [Coleccionables de Detective Conan](https://cardtimecapsule.com/es/franchises/detective-conan/)
 - [ES] [Coleccionables de Digimon: mascotas virtuales, cartas y anime](https://cardtimecapsule.com/es/franchises/digimon/)
 - [ES] [Centro de Carddass vintage y coleccionables de Dragon Ball](https://cardtimecapsule.com/es/franchises/dragon-ball/)
 - [ES] [Evangelion: cartas y coleccionables](https://cardtimecapsule.com/es/franchises/evangelion/)
 - [ES] [Coleccionables de Final Fantasy](https://cardtimecapsule.com/es/franchises/final-fantasy/)
+- [ES] [Hub de coleccionables de Garbage Pail Kids: cromos de la Serie 1, ediciones regionales, película y dibujos animados](https://cardtimecapsule.com/es/franchises/garbage-pail-kids/)
 - [ES] [Cazafantasmas: cartas y coleccionables](https://cardtimecapsule.com/es/franchises/ghostbusters/)
 - [ES] [Gundam: cartas y coleccionables](https://cardtimecapsule.com/es/franchises/gundam/)
 - [ES] [Coleccionables de Harry Potter](https://cardtimecapsule.com/es/franchises/harry-potter/)
+- [ES] [Hub de coleccionables de Hello Kitty: primer monedero, Ichigo Shimbun, tarjetas telefónicas y Famicom](https://cardtimecapsule.com/es/franchises/hello-kitty/)
 - [ES] [Parque Jurásico: cartas y coleccionables](https://cardtimecapsule.com/es/franchises/jurassic-park/)
 - [ES] [Coleccionables de Kirby](https://cardtimecapsule.com/es/franchises/kirby/)
+- [ES] [Centro de coleccionismo de Magic: The Gathering: Alpha, Beta, primeras expansiones y récords](https://cardtimecapsule.com/es/franchises/magic-the-gathering/)
 - [ES] [Centro de cartas coleccionables vintage de Marvel](https://cardtimecapsule.com/es/franchises/marvel/)
+- [ES] [Hub de coleccionables de Masters of the Universe: figuras de He-Man, minicómics, cartas y VHS](https://cardtimecapsule.com/es/franchises/masters-of-the-universe/)
 - [ES] [Coleccionables de Mega Man](https://cardtimecapsule.com/es/franchises/mega-man/)
 - [ES] [Coleccionables de Metal Gear](https://cardtimecapsule.com/es/franchises/metal-gear/)
 - [ES] [Coleccionables de Naruto](https://cardtimecapsule.com/es/franchises/naruto/)
@@ -388,7 +515,9 @@
 - [ES] [Coleccionables de Ranma 1/2](https://cardtimecapsule.com/es/franchises/ranma/)
 - [ES] [Resident Evil (Biohazard): coleccionables](https://cardtimecapsule.com/es/franchises/resident-evil/)
 - [ES] [Sailor Moon: cartas y coleccionables vintage](https://cardtimecapsule.com/es/franchises/sailor-moon/)
+- [ES] [Hub de coleccionables de Saint Seiya: Carddass, tarjetas telefónicas, Saint Cloth y VHS](https://cardtimecapsule.com/es/franchises/saint-seiya/)
 - [ES] [Centro Sega: consolas, hardware e historia de la marca](https://cardtimecapsule.com/es/franchises/sega/)
+- [ES] [Centro de coleccionables vintage de Slam Dunk: Jump 1990, Carddass, tarjetas telefónicas y juegos solo para Japón](https://cardtimecapsule.com/es/franchises/slam-dunk/)
 - [ES] [Coleccionables de Sonic the Hedgehog](https://cardtimecapsule.com/es/franchises/sonic/)
 - [ES] [Star Trek: cartas y coleccionables](https://cardtimecapsule.com/es/franchises/star-trek/)
 - [ES] [Centro de cartas vintage y coleccionables de Star Wars](https://cardtimecapsule.com/es/franchises/star-wars/)
@@ -402,23 +531,31 @@
 - [ES] [Coleccionables de Los Simpson](https://cardtimecapsule.com/es/franchises/simpsons/)
 - [ES] [Transformers G1: cartas y coleccionables](https://cardtimecapsule.com/es/franchises/transformers/)
 - [ES] [Centro Xbox: consolas, ediciones limitadas y marca](https://cardtimecapsule.com/es/franchises/xbox/)
+- [ES] [Centro de coleccionables vintage de Yu Yu Hakusho: Jump 1990, Carddass, tarjetas telefónicas y juegos solo para Japón](https://cardtimecapsule.com/es/franchises/yu-yu-hakusho/)
 - [ES] [Centro para coleccionistas de Yu-Gi-Oh! vintage: Bandai y OCG](https://cardtimecapsule.com/es/franchises/yu-gi-oh/)
+- [FR] [Hub des objets de collection Akira : manga, télécartes, VHS et LaserDisc](https://cardtimecapsule.com/fr/franchises/akira/)
 - [FR] [Hub Atari : consoles, ordinateurs et histoire de la marque](https://cardtimecapsule.com/fr/franchises/atari/)
 - [FR] [Objets de collection Retour vers le futur](https://cardtimecapsule.com/fr/franchises/back-to-the-future/)
 - [FR] [Objets de collection Batman](https://cardtimecapsule.com/fr/franchises/batman/)
 - [FR] [Objets de collection Cabbage Patch Kids](https://cardtimecapsule.com/fr/franchises/cabbage-patch-kids/)
+- [FR] [Hub de collection Chrono Trigger : cartes prism, télécartes, boîtes et bande originale](https://cardtimecapsule.com/fr/franchises/chrono-trigger/)
+- [FR] [Hub collection Cowboy Bebop : Carddass Masters, télécartes, vidéo et vinyles](https://cardtimecapsule.com/fr/franchises/cowboy-bebop/)
 - [FR] [Demon Slayer : cartes et objets de collection](https://cardtimecapsule.com/fr/franchises/demon-slayer/)
 - [FR] [Objets de collection Détective Conan](https://cardtimecapsule.com/fr/franchises/detective-conan/)
 - [FR] [Objets de collection Digimon : animaux virtuels, cartes et anime](https://cardtimecapsule.com/fr/franchises/digimon/)
 - [FR] [Hub des Carddass vintage et objets de collection Dragon Ball](https://cardtimecapsule.com/fr/franchises/dragon-ball/)
 - [FR] [Evangelion : cartes et objets de collection](https://cardtimecapsule.com/fr/franchises/evangelion/)
 - [FR] [Objets de collection Final Fantasy](https://cardtimecapsule.com/fr/franchises/final-fantasy/)
+- [FR] [Hub collector Garbage Pail Kids : stickers de la Série 1, éditions régionales, film et dessin animé](https://cardtimecapsule.com/fr/franchises/garbage-pail-kids/)
 - [FR] [Ghostbusters : cartes et objets de collection](https://cardtimecapsule.com/fr/franchises/ghostbusters/)
 - [FR] [Gundam : cartes et objets de collection](https://cardtimecapsule.com/fr/franchises/gundam/)
 - [FR] [Objets de collection Harry Potter](https://cardtimecapsule.com/fr/franchises/harry-potter/)
+- [FR] [Hub collector Hello Kitty : premier porte-monnaie, Ichigo Shimbun, télécartes et Famicom](https://cardtimecapsule.com/fr/franchises/hello-kitty/)
 - [FR] [Jurassic Park : cartes et objets de collection](https://cardtimecapsule.com/fr/franchises/jurassic-park/)
 - [FR] [Objets de collection Kirby](https://cardtimecapsule.com/fr/franchises/kirby/)
+- [FR] [Hub collection Magic: The Gathering : Alpha, Beta, premières extensions et records](https://cardtimecapsule.com/fr/franchises/magic-the-gathering/)
 - [FR] [Hub des cartes à collectionner Marvel vintage](https://cardtimecapsule.com/fr/franchises/marvel/)
+- [FR] [Hub de collection Masters of the Universe : figurines Musclor, mini-comics, cartes et VHS](https://cardtimecapsule.com/fr/franchises/masters-of-the-universe/)
 - [FR] [Objets de collection Mega Man](https://cardtimecapsule.com/fr/franchises/mega-man/)
 - [FR] [Objets de collection Metal Gear](https://cardtimecapsule.com/fr/franchises/metal-gear/)
 - [FR] [Objets de collection Naruto](https://cardtimecapsule.com/fr/franchises/naruto/)
@@ -432,7 +569,9 @@
 - [FR] [Objets de collection Ranma 1/2](https://cardtimecapsule.com/fr/franchises/ranma/)
 - [FR] [Resident Evil (Biohazard) : objets de collection](https://cardtimecapsule.com/fr/franchises/resident-evil/)
 - [FR] [Sailor Moon : cartes et objets de collection vintage](https://cardtimecapsule.com/fr/franchises/sailor-moon/)
+- [FR] [Hub des objets de collection Saint Seiya : Carddass, télécartes, Saint Cloth et VHS](https://cardtimecapsule.com/fr/franchises/saint-seiya/)
 - [FR] [Hub Sega : consoles, matériel et histoire de la marque](https://cardtimecapsule.com/fr/franchises/sega/)
+- [FR] [Hub des objets de collection vintage Slam Dunk : Jump 1990, Carddass, télécartes et jeux réservés au Japon](https://cardtimecapsule.com/fr/franchises/slam-dunk/)
 - [FR] [Objets de collection Sonic the Hedgehog](https://cardtimecapsule.com/fr/franchises/sonic/)
 - [FR] [Star Trek : cartes et objets de collection](https://cardtimecapsule.com/fr/franchises/star-trek/)
 - [FR] [Hub des cartes vintage et objets de collection Star Wars](https://cardtimecapsule.com/fr/franchises/star-wars/)
@@ -446,6 +585,7 @@
 - [FR] [Objets de collection Les Simpson](https://cardtimecapsule.com/fr/franchises/simpsons/)
 - [FR] [Transformers G1 : cartes et objets de collection](https://cardtimecapsule.com/fr/franchises/transformers/)
 - [FR] [Hub Xbox : consoles, éditions limitées et marque](https://cardtimecapsule.com/fr/franchises/xbox/)
+- [FR] [Hub des objets de collection vintage Yu Yu Hakusho : Jump 1990, Carddass, télécartes et jeux réservés au Japon](https://cardtimecapsule.com/fr/franchises/yu-yu-hakusho/)
 - [FR] [Hub des collectionneurs Yu-Gi-Oh! vintage : Bandai et OCG](https://cardtimecapsule.com/fr/franchises/yu-gi-oh/)
 
 ## Fake Spotting & Authentication
