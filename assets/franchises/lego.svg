@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="LEGO collector archive banner">
+  <defs>
+    <linearGradient id="bg-lego" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="55%" stop-color="#0d0f13"/>
+      <stop offset="100%" stop-color="#141822"/>
+    </linearGradient>
+    <pattern id="grid-lego" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-lego" cx="76%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#e3000b" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#f5c542" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brick-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff3b3f"/>
+      <stop offset="100%" stop-color="#d01012"/>
+    </linearGradient>
+    <linearGradient id="brick-left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b80d10"/>
+      <stop offset="100%" stop-color="#7d0709"/>
+    </linearGradient>
+    <linearGradient id="brick-right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0161a"/>
+      <stop offset="100%" stop-color="#9e0a0c"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-lego)"/>
+  <rect width="640" height="360" fill="url(#grid-lego)"/>
+  <rect x="0" y="0" width="214" height="4" fill="#c07e26"/>
+  <rect x="214" y="0" width="213" height="4" fill="#0099cb"/>
+  <rect x="427" y="0" width="213" height="4" fill="#d0001b"/>
+  <rect width="640" height="360" fill="url(#glow-lego)"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="36" y="42" width="126" height="26" rx="13" fill="#151820" stroke="#f5c542" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="99" y="59" text-anchor="middle" fill="#f5c542" font-size="11.5" font-weight="700" letter-spacing="1.4">DEBUT 1932</text>
+    <text x="36" y="108" fill="#9aa2b1" font-size="11" font-weight="700" letter-spacing="2.2">TIME CAPSULE · MILESTONE</text>
+    <text x="36" y="166" fill="#ffffff" font-size="44" font-weight="800" letter-spacing="-0.6">LEGO</text>
+    <rect x="36" y="186" width="56" height="3" rx="1.5" fill="#e3000b"/>
+    <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">BRICKS · MINIFIGURES · SETS</text>
+    <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
+  </g>
+  <g transform="translate(490, 147) scale(1.18)" data-emblem-center-y="147">
+    <!-- Isometric 2x2 iconic collector brick emblem -->
+    <polygon points="0,-34 62,-2 0,30 -62,-2" fill="url(#brick-top)" stroke="#ff7a7d" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="-62,-2 0,30 0,72 -62,40" fill="url(#brick-left)" stroke="#ff6b6e" stroke-opacity="0.55" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="62,-2 0,30 0,72 62,40" fill="url(#brick-right)" stroke="#ff6b6e" stroke-opacity="0.55" stroke-width="1.4" stroke-linejoin="round"/>
+    <!-- Back stud -->
+    <path d="M-15,-22 L-15,-34 A15,8 0 0 1 15,-34 L15,-22 A15,8 0 0 1 -15,-22 Z" fill="#c91013" stroke="#ff7a7d" stroke-width="1.3"/>
+    <ellipse cx="0" cy="-34" rx="15" ry="8" fill="#ff474b" stroke="#ff9698" stroke-width="1.4"/>
+    <!-- Left stud -->
+    <path d="M-45,-6 L-45,-18 A15,8 0 0 1 -15,-18 L-15,-6 A15,8 0 0 1 -45,-6 Z" fill="#b80d10" stroke="#ff7a7d" stroke-width="1.3"/>
+    <ellipse cx="-30" cy="-18" rx="15" ry="8" fill="#ff474b" stroke="#ff9698" stroke-width="1.4"/>
+    <!-- Right stud -->
+    <path d="M15,-6 L15,-18 A15,8 0 0 1 45,-18 L45,-6 A15,8 0 0 1 15,-6 Z" fill="#d41417" stroke="#ff7a7d" stroke-width="1.3"/>
+    <ellipse cx="30" cy="-18" rx="15" ry="8" fill="#ff474b" stroke="#ff9698" stroke-width="1.4"/>
+    <!-- Front stud -->
+    <path d="M-15,10 L-15,-2 A15,8 0 0 1 15,-2 L15,10 A15,8 0 0 1 -15,10 Z" fill="#c91013" stroke="#ff7a7d" stroke-width="1.3"/>
+    <ellipse cx="0" cy="-2" rx="15" ry="8" fill="#ff5256" stroke="#ffaaac" stroke-width="1.4"/>
+    <!-- Subtle gold collector sparkle accents -->
+    <circle cx="58" cy="-36" r="2.6" fill="#f5c542" fill-opacity="0.85"/>
+    <circle cx="-58" cy="48" r="2.2" fill="#f5c542" fill-opacity="0.72"/>
+  </g>
+</svg>
