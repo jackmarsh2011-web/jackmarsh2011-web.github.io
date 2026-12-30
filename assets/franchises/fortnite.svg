@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Fortnite collector archive banner">
+  <defs>
+    <linearGradient id="bg-fortnite" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="55%" stop-color="#0d0f13"/>
+      <stop offset="100%" stop-color="#141822"/>
+    </linearGradient>
+    <pattern id="grid-fortnite" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-fortnite" cx="76%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#7b4fd6" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#2aa7e0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="llama-body-fn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4c95d"/>
+      <stop offset="55%" stop-color="#e58bb8"/>
+      <stop offset="100%" stop-color="#8b5fd6"/>
+    </linearGradient>
+    <linearGradient id="llama-pack-fn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2aa7e0"/>
+      <stop offset="100%" stop-color="#1d6fa8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-fortnite)"/>
+  <rect width="640" height="360" fill="url(#grid-fortnite)"/>
+  <rect x="0" y="0" width="214" height="4" fill="#c07e26"/>
+  <rect x="214" y="0" width="213" height="4" fill="#0099cb"/>
+  <rect x="427" y="0" width="213" height="4" fill="#d0001b"/>
+  <rect width="640" height="360" fill="url(#glow-fortnite)"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="36" y="42" width="126" height="26" rx="13" fill="#151820" stroke="#9b7bea" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="99" y="59" text-anchor="middle" fill="#b9a3f2" font-size="11.5" font-weight="700" letter-spacing="1.4">DEBUT 2017</text>
+    <text x="36" y="108" fill="#9aa2b1" font-size="11" font-weight="700" letter-spacing="2.2">TIME CAPSULE · ARCHIVE HUB</text>
+    <text x="36" y="166" fill="#ffffff" font-size="40" font-weight="800" letter-spacing="-0.6">Fortnite</text>
+    <rect x="36" y="186" width="56" height="3" rx="1.5" fill="#9b7bea"/>
+    <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">CARDS · DISCS · CONSOLES</text>
+    <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
+  </g>
+  <g transform="translate(490, 150)" data-emblem-center-y="150">
+    <circle cx="0" cy="0" r="104" fill="none" stroke="#9b7bea" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="0" cy="0" r="86" fill="none" stroke="#2aa7e0" stroke-opacity="0.35" stroke-width="1.6"/>
+    <g transform="translate(2, 4)">
+      <rect x="-40" y="40" width="13" height="34" rx="3" fill="#c96aa0" stroke="#f3b6d6" stroke-width="1.2"/>
+      <rect x="-16" y="40" width="13" height="34" rx="3" fill="#b85f96" stroke="#f3b6d6" stroke-width="1.2"/>
+      <rect x="14" y="40" width="13" height="34" rx="3" fill="#8b5fd6" stroke="#c3adf5" stroke-width="1.2"/>
+      <rect x="34" y="40" width="13" height="32" rx="3" fill="#7b4fd6" stroke="#c3adf5" stroke-width="1.2"/>
+      <rect x="-56" y="-4" width="12" height="18" rx="4" fill="#e58bb8" stroke="#f6c6df" stroke-width="1.2"/>
+      <rect x="-48" y="-10" width="92" height="54" rx="8" fill="url(#llama-body-fn)" stroke="#f6d98a" stroke-width="1.8"/>
+      <rect x="-22" y="-16" width="44" height="26" rx="5" fill="url(#llama-pack-fn)" stroke="#7fd0f5" stroke-width="1.4"/>
+      <rect x="-14" y="-8" width="28" height="4" rx="2" fill="#f4c95d" fill-opacity="0.9"/>
+      <rect x="26" y="-62" width="24" height="62" rx="6" fill="url(#llama-body-fn)" stroke="#f6d98a" stroke-width="1.6"/>
+      <rect x="22" y="-80" width="52" height="28" rx="7" fill="#f0c36a" stroke="#f9e2a4" stroke-width="1.6"/>
+      <rect x="62" y="-72" width="16" height="16" rx="4" fill="#e9b25a" stroke="#f9e2a4" stroke-width="1.3"/>
+      <circle cx="72" cy="-64" r="1.8" fill="#3a2410"/>
+      <rect x="26" y="-98" width="9" height="22" rx="4" fill="#e58bb8" stroke="#f6c6df" stroke-width="1.2"/>
+      <rect x="40" y="-98" width="9" height="22" rx="4" fill="#d97cae" stroke="#f6c6df" stroke-width="1.2"/>
+      <rect x="40" y="-73" width="7" height="7" rx="1.5" fill="#1a1226"/>
+      <rect x="-44" y="34" width="84" height="6" rx="2" fill="#2aa7e0" fill-opacity="0.85"/>
+    </g>
+    <circle cx="70" cy="-66" r="2.6" fill="#f5c542" fill-opacity="0.85"/>
+    <circle cx="-72" cy="64" r="2.2" fill="#7fd0f5" fill-opacity="0.8"/>
+  </g>
+</svg>

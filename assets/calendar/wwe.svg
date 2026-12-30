@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="WWF / WWE collector archive banner">
+  <defs>
+    <linearGradient id="bg-wwe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="55%" stop-color="#0d0f13"/>
+      <stop offset="100%" stop-color="#141822"/>
+    </linearGradient>
+    <pattern id="grid-wwe" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-wwe" cx="76%" cy="41%" r="42%">
+      <stop offset="0%" stop-color="#e2b43b" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#d0001b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold-plate-wwe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7de88"/>
+      <stop offset="50%" stop-color="#d8a22a"/>
+      <stop offset="100%" stop-color="#9e6d14"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-wwe)"/>
+  <rect width="640" height="360" fill="url(#grid-wwe)"/>
+  <rect x="0" y="0" width="214" height="4" fill="#c07e26"/>
+  <rect x="214" y="0" width="213" height="4" fill="#0099cb"/>
+  <rect x="427" y="0" width="213" height="4" fill="#d0001b"/>
+  <rect width="640" height="360" fill="url(#glow-wwe)"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="36" y="42" width="126" height="26" rx="13" fill="#151820" stroke="#e2b43b" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="99" y="59" text-anchor="middle" fill="#e2b43b" font-size="11.5" font-weight="700" letter-spacing="1.4">DEBUT 1984</text>
+    <text x="36" y="108" fill="#9aa2b1" font-size="11" font-weight="700" letter-spacing="2.2">TIME CAPSULE · ARCHIVE HUB</text>
+    <text x="36" y="166" fill="#ffffff" font-size="38" font-weight="800" letter-spacing="-0.6">WWF / WWE</text>
+    <rect x="36" y="186" width="56" height="3" rx="1.5" fill="#e2b43b"/>
+    <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">LJN · HASBRO · JAKKS · MATTEL</text>
+    <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
+  </g>
+  <!-- Right column: standalone emblem, championship belt and ring motif, centred at y=147 -->
+  <g data-emblem-center="490,147">
+    <circle cx="490" cy="147" r="104" fill="none" stroke="#e2b43b" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="490" cy="147" r="86" fill="none" stroke="#d0001b" stroke-opacity="0.45" stroke-width="2"/>
+    <!-- Belt leather strap -->
+    <path d="M 384 128 L 596 128 L 588 166 L 392 166 Z" fill="#181b22" stroke="#4c5566" stroke-width="2"/>
+    <!-- Left and right side plates -->
+    <rect x="406" y="131" width="32" height="32" rx="6" fill="url(#gold-plate-wwe)" stroke="#fff3c4" stroke-width="1.2"/>
+    <circle cx="422" cy="147" r="7" fill="#141822" stroke="#f7de88" stroke-width="1.2"/>
+    <rect x="542" y="131" width="32" height="32" rx="6" fill="url(#gold-plate-wwe)" stroke="#fff3c4" stroke-width="1.2"/>
+    <circle cx="558" cy="147" r="7" fill="#141822" stroke="#f7de88" stroke-width="1.2"/>
+    <!-- Main championship centre plate -->
+    <path d="M 452 104 L 490 92 L 528 104 L 538 147 L 522 192 L 490 202 L 458 192 L 442 147 Z" fill="url(#gold-plate-wwe)" stroke="#fff3c4" stroke-width="2"/>
+    <!-- Winged motif inside plate -->
+    <path d="M 456 124 L 490 112 L 524 124 L 516 138 L 490 130 L 464 138 Z" fill="#141822" fill-opacity="0.88"/>
+    <!-- Central globe -->
+    <circle cx="490" cy="153" r="19" fill="#0099cb" stroke="#fff3c4" stroke-width="1.8"/>
+    <ellipse cx="490" cy="153" rx="9" ry="19" fill="none" stroke="#fff3c4" stroke-opacity="0.7" stroke-width="1.2"/>
+    <line x1="471" y1="153" x2="509" y2="153" stroke="#fff3c4" stroke-opacity="0.7" stroke-width="1.2"/>
+    <!-- Crown star -->
+    <polygon points="490,101 493,108 500,108 494,113 496,120 490,116 484,120 486,113 480,108 487,108" fill="#d0001b" stroke="#fff3c4" stroke-width="0.8"/>
+  </g>
+</svg>
