@@ -10,6 +10,9 @@
 ## Collector Guides
 
 - [Panini Fortnite Series 1 Cards (2019): Parallels, Values & Fakes](https://cardtimecapsule.com/guides/panini-fortnite-series-1-2019-guide/): Panini Fortnite Series 1 (2019) guide: Hobby and Mega Box parallels, Crystal Shard and Holofoil, P1 to P9 promos, auction values and fake checks.
+- [Masaki Pokémon Promos: 1999 Communication Evolution Campaign](https://cardtimecapsule.com/guides/masaki-promos-communication-evolution-campaign-guide/): Masaki Pokémon promos guide: the 1998 to 1999 Communication Evolution mail-in for holo Alakazam, Gengar, Golem, Machamp and Omastar, Bill's PC, the reported distribution and dated auction sales.
+- [Japanese Pokémon Promo Cards: CoroCoro, ANA and Pokémon Center Exclusives](https://cardtimecapsule.com/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/): How to identify early Japanese Pokémon promo cards: the 1996 CoroCoro Pikachu and Jigglypuff, the 1998 and 1999 ANA cards, Pokémon Center telecards, Fan Club GET Points promos and Hama-chan's Slowking.
+- [Japanese Pokémon Expansion Sheets: 1998 Vending Cards Guide](https://cardtimecapsule.com/guides/japanese-pokemon-expansion-sheets-1998-vending-guide/): Japanese Pokémon Expansion Sheets guide: the ¥100 Bandai Jumbo Carddass vending sheets, Series 1 Blue, Series 2 Red and Series 3 Green, all 125 cards, and intact vs peeled sheets.
 - [First Minecraft Collectibles: 2015 JINX Cards, LEGO & MINECON](https://cardtimecapsule.com/guides/first-minecraft-collectibles-guide/): First Minecraft collectibles guide: 2015 JINX sticker cards, Mattel DJY41, LEGO CUUSOO 21102, 2014 minifigure sets, MINECON mousepad and fake spotting.
 - [Soccer & Football Rookie Cards: Messi, Ronaldo, Pelé & Yamal](https://cardtimecapsule.com/guides/football-rookie-cards-messi-ronaldo-yamal-guide/): Football and soccer rookie cards guide: 1958 Pelé #635, Ronaldo Mega Craques #137, Messi Megacracks #71bis, Mbappé & Lamine Yamal #108bis PSA values.
 - [How to Spot Fake Sports Cards: Real vs Fake Checklist](https://cardtimecapsule.com/guides/sports-cards-fake-spotting-guide/): How to spot fake sports cards across baseball, NBA, NFL, soccer and F1: CMYK print dots, trimmed edges, fake autographs, patch swaps, tampered slabs and key rookie checklists.
@@ -74,7 +77,6 @@
 - [Kirby e-Reader Prize Card and the $10,600 Sale](https://cardtimecapsule.com/guides/kirby-ereader-prize-card-e3-2002-guide/): The Kirby e-Reader prize card handed out in blind promo packs at E3 2002, its no-prize, second-prize and first-prize variants, the surviving first-prize card sold on eBay for 10,600 dollars in July 2021, and why a front photo cannot prove the prize tier.
 - [Jurassic Park Cards: Topps 1993 Series 1, Gold and Kenner Inserts](https://cardtimecapsule.com/guides/jurassic-park-topps-1993-cards-guide/): Topps Jurassic Park 1993 Series 1, Series 2 and the separate Gold set, Kenner toy insert cards, Merlin stickers, The Lost World 1997, phone cards and fake checks.
 - [Japanese Telecards Guide: How to Tell If a Telecard Is Unused, and How to Spot Fakes](https://cardtimecapsule.com/guides/japanese-telecards-unused-fake-guide/): How to tell if a Japanese telephone card (telecard) is unused, what 50 and 105 units mean, how to read the back code, and the tells that separate genuine NTT cards from altered, reprinted or fake ones.
-- [Japanese Pokémon Promo Cards: CoroCoro, ANA and Pokémon Center Exclusives](https://cardtimecapsule.com/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/): How to identify early Japanese Pokémon promo cards: the October 1996 CoroCoro Pikachu and Jigglypuff, later CoroCoro prints, the 1998 and 1999 ANA cards, and Pokémon Center items that are telephone cards rather than TCG promos.
 - [Japanese OCG Rarities and Eye of Anubis Fakes](https://cardtimecapsule.com/guides/japanese-yu-gi-oh-ocg-rarities-eye-of-anubis-guide/): Japanese Yu-Gi-Oh! OCG rarity timeline from Vol.1 Ultra Rares in February 1999 to Secret Rares in Vol.3 and Parallel cards in Vol.5, plus when the Eye of Anubis hologram arrived and how to check fakes.
 - [Japanese Collector Card Eras: Menko to Carddass](https://cardtimecapsule.com/guides/japanese-card-eras-menko-to-carddass/): A dated tour of Japanese cards: menko, dagashiya bromides, Calbee snack cards, telephone cards, Bandai Carddass, Amada PP and prepaid cards.
 - [How to Spot Reproduction NES and Famicom Games](https://cardtimecapsule.com/guides/reproduction-nes-famicom-games-guide/): Check labels, product codes, screws, shells and circuit boards to separate genuine NES and Famicom cartridges from repros and bootlegs.
@@ -116,6 +118,9 @@
 ## Localized Collector Guides (JA / ES / FR)
 
 - [JA] [Panini Fortnite Series 1カード（2019年）：パラレル・相場・偽物](https://cardtimecapsule.com/ja/guides/panini-fortnite-series-1-2019-guide/)
+- [JA] [マサキプロモ：1999年の通信進化キャンペーン完全ガイド](https://cardtimecapsule.com/ja/guides/masaki-promos-communication-evolution-campaign-guide/)
+- [JA] [日本語版ポケモンのプロモカード: コロコロ、ANA、ポケモンセンター限定](https://cardtimecapsule.com/ja/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/)
+- [JA] [ポケモンカード拡張シート：1998年の自販機カード完全ガイド](https://cardtimecapsule.com/ja/guides/japanese-pokemon-expansion-sheets-1998-vending-guide/)
 - [JA] [最初のマインクラフト コレクティブル：2015年JINXカード、レゴ、MINECON](https://cardtimecapsule.com/ja/guides/first-minecraft-collectibles-guide/)
 - [JA] [サッカールーキーカード完全ガイド：ペレ・メッシ・ロナウド・ヤマル相場](https://cardtimecapsule.com/ja/guides/football-rookie-cards-messi-ronaldo-yamal-guide/)
 - [JA] [スポーツカード偽物見分け方：本物と偽物の完全チェックガイド](https://cardtimecapsule.com/ja/guides/sports-cards-fake-spotting-guide/)
@@ -180,7 +185,6 @@
 - [JA] [カービィのカードeリーダー賞品カードと10,600ドルの落札](https://cardtimecapsule.com/ja/guides/kirby-ereader-prize-card-e3-2002-guide/)
 - [JA] [ジュラシック・パークのカード: Topps 1993年シリーズ1、ゴールド、ケナーの封入カード](https://cardtimecapsule.com/ja/guides/jurassic-park-topps-1993-cards-guide/)
 - [JA] [日本のテレホンカード未使用判別・偽物見分け方ガイド](https://cardtimecapsule.com/ja/guides/japanese-telecards-unused-fake-guide/)
-- [JA] [日本語版ポケモンのプロモカード: コロコロ、ANA、ポケモンセンター限定](https://cardtimecapsule.com/ja/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/)
 - [JA] [日本語版OCGのレアリティとアヌビスの目の偽物](https://cardtimecapsule.com/ja/guides/japanese-yu-gi-oh-ocg-rarities-eye-of-anubis-guide/)
 - [JA] [日本のコレクションカード史: めんこからカードダスまで](https://cardtimecapsule.com/ja/guides/japanese-card-eras-menko-to-carddass/)
 - [JA] [NES・ファミコンの複製カセットの見分け方](https://cardtimecapsule.com/ja/guides/reproduction-nes-famicom-games-guide/)
@@ -219,6 +223,9 @@
 - [JA] [ヴィンテージ・レトロゲーム & VHS未開封・初版チェックガイド](https://cardtimecapsule.com/ja/guides/vintage-retro-game-vhs-collector-guide/)
 - [JA] [Time Capsule コレクター用語集・リファレンスハブ](https://cardtimecapsule.com/ja/guides/collector-glossary-reference-hub/)
 - [ES] [Cartas Panini Fortnite Series 1 (2019): Paralelas, Valores y Falsas](https://cardtimecapsule.com/es/guides/panini-fortnite-series-1-2019-guide/)
+- [ES] [Promos Masaki de Pokémon: campaña Comunicación Evolución de 1999](https://cardtimecapsule.com/es/guides/masaki-promos-communication-evolution-campaign-guide/)
+- [ES] [Cartas promo japonesas de Pokémon: CoroCoro, ANA y exclusivas de Pokémon Center](https://cardtimecapsule.com/es/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/)
+- [ES] [Hojas de Expansión Pokémon japonesas: guía de las cartas de 1998](https://cardtimecapsule.com/es/guides/japanese-pokemon-expansion-sheets-1998-vending-guide/)
 - [ES] [Primeros coleccionables de Minecraft: JINX 2015, LEGO y MINECON](https://cardtimecapsule.com/es/guides/first-minecraft-collectibles-guide/)
 - [ES] [Guía Rookies de Fútbol: Pelé, Messi, Ronaldo y Lamine Yamal](https://cardtimecapsule.com/es/guides/football-rookie-cards-messi-ronaldo-yamal-guide/)
 - [ES] [Detectar Cartas Deportivas Falsas: Guía Real vs Fake](https://cardtimecapsule.com/es/guides/sports-cards-fake-spotting-guide/)
@@ -283,7 +290,6 @@
 - [ES] [Carta premio e-Reader de Kirby y la venta de 10.600 dólares](https://cardtimecapsule.com/es/guides/kirby-ereader-prize-card-e3-2002-guide/)
 - [ES] [Cartas de Jurassic Park: Topps 1993 Serie 1, Gold e inserts de Kenner](https://cardtimecapsule.com/es/guides/jurassic-park-topps-1993-cards-guide/)
 - [ES] [Guía de telecards japonesas: cómo saber si están sin usar y detectar falsificaciones](https://cardtimecapsule.com/es/guides/japanese-telecards-unused-fake-guide/)
-- [ES] [Cartas promo japonesas de Pokémon: CoroCoro, ANA y exclusivas de Pokémon Center](https://cardtimecapsule.com/es/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/)
 - [ES] [Rarezas del OCG japonés de Yu-Gi-Oh! y falsos con el Ojo de Anubis](https://cardtimecapsule.com/es/guides/japanese-yu-gi-oh-ocg-rarities-eye-of-anubis-guide/)
 - [ES] [Las eras de las cartas japonesas: de menko a Carddass](https://cardtimecapsule.com/es/guides/japanese-card-eras-menko-to-carddass/)
 - [ES] [Cómo detectar juegos repro de NES y Famicom](https://cardtimecapsule.com/es/guides/reproduction-nes-famicom-games-guide/)
@@ -322,6 +328,9 @@
 - [ES] [Guía rápida de juegos retro y VHS vintage: precintos de fábrica y primeras ediciones](https://cardtimecapsule.com/es/guides/vintage-retro-game-vhs-collector-guide/)
 - [ES] [Glosario y centro de referencia para coleccionistas Time Capsule](https://cardtimecapsule.com/es/guides/collector-glossary-reference-hub/)
 - [FR] [Cartes Panini Fortnite Series 1 (2019) : Parallèles, Cotes et Faux](https://cardtimecapsule.com/fr/guides/panini-fortnite-series-1-2019-guide/)
+- [FR] [Promos Masaki Pokémon : campagne Communication Évolution de 1999](https://cardtimecapsule.com/fr/guides/masaki-promos-communication-evolution-campaign-guide/)
+- [FR] [Cartes promo japonaises Pokémon : CoroCoro, ANA et exclusivités Pokémon Center](https://cardtimecapsule.com/fr/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/)
+- [FR] [Feuilles d'Extension Pokémon japonaises : guide des cartes de 1998](https://cardtimecapsule.com/fr/guides/japanese-pokemon-expansion-sheets-1998-vending-guide/)
 - [FR] [Premiers objets Minecraft : cartes JINX 2015, LEGO et MINECON](https://cardtimecapsule.com/fr/guides/first-minecraft-collectibles-guide/)
 - [FR] [Guide Rookies Football : Pelé, Messi, Ronaldo & Lamine Yamal](https://cardtimecapsule.com/fr/guides/football-rookie-cards-messi-ronaldo-yamal-guide/)
 - [FR] [Anti-Contrefaçon Cartes de Sport : Vrai vs Faux Guide](https://cardtimecapsule.com/fr/guides/sports-cards-fake-spotting-guide/)
@@ -386,7 +395,6 @@
 - [FR] [Carte prix e-Reader Kirby et la vente à 10 600 dollars](https://cardtimecapsule.com/fr/guides/kirby-ereader-prize-card-e3-2002-guide/)
 - [FR] [Cartes Jurassic Park : Topps 1993 Série 1, Gold et inserts Kenner](https://cardtimecapsule.com/fr/guides/jurassic-park-topps-1993-cards-guide/)
 - [FR] [Guide des télécartes japonaises : vérifier l'état neuf et repérer les faux](https://cardtimecapsule.com/fr/guides/japanese-telecards-unused-fake-guide/)
-- [FR] [Cartes promo japonaises Pokémon : CoroCoro, ANA et exclusivités Pokémon Center](https://cardtimecapsule.com/fr/guides/japanese-pokemon-promo-cards-corocoro-ana-pokemon-center-guide/)
 - [FR] [Raretés de l'OCG japonais Yu-Gi-Oh! et faux à l'Œil d'Anubis](https://cardtimecapsule.com/fr/guides/japanese-yu-gi-oh-ocg-rarities-eye-of-anubis-guide/)
 - [FR] [Les âges de la carte japonaise : du menko au Carddass](https://cardtimecapsule.com/fr/guides/japanese-card-eras-menko-to-carddass/)
 - [FR] [Repérer les jeux repro NES et Famicom](https://cardtimecapsule.com/fr/guides/reproduction-nes-famicom-games-guide/)
@@ -429,14 +437,14 @@
 
 - [Akira Collectibles Hub: Manga, Telecards, VHS and LaserDisc](https://cardtimecapsule.com/franchises/akira/): Collector hub for vintage Akira by Katsuhiro Otomo: the 1982 Young Magazine debut, the September 1984 first volume, the 1988 film, Epic Comics, the 1987 telecard, US VHS, the Criterion LaserDisc, Famicom, Symphonic Suite LP and AKIRA CLUB.
 - [All Atari Consoles in Order by Year: 1975 to 2023 Release History](https://cardtimecapsule.com/franchises/atari/): Every Atari console in release order, from the 1975 Sears Pong and 1977 Atari 2600 to the Lynx, Jaguar and 2023 Atari 2600+, with release years and history.
-- [Back to the Future Collectibles Hub](https://cardtimecapsule.com/franchises/back-to-the-future/): Back to the Future from 1985: Japanese telephone cards, Topps cards, the first VHS, soundtrack, DeLorean collectibles and records.
+- [Back to the Future Collectibles Hub: 1985 Firsts & $541k Record](https://cardtimecapsule.com/franchises/back-to-the-future/): Back to the Future collectibles hub: 1985 film and Kellogg's Canada cards, 1986 VHS, 1989 Topps, Japanese telecards, $541k DeLorean and $501k hoverboard records.
 - [Barbie Collectibles Hub: 1959 No. 1 Ponytail, Takara Japan and Silkstone](https://cardtimecapsule.com/franchises/barbie/): Collector hub for vintage and modern Barbie by Mattel: the 1959 No. 1 Ponytail debut, Bild Lilli, Ken, Talking Christie, 1980 Black and Hispanic Barbie, Takara Japan kimonos, Silkstone Fashion Model Collection, first games, VHS, DVD, soundtrack hits and auction records.
 - [Batman Collectibles Hub: 1939 Firsts, 1966 Cards & $2.3M Record](https://cardtimecapsule.com/franchises/batman/): Batman collectibles hub: 1939 Detective Comics #27 ($2.318M record), 1966 Topps Black Bat rookie cards, Corgi Batmobile, 1989 VHS, telecards and recalls.
 - [Cabbage Patch Kids Collectibles Hub](https://cardtimecapsule.com/franchises/cabbage-patch-kids/): Cabbage Patch Kids from 1978: Little People dolls, Coleco and Tsukuda boxes, MSX game, VHS, LP, story cassette and records.
 - [Chrono Trigger Collector Hub: Prism Cards, Telecards, Boxes and Soundtrack](https://cardtimecapsule.com/franchises/chrono-trigger/): Collector hub for Chrono Trigger by Square: the 11 March 1995 Super Famicom debut, the 1995 pre-order prism cards, Japanese telecards, the V Jump Festival 1994 tape, the 3CD soundtrack, the Japan-only PlayStation port and the 2009 European DS release.
 - [Cowboy Bebop Collector Hub: Carddass Masters, Telecards, Home Video and Vinyl](https://cardtimecapsule.com/franchises/cowboy-bebop/): Collector hub for Cowboy Bebop: the 1997 Shooting Star manga, the 1998 TV Tokyo and Wowow broadcasts, Bandai Carddass Masters cards, Japanese telecards, Session #0 home video, the Japan-only PlayStation games, Yoko Kanno soundtracks and vinyl.
 - [Demon Slayer Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/demon-slayer/): Collector hub for Demon Slayer: the 2016 Jump debut, wafer cards, QUO cards, the anime, Gurenge, Mugen Train and the box office records.
-- [Detective Conan Collectibles Hub](https://cardtimecapsule.com/franchises/detective-conan/): Detective Conan from 1994: Shonen Sunday, 1996 Carddass, telephone cards, VHS, Game Boy, film pamphlet and box office records.
+- [Detective Conan Collectibles Hub: 1994 Firsts, Cards & Records](https://cardtimecapsule.com/franchises/detective-conan/): Detective Conan collectibles hub: 5 Jan 1994 Shonen Sunday debut, 1996 Carddass, film telecards and pamphlets, 2024 TCG and ¥15.8B box office record.
 - [Digimon Collectibles Hub: 1997 Virtual Pets, Cards & Records](https://cardtimecapsule.com/franchises/digimon/): Digimon collectibles hub: 1997 Digital Monster virtual pet, 1999 Hyper Colosseum Bo-1 cards, Digivices, telecards, forgotten promos and prize-card sales.
 - [Dragon Ball Vintage Carddass & Collectibles Hub](https://cardtimecapsule.com/franchises/dragon-ball/): Collector hub for vintage Dragon Ball: 1986 Nagasakiya seals, Amada PP cards, 1988 to 1997 Carddass, Jumbo Carddass cinema giveaways, Jump prize cards, telecards, Famicom games, board games and the first VHS tapes.
 - [Evangelion Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/evangelion/): Collector hub for Neon Genesis Evangelion: the 1994 manga debut, 1995 VHS, 1996 Saturn game and Carddass, film telephone cards, Newtype covers and animation cel auction results.
@@ -444,7 +452,7 @@
 - [First One Piece Cards 1998: Vintage Hyper Battle & Telecards](https://cardtimecapsule.com/franchises/one-piece/): The first One Piece card is the January 1998 Weekly Shonen Jump insert. See 1999 Hyper Battle, vintage Japanese telecards, the Ganzack VHS and record sales.
 - [Fortnite Collectibles: Panini Cards, 2017 Discs & Rare Values](https://cardtimecapsule.com/franchises/fortnite/): Fortnite collectibles: 2017 physical discs, Panini's first Fortnite cards (2019) and what they are worth, branded consoles, Monopoly, fake checks and auction records.
 - [Garbage Pail Kids Collectibles Hub: Series 1 Stickers, Regional Sets, Movie and Cartoon](https://cardtimecapsule.com/franchises/garbage-pail-kids/): Collector hub for Garbage Pail Kids by Topps: the 1985 Original Series 1 stickers, Adam Bomb and Nasty Nick, The Garbage Gang in Australia and New Zealand, Bukimi Kun in Japan, Les Crados in France, the 1987 movie VHS, the cartoon that never aired in the US, the IDW comic and auction records.
-- [Ghostbusters Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/ghostbusters/): Collector hub for Ghostbusters: the 1984 film and chart hit, Activision game, 1985 VHS, Kenner Real Ghostbusters toys, 1989 Topps cards and Japanese telephone cards.
+- [Ghostbusters Collectibles Hub: 1984 Firsts, Kenner & Records](https://cardtimecapsule.com/franchises/ghostbusters/): Ghostbusters collectibles hub: 1984 film and C64 game, 1985 VHS, Kenner Real Ghostbusters and 1991 Ecto-Glow toys, 1989 Topps cards, telecards and records.
 - [Gundam Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/gundam/): Collector hub for Gundam: the 1979 TV debut, 1980 Gunpla, SD Gundam Carddass and Knight Gundam, telephone and QUO cards, VHS, Famicom games and sales records.
 - [Harry Potter Collectibles Hub](https://cardtimecapsule.com/franchises/harry-potter/): Harry Potter cards, UK VHS, Time magazine, games, soundtrack and first edition records from 1997 onward.
 - [Hello Kitty Collectibles Hub: First Purse, Ichigo Shimbun, Telecards and Famicom](https://cardtimecapsule.com/franchises/hello-kitty/): Collector hub for Hello Kitty by Sanrio: the 1974 creation by Yuko Shimizu, the March 1975 vinyl puchi purse, Ichigo Shimbun first appearance and first cover, the 1976 US debut, Japanese telephone cards, Sanrio Carnival and Hello Kitty World on Famicom, Sanrio Video VHS, the Sanrio Record EP and luxury records.
@@ -463,7 +471,7 @@
 - [Neo Geo Hardware Hub: AES, MVS, CD and Pocket](https://cardtimecapsule.com/franchises/neo-geo/): SNK Neo Geo hardware from 1990: AES, MVS, Neo Geo CD, CDZ, Pocket and Pocket Color, accessories, brochures and authentication.
 - [Nintendo Hardware, Consoles & Brand Ephemera Hub](https://cardtimecapsule.com/franchises/nintendo/): Nintendo hardware and brand hub: 36 consoles and handhelds from 1977 to 2025, playing card history from 1889 hanafuda to Disney cards, Satellaview, Disk System kiosks, 1990 World Championships carts, Nintendo Power prizes, forgotten collectibles.
 - [PlayStation Hardware, Consoles & Brand Ephemera Hub](https://cardtimecapsule.com/franchises/playstation/): Collector hub for PlayStation hardware: the 1994 launch, PSone, PlayStation 2, PSP, PS3, PS Vita, PS4 and PS5, limited edition consoles and accessories such as the Net Yaroze and PocketStation, the SCE Not For Sale telecard, the Top Secret promo VHS, official magazines, hardware records.
-- [Pokémon Vintage Cards & Collectibles Hub](https://cardtimecapsule.com/franchises/pokemon/): Collector hub for vintage Pokémon: 1996 Bandai Carddass, Base Set and Topsun cards, CoroCoro promos, telephone cards, Pokémon Kids, Tomy figures, Pokémon Center Tokyo, Snap Station stickers, movie pamphlets, playing cards and the Pokémon Mini.
+- [Pokémon Collectibles Hub: 1996 Firsts, Cards & $16.5M Record](https://cardtimecapsule.com/franchises/pokemon/): Pokémon collectibles hub: 1996 Red and Green debut, Carddass and Base Set firsts, CoroCoro promos, telecards, $16.49M Illustrator and $1.375M box records.
 - [Power Rangers and Zyuranger Collectibles Hub](https://cardtimecapsule.com/franchises/power-rangers/): From Japan's 1992 Zyuranger cards to Mighty Morphin Power Rangers: cards, VHS, TV Guide, the Power Morpher, the film and records.
 - [Ranma 1/2 Collectibles Hub](https://cardtimecapsule.com/franchises/ranma/): Ranma 1/2 from 1987: Shonen Sunday, telephone cards, Carddass, VHS, PC Engine and Super Famicom games, film and soundtrack.
 - [Resident Evil & Biohazard Collectibles Hub](https://cardtimecapsule.com/franchises/resident-evil/): Collector hub for Resident Evil: the 1996 PlayStation debut, Japanese telephone cards, 1997 Carddass and 1998 chromium cards, promo VHS, film releases and sales records.
@@ -478,7 +486,7 @@
 - [Street Fighter Collectibles Hub](https://cardtimecapsule.com/franchises/street-fighter/): Street Fighter II telecards, VHS, Gamest, arcade flyers, cabinets and soundtracks.
 - [Studio Ghibli Collectibles Hub](https://cardtimecapsule.com/franchises/ghibli/): Studio Ghibli from Nausicaä to the Ghibli Museum: telephone cards, VHS, Animage, films, museum tickets and records.
 - [Super Mario Collectibles Hub](https://cardtimecapsule.com/franchises/mario/): Mario cards, Japanese telecards, VHS, magazines, games, music and figures, from 1981 Donkey Kong menko to today.
-- [Tamagotchi Collectibles Hub](https://cardtimecapsule.com/franchises/tamagotchi/): Tamagotchi from 1996: original blister packs, Angel, Tamapitchi, 1997 cards, telephone cards, VHS, games and the 100 million record.
+- [Tamagotchi Collectibles Hub: 1996 Firsts, Models & 100M Record](https://cardtimecapsule.com/franchises/tamagotchi/): Tamagotchi collectibles hub: 23 Nov 1996 Bandai debut, Angel, Osutchi/Mesutchi, Ocean, Devilgotchi, 1997 cards, Tamapitchi PHS and 100M+ shipped record.
 - [Teenage Mutant Ninja Turtles Collectibles Hub](https://cardtimecapsule.com/franchises/tmnt/): Turtles cards, Japanese PP cards, VHS, magazines, games, music and Playmates toys from 1984 onward.
 - [The Legend of Zelda Collectibles Hub: 1986 Firsts, Cards & Records](https://cardtimecapsule.com/franchises/zelda/): The Legend of Zelda collectibles hub: 1986 Famicom Disk debut, Bandai keshi & Topps cards, BS Zelda, $870k NES & 2026 Ocarina of Time Heritage auction records.
 - [The Lord of the Rings Collectibles Hub](https://cardtimecapsule.com/franchises/lord-of-the-rings/): Collector hub for The Lord of the Rings: 1954 first editions, the 1978 Bakshi film, the 1995 card game, Topps film cards, VHS and DVD, and the trilogy's Oscar records.
@@ -487,17 +495,17 @@
 - [WWF / WWE Collectibles Hub: 1984 LJN, Hasbro, Jakks, Mattel and Auction Records](https://cardtimecapsule.com/franchises/wwe/): Collector hub for WWF / WWE: the 1953 to 2023 promotion lineage, 1984 LJN Wrestling Superstars rubber figures, 1990 Hasbro Series 1, Jakks Pacific, Mattel Elite and Ultimate Edition, 1985 Topps cards, Coliseum Video VHS and verified Heritage auction records.
 - [Xbox Consoles, Limited Editions & Brand History Hub](https://cardtimecapsule.com/franchises/xbox/): Xbox hardware hub for collectors: original Xbox, 360, One and Series consoles, limited editions, controllers, Kinect, official magazines and records.
 - [Yu Yu Hakusho Vintage Collectibles Hub: Jump 1990, Carddass, Telecards and Japan-Only Games](https://cardtimecapsule.com/franchises/yu-yu-hakusho/): Collector hub for vintage Yu Yu Hakusho by Yoshihiro Togashi: the 1990 Weekly Shonen Jump debut, tankobon Vol. 1, Bandai Carddass cards, the TELEPHONE CARD 50 not-for-sale card, Japanese VHS, the 1994 film pamphlet, Japan-only PC Engine, Super Famicom and Game Boy games, and Treasure's Mega Drive fighter.
-- [Yu-Gi-Oh! Vintage Bandai & OCG Collector Hub](https://cardtimecapsule.com/franchises/yu-gi-oh/): Collector hub for vintage Yu-Gi-Oh!: Bandai's 1998 Carddass and promos, the Konami OCG from 4 February 1999, the theatrical Starter Box, stainless steel tournament prizes, Tokyo Dome 1999, magazine prizes, game bonus cards, telecards, Toei VHS and early toys.
+- [Yu-Gi-Oh! Collectibles Hub: 1998 Firsts, Cards & $584k Record](https://cardtimecapsule.com/franchises/yu-gi-oh/): Yu-Gi-Oh! collectibles hub: 1996 manga, 1998 Bandai and Konami first cards, 1999 OCG and Tokyo Dome, telecards, $311k Tyler card and $584k sealed case records.
 - [JA] [アキラ コレクタブルハブ：漫画、テレカ、VHS、レーザーディスク](https://cardtimecapsule.com/ja/franchises/akira/)
 - [JA] [アタリ歴代ゲーム機を発売順に一覧：1975年から2023年の歴史](https://cardtimecapsule.com/ja/franchises/atari/)
-- [JA] [バック・トゥ・ザ・フューチャー コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/back-to-the-future/)
+- [JA] [バック・トゥ・ザ・フューチャー・ハブ：1985年初代＆54万ドル記録](https://cardtimecapsule.com/ja/franchises/back-to-the-future/)
 - [JA] [バービー コレクタブルハブ：1959年No.1ポニーテール、タカラ日本版、シルクストーン](https://cardtimecapsule.com/ja/franchises/barbie/)
 - [JA] [バットマン・コレクションハブ：1939年初登場、1966年カード＆231万ドル記録](https://cardtimecapsule.com/ja/franchises/batman/)
 - [JA] [キャベツ畑人形 コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/cabbage-patch-kids/)
 - [JA] [クロノ・トリガー コレクタブルハブ：プリズムカード、テレカ、箱、サウンドトラック](https://cardtimecapsule.com/ja/franchises/chrono-trigger/)
 - [JA] [カウボーイビバップ コレクターハブ：カードダスマスターズ、テレカ、映像ソフト、レコード](https://cardtimecapsule.com/ja/franchises/cowboy-bebop/)
 - [JA] [鬼滅の刃 カードとコレクション特集](https://cardtimecapsule.com/ja/franchises/demon-slayer/)
-- [JA] [名探偵コナン コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/detective-conan/)
+- [JA] [名探偵コナン・コレクションハブ：1994年連載開始、カード＆興収記録](https://cardtimecapsule.com/ja/franchises/detective-conan/)
 - [JA] [デジモン・コレクションハブ：1997年携帯育成玩具、初期カード＆記録](https://cardtimecapsule.com/ja/franchises/digimon/)
 - [JA] [ドラゴンボールのヴィンテージカードダスとコレクション特集](https://cardtimecapsule.com/ja/franchises/dragon-ball/)
 - [JA] [新世紀エヴァンゲリオン カードとコレクション特集](https://cardtimecapsule.com/ja/franchises/evangelion/)
@@ -505,7 +513,7 @@
 - [JA] [最初のワンピースカードは1998年：旧ハイパーバトルとテレカ](https://cardtimecapsule.com/ja/franchises/one-piece/)
 - [JA] [フォートナイト コレクティブル：Paniniカード・2017年ディスク・高額相場](https://cardtimecapsule.com/ja/franchises/fortnite/)
 - [JA] [ガーベッジペイルキッズ コレクタブルハブ：シリーズ1ステッカー、海外版、映画、アニメ](https://cardtimecapsule.com/ja/franchises/garbage-pail-kids/)
-- [JA] [ゴーストバスターズ カードとコレクション特集](https://cardtimecapsule.com/ja/franchises/ghostbusters/)
+- [JA] [ゴーストバスターズ・コレクションハブ：1984年初代、ケナー＆記録](https://cardtimecapsule.com/ja/franchises/ghostbusters/)
 - [JA] [機動戦士ガンダム カードとコレクション特集](https://cardtimecapsule.com/ja/franchises/gundam/)
 - [JA] [ハリー・ポッター コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/harry-potter/)
 - [JA] [ハローキティ コレクタブルハブ：最初のプチパース、いちご新聞、テレカ、ファミコン](https://cardtimecapsule.com/ja/franchises/hello-kitty/)
@@ -524,7 +532,7 @@
 - [JA] [ネオジオ本体まとめ：AES、MVS、CD、ポケット](https://cardtimecapsule.com/ja/franchises/neo-geo/)
 - [JA] [任天堂ハード・本体・ブランドアイテム特集](https://cardtimecapsule.com/ja/franchises/nintendo/)
 - [JA] [PlayStationハード・本体・ブランドアイテム特集](https://cardtimecapsule.com/ja/franchises/playstation/)
-- [JA] [ポケモンのヴィンテージカードとコレクション特集](https://cardtimecapsule.com/ja/franchises/pokemon/)
+- [JA] [ポケモン・コレクションハブ：1996年初代、カード＆1,649万ドル記録](https://cardtimecapsule.com/ja/franchises/pokemon/)
 - [JA] [パワーレンジャー／ジュウレンジャー コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/power-rangers/)
 - [JA] [らんま1/2 コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/ranma/)
 - [JA] [バイオハザード コレクション特集](https://cardtimecapsule.com/ja/franchises/resident-evil/)
@@ -539,7 +547,7 @@
 - [JA] [ストリートファイター コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/street-fighter/)
 - [JA] [スタジオジブリ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/ghibli/)
 - [JA] [スーパーマリオ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/mario/)
-- [JA] [たまごっち コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/tamagotchi/)
+- [JA] [たまごっち・コレクションハブ：1996年初代、希少機種＆1億個記録](https://cardtimecapsule.com/ja/franchises/tamagotchi/)
 - [JA] [ミュータント タートルズ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/tmnt/)
 - [JA] [ゼルダの伝説・コレクションハブ：1986年初代、初期カード＆最新落札記録](https://cardtimecapsule.com/ja/franchises/zelda/)
 - [JA] [ロード・オブ・ザ・リング コレクション特集](https://cardtimecapsule.com/ja/franchises/lord-of-the-rings/)
@@ -548,17 +556,17 @@
 - [JA] [WWF / WWE コレクターハブ：1984年LJN、ハズブロ、ジャックス、マテルとオークション記録](https://cardtimecapsule.com/ja/franchises/wwe/)
 - [JA] [Xbox本体・限定版・ブランド史特集](https://cardtimecapsule.com/ja/franchises/xbox/)
 - [JA] [幽☆遊☆白書のヴィンテージコレクション特集：1990年ジャンプ、カードダス、テレカ、日本限定ゲーム](https://cardtimecapsule.com/ja/franchises/yu-yu-hakusho/)
-- [JA] [遊☆戯☆王 ヴィンテージ バンダイ版とOCGのコレクター特集](https://cardtimecapsule.com/ja/franchises/yu-gi-oh/)
+- [JA] [遊☆戯☆王コレクションハブ：1998年初代カード＆58.4万ドル記録](https://cardtimecapsule.com/ja/franchises/yu-gi-oh/)
 - [ES] [Hub de coleccionables de Akira: manga, tarjetas telefónicas, VHS y LaserDisc](https://cardtimecapsule.com/es/franchises/akira/)
 - [ES] [Todas las consolas Atari en orden por año: historia 1975 a 2023](https://cardtimecapsule.com/es/franchises/atari/)
-- [ES] [Coleccionables de Regreso al futuro](https://cardtimecapsule.com/es/franchises/back-to-the-future/)
+- [ES] [Hub de Back to the Future: 1985, Cartas y Récord de 541.200 $](https://cardtimecapsule.com/es/franchises/back-to-the-future/)
 - [ES] [Hub de Coleccionismo Barbie: Ponytail No. 1 de 1959, Takara Japón y Silkstone](https://cardtimecapsule.com/es/franchises/barbie/)
 - [ES] [Hub de Coleccionables de Batman: 1939, Cartas 1966 y Récord de 2,3M $](https://cardtimecapsule.com/es/franchises/batman/)
 - [ES] [Coleccionables de Cabbage Patch Kids](https://cardtimecapsule.com/es/franchises/cabbage-patch-kids/)
 - [ES] [Hub de coleccionables de Chrono Trigger: cartas prism, tarjetas telefónicas, cajas y banda sonora](https://cardtimecapsule.com/es/franchises/chrono-trigger/)
 - [ES] [Centro de coleccionismo de Cowboy Bebop: Carddass Masters, tarjetas telefónicas, vídeo y vinilos](https://cardtimecapsule.com/es/franchises/cowboy-bebop/)
 - [ES] [Demon Slayer: cartas y coleccionables](https://cardtimecapsule.com/es/franchises/demon-slayer/)
-- [ES] [Coleccionables de Detective Conan](https://cardtimecapsule.com/es/franchises/detective-conan/)
+- [ES] [Hub de Coleccionables de Detective Conan: 1994, Cartas y Récords](https://cardtimecapsule.com/es/franchises/detective-conan/)
 - [ES] [Hub de Coleccionables de Digimon: Mascotas 1997, Cartas y Récords](https://cardtimecapsule.com/es/franchises/digimon/)
 - [ES] [Centro de Carddass vintage y coleccionables de Dragon Ball](https://cardtimecapsule.com/es/franchises/dragon-ball/)
 - [ES] [Evangelion: cartas y coleccionables](https://cardtimecapsule.com/es/franchises/evangelion/)
@@ -566,7 +574,7 @@
 - [ES] [Primeras cartas de One Piece 1998: Hyper Battle y telecards](https://cardtimecapsule.com/es/franchises/one-piece/)
 - [ES] [Coleccionables de Fortnite: Cartas Panini, Discos 2017 y Valores](https://cardtimecapsule.com/es/franchises/fortnite/)
 - [ES] [Hub de coleccionables de Garbage Pail Kids: cromos de la Serie 1, ediciones regionales, película y dibujos animados](https://cardtimecapsule.com/es/franchises/garbage-pail-kids/)
-- [ES] [Cazafantasmas: cartas y coleccionables](https://cardtimecapsule.com/es/franchises/ghostbusters/)
+- [ES] [Hub de Coleccionables de Ghostbusters: 1984, Kenner y Récords](https://cardtimecapsule.com/es/franchises/ghostbusters/)
 - [ES] [Gundam: cartas y coleccionables](https://cardtimecapsule.com/es/franchises/gundam/)
 - [ES] [Coleccionables de Harry Potter](https://cardtimecapsule.com/es/franchises/harry-potter/)
 - [ES] [Hub de coleccionables de Hello Kitty: primer monedero, Ichigo Shimbun, tarjetas telefónicas y Famicom](https://cardtimecapsule.com/es/franchises/hello-kitty/)
@@ -585,7 +593,7 @@
 - [ES] [Hardware Neo Geo: AES, MVS, CD y Pocket](https://cardtimecapsule.com/es/franchises/neo-geo/)
 - [ES] [Centro Nintendo: hardware, consolas y recuerdos de marca](https://cardtimecapsule.com/es/franchises/nintendo/)
 - [ES] [Centro PlayStation: hardware, consolas y recuerdos de marca](https://cardtimecapsule.com/es/franchises/playstation/)
-- [ES] [Centro de cartas vintage y coleccionables de Pokémon](https://cardtimecapsule.com/es/franchises/pokemon/)
+- [ES] [Hub de Coleccionables de Pokémon: 1996, Cartas y Récord de 16,49 M$](https://cardtimecapsule.com/es/franchises/pokemon/)
 - [ES] [Coleccionables de Power Rangers y Zyuranger](https://cardtimecapsule.com/es/franchises/power-rangers/)
 - [ES] [Coleccionables de Ranma 1/2](https://cardtimecapsule.com/es/franchises/ranma/)
 - [ES] [Resident Evil (Biohazard): coleccionables](https://cardtimecapsule.com/es/franchises/resident-evil/)
@@ -600,7 +608,7 @@
 - [ES] [Coleccionables de Street Fighter](https://cardtimecapsule.com/es/franchises/street-fighter/)
 - [ES] [Coleccionables de Studio Ghibli](https://cardtimecapsule.com/es/franchises/ghibli/)
 - [ES] [Coleccionables de Super Mario](https://cardtimecapsule.com/es/franchises/mario/)
-- [ES] [Coleccionables de Tamagotchi](https://cardtimecapsule.com/es/franchises/tamagotchi/)
+- [ES] [Hub de Coleccionables de Tamagotchi: 1996, Modelos y 100M](https://cardtimecapsule.com/es/franchises/tamagotchi/)
 - [ES] [Coleccionables de las Tortugas Ninja](https://cardtimecapsule.com/es/franchises/tmnt/)
 - [ES] [Hub de Coleccionables de The Legend of Zelda: 1986, Cartas y Récords](https://cardtimecapsule.com/es/franchises/zelda/)
 - [ES] [El Señor de los Anillos: coleccionables](https://cardtimecapsule.com/es/franchises/lord-of-the-rings/)
@@ -609,17 +617,17 @@
 - [ES] [Hub de coleccionables WWF / WWE: LJN 1984, Hasbro, Jakks, Mattel y récords](https://cardtimecapsule.com/es/franchises/wwe/)
 - [ES] [Centro Xbox: consolas, ediciones limitadas y marca](https://cardtimecapsule.com/es/franchises/xbox/)
 - [ES] [Centro de coleccionables vintage de Yu Yu Hakusho: Jump 1990, Carddass, tarjetas telefónicas y juegos solo para Japón](https://cardtimecapsule.com/es/franchises/yu-yu-hakusho/)
-- [ES] [Centro para coleccionistas de Yu-Gi-Oh! vintage: Bandai y OCG](https://cardtimecapsule.com/es/franchises/yu-gi-oh/)
+- [ES] [Hub de Coleccionables de Yu-Gi-Oh!: 1998, Cartas y Récord de 584.000 $](https://cardtimecapsule.com/es/franchises/yu-gi-oh/)
 - [FR] [Hub des objets de collection Akira : manga, télécartes, VHS et LaserDisc](https://cardtimecapsule.com/fr/franchises/akira/)
 - [FR] [Toutes les consoles Atari dans l'ordre par année : 1975 à 2023](https://cardtimecapsule.com/fr/franchises/atari/)
-- [FR] [Objets de collection Retour vers le futur](https://cardtimecapsule.com/fr/franchises/back-to-the-future/)
+- [FR] [Hub Retour vers le Futur : 1985, Cartes et Record à 541 200 $](https://cardtimecapsule.com/fr/franchises/back-to-the-future/)
 - [FR] [Hub de Collection Barbie : Ponytail n° 1 de 1959, Takara Japon et Silkstone](https://cardtimecapsule.com/fr/franchises/barbie/)
 - [FR] [Hub Collection Batman : 1939, Cartes 1966 et Record à 2,3 M$](https://cardtimecapsule.com/fr/franchises/batman/)
 - [FR] [Objets de collection Cabbage Patch Kids](https://cardtimecapsule.com/fr/franchises/cabbage-patch-kids/)
 - [FR] [Hub de collection Chrono Trigger : cartes prism, télécartes, boîtes et bande originale](https://cardtimecapsule.com/fr/franchises/chrono-trigger/)
 - [FR] [Hub collection Cowboy Bebop : Carddass Masters, télécartes, vidéo et vinyles](https://cardtimecapsule.com/fr/franchises/cowboy-bebop/)
 - [FR] [Demon Slayer : cartes et objets de collection](https://cardtimecapsule.com/fr/franchises/demon-slayer/)
-- [FR] [Objets de collection Détective Conan](https://cardtimecapsule.com/fr/franchises/detective-conan/)
+- [FR] [Hub Collection Détective Conan : 1994, Cartes et Records](https://cardtimecapsule.com/fr/franchises/detective-conan/)
 - [FR] [Hub Collection Digimon : Animaux Virtuels 1997, Cartes et Records](https://cardtimecapsule.com/fr/franchises/digimon/)
 - [FR] [Hub des Carddass vintage et objets de collection Dragon Ball](https://cardtimecapsule.com/fr/franchises/dragon-ball/)
 - [FR] [Evangelion : cartes et objets de collection](https://cardtimecapsule.com/fr/franchises/evangelion/)
@@ -627,7 +635,7 @@
 - [FR] [Premières cartes One Piece 1998 : Hyper Battle et télécartes](https://cardtimecapsule.com/fr/franchises/one-piece/)
 - [FR] [Objets Fortnite : Cartes Panini, Disques 2017 et Cotes Rares](https://cardtimecapsule.com/fr/franchises/fortnite/)
 - [FR] [Hub collector Garbage Pail Kids : stickers de la Série 1, éditions régionales, film et dessin animé](https://cardtimecapsule.com/fr/franchises/garbage-pail-kids/)
-- [FR] [Ghostbusters : cartes et objets de collection](https://cardtimecapsule.com/fr/franchises/ghostbusters/)
+- [FR] [Hub Collection Ghostbusters : 1984, Kenner et Records](https://cardtimecapsule.com/fr/franchises/ghostbusters/)
 - [FR] [Gundam : cartes et objets de collection](https://cardtimecapsule.com/fr/franchises/gundam/)
 - [FR] [Objets de collection Harry Potter](https://cardtimecapsule.com/fr/franchises/harry-potter/)
 - [FR] [Hub collector Hello Kitty : premier porte-monnaie, Ichigo Shimbun, télécartes et Famicom](https://cardtimecapsule.com/fr/franchises/hello-kitty/)
@@ -646,7 +654,7 @@
 - [FR] [Matériel Neo Geo : AES, MVS, CD et Pocket](https://cardtimecapsule.com/fr/franchises/neo-geo/)
 - [FR] [Hub Nintendo : matériel, consoles et objets de la marque](https://cardtimecapsule.com/fr/franchises/nintendo/)
 - [FR] [Hub PlayStation : matériel, consoles et objets de la marque](https://cardtimecapsule.com/fr/franchises/playstation/)
-- [FR] [Hub des cartes vintage et objets de collection Pokémon](https://cardtimecapsule.com/fr/franchises/pokemon/)
+- [FR] [Hub Collection Pokémon : 1996, Cartes et Record à 16,49 M$](https://cardtimecapsule.com/fr/franchises/pokemon/)
 - [FR] [Objets de collection Power Rangers et Zyuranger](https://cardtimecapsule.com/fr/franchises/power-rangers/)
 - [FR] [Objets de collection Ranma 1/2](https://cardtimecapsule.com/fr/franchises/ranma/)
 - [FR] [Resident Evil (Biohazard) : objets de collection](https://cardtimecapsule.com/fr/franchises/resident-evil/)
@@ -661,7 +669,7 @@
 - [FR] [Objets de collection Street Fighter](https://cardtimecapsule.com/fr/franchises/street-fighter/)
 - [FR] [Objets de collection Studio Ghibli](https://cardtimecapsule.com/fr/franchises/ghibli/)
 - [FR] [Objets de collection Super Mario](https://cardtimecapsule.com/fr/franchises/mario/)
-- [FR] [Objets de collection Tamagotchi](https://cardtimecapsule.com/fr/franchises/tamagotchi/)
+- [FR] [Hub Collection Tamagotchi : 1996, Modèles et 100M](https://cardtimecapsule.com/fr/franchises/tamagotchi/)
 - [FR] [Objets de collection Tortues Ninja](https://cardtimecapsule.com/fr/franchises/tmnt/)
 - [FR] [Hub Collection The Legend of Zelda : 1986, Cartes et Records](https://cardtimecapsule.com/fr/franchises/zelda/)
 - [FR] [Le Seigneur des Anneaux : objets de collection](https://cardtimecapsule.com/fr/franchises/lord-of-the-rings/)
@@ -670,7 +678,7 @@
 - [FR] [Hub de collection WWF / WWE : LJN 1984, Hasbro, Jakks, Mattel et records](https://cardtimecapsule.com/fr/franchises/wwe/)
 - [FR] [Hub Xbox : consoles, éditions limitées et marque](https://cardtimecapsule.com/fr/franchises/xbox/)
 - [FR] [Hub des objets de collection vintage Yu Yu Hakusho : Jump 1990, Carddass, télécartes et jeux réservés au Japon](https://cardtimecapsule.com/fr/franchises/yu-yu-hakusho/)
-- [FR] [Hub des collectionneurs Yu-Gi-Oh! vintage : Bandai et OCG](https://cardtimecapsule.com/fr/franchises/yu-gi-oh/)
+- [FR] [Hub Collection Yu-Gi-Oh! : 1998, Cartes et Record à 584 000 $](https://cardtimecapsule.com/fr/franchises/yu-gi-oh/)
 
 ## Fake Spotting & Authentication
 
