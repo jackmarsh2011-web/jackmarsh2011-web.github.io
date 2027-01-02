@@ -3263,3 +3263,14 @@ a.guide-card .card-meta{display:flex}
 .home-search-badge-f{background:#2d2412;color:#f3c669}
 .home-search-badge-g{background:#0d2938;color:#7fd4f5}
 .home-search-empty{margin:4px 0 0;font-size:.9rem;color:#aeb7c6}
+
+/* Mobile nav: four items on row 1, five on row 2 */
+.site-nav .nav-row-break { display: none; }
+@media (max-width: 640px) {
+  nav.site-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 6px; row-gap: 6px; }
+  .site-nav .nav-row-break { display: block; flex: 0 0 100%; width: 100%; height: 0; margin-bottom: -6px; }
+  nav.site-nav > a,
+  nav.site-nav > .nav-drop > a { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 40px; padding: 2px 1px; font-size: 0.76rem; letter-spacing: 0; text-align: center; line-height: 1.15; white-space: nowrap; }
+  nav.site-nav > .nav-drop { gap: 0; }
+  nav.site-nav > .nav-drop summary { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 40px; padding: 0; }
+}
