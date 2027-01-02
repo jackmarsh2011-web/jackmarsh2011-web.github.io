@@ -114,9 +114,9 @@
   var rp=document.getElementById('arena-replay');
   if(ec){
    v.loop=false;v.removeAttribute('loop');
-   v.addEventListener('ended',function(){ec.hidden=false;});
-   v.addEventListener('play',function(){ec.hidden=true;});
-   if(rp)rp.addEventListener('click',function(){ec.hidden=true;v.currentTime=0;start();});
+   v.addEventListener('ended',function(){ec.hidden=false;if(sb)sb.hidden=true;});
+   v.addEventListener('play',function(){ec.hidden=true;if(sb)sb.hidden=false;});
+   if(rp)rp.addEventListener('click',function(){ec.hidden=true;if(sb)sb.hidden=false;v.currentTime=0;start();});
   }
   sb.addEventListener('click',function(){
    v.muted=!v.muted;
@@ -126,6 +126,25 @@
    if(v.paused)start();
   });
  }
+})();
+</script>
+<script id="arena-click-counter">
+(function(){
+  var EP='https://subscribe.cardtimecapsule.com/api/arena-click';
+  var lang=(document.documentElement.getAttribute('lang')||'en').toLowerCase().slice(0,2);
+  function send(ev){
+    try{
+      if(ev.type==='auxclick'&&ev.button!==1)return;
+      var t=ev.target;var a=t&&t.closest?t.closest('.arena-play'):null;
+      if(!a||!navigator.sendBeacon)return;
+      var all=[].slice.call(document.querySelectorAll('.arena-play'));
+      var pos=a.getAttribute('data-position')||a.id||('arena-play-'+all.indexOf(a));
+      var body=JSON.stringify({lang:lang,button:pos,path:location.pathname});
+      navigator.sendBeacon(EP,new Blob([body],{type:'text/plain;charset=UTF-8'}));
+    }catch(e){}
+  }
+  document.addEventListener('click',send,true);
+  document.addEventListener('auxclick',send,true);
 })();
 </script>
 </body>

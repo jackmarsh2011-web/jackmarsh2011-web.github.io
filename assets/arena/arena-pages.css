@@ -86,7 +86,12 @@
 }
 
 /* v3 additions (31 Dec 2026): end card, level-up list, figures, blocks, season cards */
-.arena-page .arena-endcard{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(5,6,10,.42)}
+/* 2 Jan 2027 (ask-weq6iq): end controls sit below the video so the end frame title stays visible */
+.arena-page .arena-endcard{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin:10px 0 0;padding:0}
+.arena-page .arena-sound[hidden]{display:none}
+.arena-page .arena-lb-empty{padding:22px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface-alt);text-align:center;margin:0 0 24px}
+.arena-page .arena-lb-empty-text{margin:0 0 14px;font-size:1.1rem;font-weight:700}
+.arena-page .arena-lb-empty .arena-actions{justify-content:center;margin:0}
 .arena-page .arena-endcard[hidden]{display:none}
 .arena-page .arena-endcard .btn{font-size:1.05rem;padding:12px 22px}
 .arena-page .arena-replay{width:44px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.7);background:rgba(5,6,10,.85);color:#fff;font-size:1.35rem;line-height:1;cursor:pointer}

@@ -77,10 +77,10 @@
       <source src="/assets/arena/arena-hero.mp4" type="video/mp4">
     </video>
     <button type="button" class="arena-sound" id="arena-sound" aria-controls="arena-hero-video" aria-pressed="false" data-on="Tap for sound" data-off="Mute sound"><span aria-hidden="true">&#9834; </span><span class="sound-label">Tap for sound</span></button>
-    <div class="arena-endcard" id="arena-endcard" hidden>
-      <a class="btn btn-primary arena-play" id="play-free-end" href="https://muse.ai/s/playable-fps-demo-xnxd7txwxqqxhwqxd/tv2pNFzo3cXyRDyyoV3aXQSCVUSL80IvYnQ0DLs9juY" target="_blank" rel="noopener">PLAY FREE<span class="sr-only"> (opens in a new tab)</span></a>
-      <button type="button" class="arena-replay" id="arena-replay" aria-label="Replay video" title="Replay video"><span aria-hidden="true">&#8635;</span></button>
-    </div>
+  </div>
+  <div class="arena-endcard" id="arena-endcard" hidden>
+    <a class="btn btn-primary arena-play" id="play-free-end" href="https://muse.ai/s/playable-fps-demo-xnxd7txwxqqxhwqxd/tv2pNFzo3cXyRDyyoV3aXQSCVUSL80IvYnQ0DLs9juY" target="_blank" rel="noopener">PLAY FREE<span class="sr-only"> (opens in a new tab)</span></a>
+    <button type="button" class="arena-replay" id="arena-replay" aria-label="Replay video" title="Replay video"><span aria-hidden="true">&#8635;</span></button>
   </div>
   <figcaption>Gameplay: Time Capsule Arena</figcaption>
 </figure>
@@ -105,7 +105,7 @@
 <h3 id="faq-3">What age is Time Capsule Arena for?</h3>
 <p>Ages 5+. Cartoon violence, no gore. Any purchase needs an account holder aged 18+.</p>
 <p class="arena-note">No ads. No paywall.</p>
-<section class="arena-block arena-block-leaderboard" aria-labelledby="blk-leaderboard"><h2 id="blk-leaderboard">Leaderboard</h2><a class="arena-block-media" href="/play/leaderboard/" data-arena-slot="play-leaderboard"><figure><img src="/assets/arena/leaderboard-graphic.webp" alt="Time Capsule Arena leaderboard graphic with the King Pack Rat holding a trophy" width="800" height="800" loading="lazy" decoding="async"></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/play/leaderboard/">See the leaderboard</a></div></section><section class="arena-block arena-block-season" aria-labelledby="blk-season"><h2 id="blk-season">Time Capsule Arena Season Pass</h2><a class="arena-block-media" href="/play/season/" data-arena-slot="play-season"><figure><img src="/assets/arena/season-seaside-arcade-seagull.webp" alt="Seaside Arcade season art: seagulls swooping over the pier arcade" width="800" height="800" loading="lazy" decoding="async"><figcaption>Next season: Seaside Arcade</figcaption></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/play/season/">See the Season Pass</a></div></section><section class="arena-block arena-block-merch" aria-labelledby="blk-merch"><h2 id="blk-merch">TC Merch</h2><a class="arena-block-media" href="/shop/merch/" data-arena-slot="play-merch"><figure><img src="/assets/arena/merch-hoodie.webp" alt="Black TC hoodie with a white Time Capsule logo and gold, blue and red stripes" width="800" height="800" loading="lazy" decoding="async"></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/shop/merch/">See the merch</a></div></section>
+<section class="arena-block arena-block-leaderboard" aria-labelledby="blk-leaderboard"><h2 id="blk-leaderboard">Leaderboard</h2><a class="arena-block-media" href="/play/leaderboard/" data-arena-slot="play-leaderboard"><figure><img src="/assets/arena/leaderboard-graphic-nonames.webp" alt="Time Capsule Arena leaderboard graphic with the King Pack Rat holding a trophy and empty score rows" width="800" height="800" loading="lazy" decoding="async"></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/play/leaderboard/">See the leaderboard</a></div></section><section class="arena-block arena-block-season" aria-labelledby="blk-season"><h2 id="blk-season">Time Capsule Arena Season Pass</h2><a class="arena-block-media" href="/play/season/" data-arena-slot="play-season"><figure><img src="/assets/arena/season-seaside-arcade-seagull.webp" alt="Seaside Arcade season art: seagulls swooping over the pier arcade" width="800" height="800" loading="lazy" decoding="async"><figcaption>Next season: Seaside Arcade</figcaption></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/play/season/">See the Season Pass</a></div></section><section class="arena-block arena-block-merch" aria-labelledby="blk-merch"><h2 id="blk-merch">TC Merch</h2><a class="arena-block-media" href="/shop/merch/" data-arena-slot="play-merch"><figure><img src="/assets/arena/merch-hoodie.webp" alt="Black TC hoodie with a white Time Capsule logo and gold, blue and red stripes" width="800" height="800" loading="lazy" decoding="async"></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/shop/merch/">See the merch</a></div></section>
 </div>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Time Capsule Arena free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is a free browser game with no ads and no paywall."}}, {"@type": "Question", "name": "Where can I play Time Capsule Arena?", "acceptedAnswer": {"@type": "Answer", "text": "On a phone, iPad or computer. PLAY FREE opens the game in a new tab."}}, {"@type": "Question", "name": "What age is Time Capsule Arena for?", "acceptedAnswer": {"@type": "Answer", "text": "Ages 5+. Cartoon violence, no gore. Any purchase needs an account holder aged 18+."}}]}</script>
   </main>
@@ -149,9 +149,9 @@
   var rp=document.getElementById('arena-replay');
   if(ec){
    v.loop=false;v.removeAttribute('loop');
-   v.addEventListener('ended',function(){ec.hidden=false;});
-   v.addEventListener('play',function(){ec.hidden=true;});
-   if(rp)rp.addEventListener('click',function(){ec.hidden=true;v.currentTime=0;start();});
+   v.addEventListener('ended',function(){ec.hidden=false;if(sb)sb.hidden=true;});
+   v.addEventListener('play',function(){ec.hidden=true;if(sb)sb.hidden=false;});
+   if(rp)rp.addEventListener('click',function(){ec.hidden=true;if(sb)sb.hidden=false;v.currentTime=0;start();});
   }
   sb.addEventListener('click',function(){
    v.muted=!v.muted;
@@ -161,6 +161,25 @@
    if(v.paused)start();
   });
  }
+})();
+</script>
+<script id="arena-click-counter">
+(function(){
+  var EP='https://subscribe.cardtimecapsule.com/api/arena-click';
+  var lang=(document.documentElement.getAttribute('lang')||'en').toLowerCase().slice(0,2);
+  function send(ev){
+    try{
+      if(ev.type==='auxclick'&&ev.button!==1)return;
+      var t=ev.target;var a=t&&t.closest?t.closest('.arena-play'):null;
+      if(!a||!navigator.sendBeacon)return;
+      var all=[].slice.call(document.querySelectorAll('.arena-play'));
+      var pos=a.getAttribute('data-position')||a.id||('arena-play-'+all.indexOf(a));
+      var body=JSON.stringify({lang:lang,button:pos,path:location.pathname});
+      navigator.sendBeacon(EP,new Blob([body],{type:'text/plain;charset=UTF-8'}));
+    }catch(e){}
+  }
+  document.addEventListener('click',send,true);
+  document.addEventListener('auxclick',send,true);
 })();
 </script>
 </body>
