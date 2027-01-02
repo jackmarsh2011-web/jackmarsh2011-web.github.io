@@ -72,6 +72,7 @@ main .home-featured a.guide-card .guide-card-desc{-webkit-line-clamp:2;font-size
         <a href="/ja/watch/">オークション</a>
         <a href="/ja/trending/">注目</a>
         <a href="/ja/shop/" data-nav="shop">ショップ</a>
+        <a href="/ja/play/" data-nav="play">プレイ</a>
         <span class="nav-socials"><a class="nav-ext nav-icon" href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a class="nav-ext nav-icon" href="https://www.youtube.com/@cardtimecapsuletv" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></span>
       </nav>
     </div>
@@ -206,6 +207,48 @@ form.addEventListener('submit',function(e){if((inp.value||'').trim()){e.preventD
   window.addEventListener('pageshow', function (e) { if (e.persisted) render(); });
   document.addEventListener('visibilitychange', function () { if (!document.hidden) render(); });
 })();</script>
+<!-- arena-home-block -->
+    <section class="section home-arena" aria-label="Time Capsule Arena">
+      <style id="arena-home-css">
+.home-arena{margin-top:8px}
+.home-arena-media{position:relative;width:min(240px,72vw);aspect-ratio:9/16;background:#000;border-radius:12px;overflow:hidden;border:1px solid #2a3140}
+.home-arena-media video,.home-arena-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.home-arena-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;border:2px solid #fff;background:rgba(180,20,40,.92);color:#fff;font-size:28px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 0 0 4px}
+.home-arena-play[hidden]{display:none}
+.home-arena-line{margin:12px 0 10px;font-weight:700}
+.home-arena .btn{display:inline-block}
+</style>
+      <div class="home-arena-media">
+        <video muted playsinline preload="none" width="720" height="1280" data-src="/assets/arena/arena-launch-video-2.mp4" aria-label="Time Capsule Arena のプレビュー動画を再生"></video>
+        <img class="home-arena-poster" src="/assets/arena/arena-launch-video-2-poster.webp" alt="Time Capsule Arena のプレビュー：王冠をかぶった King Pack Rat" width="540" height="960" loading="lazy" decoding="async">
+        <button type="button" class="home-arena-play" aria-label="Time Capsule Arena のプレビュー動画を再生"><span aria-hidden="true">&#9654;</span></button>
+      </div>
+      <p class="home-arena-line">Time Capsule Arena: 倉庫を守れ。接客し、雇い、生き残れ。</p>
+      <a class="btn btn-primary arena-play" href="/ja/play/">無料でプレイ</a>
+      <script id="arena-home-js">
+(function(){
+  var box=document.querySelector('.home-arena-media');
+  if(!box) return;
+  var btn=box.querySelector('.home-arena-play');
+  var video=box.querySelector('video');
+  var poster=box.querySelector('.home-arena-poster');
+  if(!btn||!video) return;
+  btn.addEventListener('click', function(){
+    if(!video.getAttribute('src')){
+      video.setAttribute('src', video.getAttribute('data-src'));
+      video.load();
+    }
+    video.muted=true;
+    video.controls=true;
+    var p=video.play();
+    if(p&&p.catch) p.catch(function(){});
+    if(poster) poster.hidden=true;
+    btn.hidden=true;
+  });
+})();
+</script>
+    </section>
+
 
     <section class="section">
       
