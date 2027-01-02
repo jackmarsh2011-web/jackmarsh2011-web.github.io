@@ -211,17 +211,19 @@ form.addEventListener('submit',function(e){if((inp.value||'').trim()){e.preventD
     <section class="section home-arena" aria-label="Time Capsule Arena">
       <style id="arena-home-css">
 .home-arena{margin-top:8px}
-.home-arena-media{position:relative;width:min(240px,72vw);aspect-ratio:9/16;background:#000;border-radius:12px;overflow:hidden;border:1px solid #2a3140}
-.home-arena-media video,.home-arena-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.home-arena{min-width:0;max-width:100%}
+.home-arena-media{box-sizing:border-box;position:relative;width:100%;max-width:960px;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;border:1px solid #2a3140}
+.home-arena-media video,.home-arena-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.home-arena-poster[hidden]{display:none}
 .home-arena-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;border:2px solid #fff;background:rgba(180,20,40,.92);color:#fff;font-size:28px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 0 0 4px}
 .home-arena-play[hidden]{display:none}
 .home-arena-line{margin:12px 0 10px;font-weight:700}
 .home-arena .btn{display:inline-block}
 </style>
       <div class="home-arena-media">
-        <video muted playsinline preload="none" width="720" height="1280" data-src="/assets/arena/arena-launch-video-2.mp4" aria-label="Lire la vidéo d'aperçu de Time Capsule Arena"></video>
-        <img class="home-arena-poster" src="/assets/arena/arena-launch-video-2-poster.webp" alt="Aperçu de Time Capsule Arena : le King Pack Rat couronné" width="540" height="960" loading="lazy" decoding="async">
-        <button type="button" class="home-arena-play" aria-label="Lire la vidéo d'aperçu de Time Capsule Arena"><span aria-hidden="true">&#9654;</span></button>
+        <video playsinline preload="none" width="1280" height="720" data-src="/assets/arena/arena-launch-final-720.mp4" aria-label="Lire la vidéo de lancement de Time Capsule Arena avec le son"></video>
+        <img class="home-arena-poster" src="/assets/arena/arena-launch-final-poster.webp" alt="Vidéo de lancement de Time Capsule Arena : une équipe de cinq personnes dans l'entrepôt" width="1280" height="720" loading="lazy" decoding="async">
+        <button type="button" class="home-arena-play" aria-label="Lire la vidéo de lancement de Time Capsule Arena avec le son"><span aria-hidden="true">&#9654;</span></button>
       </div>
       <p class="home-arena-line">Time Capsule Arena : Défendez votre entrepôt. Servez, recrutez, survivez.</p>
       <a class="btn btn-primary arena-play" href="/fr/play/">JOUER GRATUITEMENT</a>
@@ -238,7 +240,9 @@ form.addEventListener('submit',function(e){if((inp.value||'').trim()){e.preventD
       video.setAttribute('src', video.getAttribute('data-src'));
       video.load();
     }
-    video.muted=true;
+    video.muted=false;
+    video.defaultMuted=false;
+    video.removeAttribute('muted');
     video.controls=true;
     var p=video.play();
     if(p&&p.catch) p.catch(function(){});
